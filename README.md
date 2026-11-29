@@ -51,6 +51,7 @@
    - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失；
    - 在 [Track Y1](tracks/wave5_1plus1_dispersion_deligne/THEOREMS.md) 与 [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/)（113 条声明）中完成无互素限制 Kloosterman 重组 `(Y1)`、BFI 弥散 + Poisson 完全三变量相关和 $\mathcal{K}_q$ 的精确穿孔射影直线 Weil/Deligne 界 $4p^{3/2}$ 与退化纤维分类，建立从双线性 Kloosterman 弥散判据直达 **1+1 强二元哥德巴赫猜想**的端到端形式化桥；
    - 在 [Track AA1](tracks/wave7_1plus1_kuznetsov_kloosterman/THEOREMS.md) 与 [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/)（265 条声明 / 784 条内核审计定理）中证明临界模数 $q \ge 2\eta\sqrt{N}$ 上 DFI 负支核 $h_- \equiv 0$（精确 $\beta=0$ 分离与互补因子分解 $R_w = \mathcal{L}_+ - \mathcal{C}_{\mathrm{off}}$），并通过仅对 $m$ 作保符号跨模数弥散将均衡块自配对对角指数从 $1$ 压降至 $3/4$（互素异模零频严格为零、可逆非零频率归一化幅值恒为 $1$；高水平 $b_1\ge N^\delta$ 谱大筛指数降至 $1-\delta/2$）；
+   - 在 [Track AB1](tracks/wave8_1plus1_lowfreq_kuznetsov_rh/THEOREMS.md) 与 [`lean/LowFreqKuznetsovRH1Plus1`](lean/LowFreqKuznetsovRH1Plus1/)（227 条声明 / 614 条内核审计定理）中结合高水平 $b_1 \ge N^{59/256}$ 无条件谱大筛与低水平 $u$ 先行分离，在**普通 $\zeta$-RH** 下证明整个低频 Kuznetsov 切片（$g \le N^{1/256},\;|s|db/Q \le N^{1/256}$）取得显式幂次节省 **$O_\varepsilon(N^{231/256+\varepsilon})$（$\kappa = 25/256$）**；同时证明高频区 $P \gg Z$ 全纯谱快速衰减，并将全部剩余振荡精确定位到实 Maaß 驻相脊 $2|\tau_f| = y\sqrt{(2\pi P)^2 \mp Z^2}$；
    - 在 [Track AA2](tracks/wave7_1plus1_montgomery_vaughan/THEOREMS.md) 与 [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/)（86 条声明 / 611 条内核审计定理）中建立**完全无条件且可有效计算**的 Montgomery–Vaughan 真素数 `1+1` 例外集幂次节省 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$（$\varpi = 1/15116,\;\eta = 1/30232,\;\delta = 1/45348$），内核验证导子整除 $24$ 的全部 7 个实本原特征在 $[1/2,1]$ 正值证书、奇异级数 $2/3$ 均匀余量（含 $8\mid r,\,n\equiv 2\pmod 4$ 处精确归零）与有效 Page–Deuring–Heilbronn 三分支聚合；
    - 在 [Track Y5](tracks/wave5_1plus1_ramanujan_circle/THEOREMS.md) 与 [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/)（168 条声明）中建立精确分圆环离散圆法恒等式、分母加权 Ramanujan–Fourier 平均与高次素数幂精确剥离，给出无连续分析截断的真素数 `1+1` 存在判据；
    - 在 [Track Z1](tracks/wave6_1plus1_goldston_majorant/THEOREMS.md)（及 [RMS.md](tracks/wave6_1plus1_goldston_majorant/RMS.md)）与 [`lean/TruncatedGoldston1Plus1`](lean/TruncatedGoldston1Plus1/)（36 条声明）中证明逐点截断除数等价定理 $N = p + q \iff E_R(N) > P_N - A_R(N)$，发现 $A_R = 2(\Lambda*\Lambda_R) - (\Lambda_R*\Lambda_R)$ 中两项一维截断误差在 GRH 下精确抵消至 $O_\varepsilon(N^{1-\delta+\varepsilon})$，并给出上筛系数 $\kappa(2-\kappa)$ 在 $\kappa=2$ 处的精确零点；
@@ -63,13 +64,14 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（21 包 · 1,851 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（22 包 · 2,078 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
 | [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/) | **265** | DFI 临界模数负支核归零与互补因子恒等式、保符号跨模数最小公倍数补全 $\mathcal{K}_{p,r}$、互素单相位分解与 `1+1` 强哥德巴赫形式化桥 | `0 / 0 / 0` |
+| [`lean/LowFreqKuznetsovRH1Plus1`](lean/LowFreqKuznetsovRH1Plus1/) | **227** | 同时互素 Möbius 掩码消去、$\zeta$-RH 低频 Kuznetsov 幂次节省证书（$\kappa=25/256$）、高频全纯谱衰减与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
 | [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
 | [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
@@ -90,14 +92,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 21 包）** | **1,851** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 22 包）** | **2,078** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in KuznetsovKloosterman1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -136,3 +138,4 @@ done
   - [`tracks/wave7_1plus1_montgomery_vaughan/`](tracks/wave7_1plus1_montgomery_vaughan/) — 无条件有效 Montgomery–Vaughan 真素数 1+1 例外集幂次节省 $X^{45347/45348}$
   - [`tracks/wave7_1plus1_kronecker_antipodal/`](tracks/wave7_1plus1_kronecker_antipodal/) — 奇 Kronecker–Jacobi 乘法对径障碍、混合项归零与低导子谱分离
   - [`tracks/wave7_1plus1_buchstab_switching/`](tracks/wave7_1plus1_buchstab_switching/) — 立方根两步 Buchstab 换筛恒等式、GEH 奇偶守恒与粗数/半素数对 1+1 桥
+  - [`tracks/wave8_1plus1_lowfreq_kuznetsov_rh/`](tracks/wave8_1plus1_lowfreq_kuznetsov_rh/) — $\zeta$-RH 低频 Kuznetsov 幂次节省 $\kappa=25/256$ 与高频实 Maaß 驻相脊归约
