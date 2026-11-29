@@ -1,0 +1,6 @@
+name = "ChenSubTenGRH"
+version = "0.1.0"
+defaultTargets = ["ChenSubTenGRH"]
+
+[[lean_lib]]
+name = "ChenSubTenGRH"

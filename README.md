@@ -30,7 +30,7 @@
 |---|---|---|---|---|
 | **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
 | **中心短区间例外集上界** $E(X; H)$（$|p_i - n| \le H$） | 仅渐近 $O(X^{3/2}(\log X)^3 / H)$，无显式常数 | **$E(X; H) \le \frac{243}{10}\,\frac{X^{3/2}(\log X)^3}{H}$**（$\forall X\ge 4\times 10^{18},\;\sqrt{X}\log^3 X \le H \le X/4$，块内平均约数尾项 $(7+10\log T)\tau(2n)/T$ 零损失吸收） | [SHORT_INTERVAL_GRH.md](lean/ShortIntervalGoldbach/SHORT_INTERVAL_GRH.md) · [optimize_short.py](lean/ShortIntervalGoldbach/optimize_short.py) | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/)（30 条定理） |
-| **显式 GRH 陈氏定理**（$N = p + P_2$）充分阈值 | Bordignon–Starichkova (2024)：$\log\log N \ge 14$（约 $5.22\times 10^5$ 位十进制数） | **$\log N \ge 50{,}000$**（即 **$\log\log N \ge 10.82$**，约 $2.17\times 10^4$ 位十进制数），Bonferroni 截断预筛正余量 $> 1.47\times 10^{-4}$ | [THEOREMS.md](tracks/wave3_chen_further_push/THEOREMS.md) · [push_chen.py](tracks/wave3_chen_further_push/push_chen.py) | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/)（28 条定理） |
+| **显式 GRH 陈氏定理**（$N = p + P_2$）充分阈值 | Bordignon–Starichkova (2024)：$\log\log N \ge 14$（约 $5.22\times 10^5$ 位十进制数） | **$\log N \ge 10{,}777$**（即 **$\log\log N \ge 9.28517 < 10$**，约 $4{,}681$ 位十进制数；纯 Schoenfeld 界亦达 $\log N \ge 15{,}262$） | [THEOREMS.md](tracks/wave4_chen_sub10_push/THEOREMS.md) · [sub10_chen.py](tracks/wave4_chen_sub10_push/sub10_chen.py) | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/)（35 条定理） · [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/)（28 条定理） |
 | **Linnik–Goldbach 定理**（$N = p_1 + p_2 + \sum_{i=1}^r 2^{\nu_i}$） | GRH 下 $r=7$（Pintz–Ruzsa / Platt–Trudgian）；Li–Liu (2026) $r=5$ | **Lean 4 完整证明 $r=6$ 归约定理**；给出带符号联合小弧五幂判据比值 **$< 0.983669 < 1$**；**发现并修正 Platt–Trudgian (2014, p. 55) 常数误差**（原文 $C_2 R_0 = 1.2784421041$ 严格小于正项部分和，真实区间 $[1.27851366,\,1.27884126]$） | [THEOREMS.md](tracks/wave4_linnik_goldbach_push/THEOREMS.md) · [linnik_push.py](tracks/wave4_linnik_goldbach_push/linnik_push.py) | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/)（15 条定理） |
 
 ### 2. 无条件结构刚性、障碍反例与变分/谱理论（Regime II: Unconditional）
@@ -50,7 +50,7 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（515 Public Theorems）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（550 Public Theorems）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
@@ -59,19 +59,20 @@
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
 | [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
+| [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/) | **35** | 二倍区间归纳余量 `uniform_margin`、模数预算精确下限 `previous_level_fails`（$10776$ 失效）、`chen_theorem_sub_ten`（$\log N \ge 10{,}777$，$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
 | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/) | **30** | 块覆盖聚合、块内约数和 `block_divisor_mass`、显式中心短区间上界 `short_goldbach_explicit`（$\frac{243}{10}X^{3/2}L^3/H$） | `0 / 0 / 0` |
 | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/) | **28** | Bonferroni 乘积余项界与反例、预筛误差转移、有理中点求积、`chen_theorem_above_threshold`（覆盖 $\log\log N \ge 10.82$） | `0 / 0 / 0` |
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（Waves 1–4 已归档 8 包）** | **515** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（Waves 1–4 已归档 9 包）** | **550** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done

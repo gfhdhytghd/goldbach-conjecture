@@ -1,0 +1,408 @@
+{
+  "hypothesis": "Dirichlet GRH including RH. All other analytic inputs are cited theorems.",
+  "kernel_scope": "Conditional on the componentwise finite analytic estimates in ChenCertificate.lean; the GRH-to-estimates implication is on paper.",
+  "optimality": "Smallest start certified here. No global optimality claim.",
+  "primary": {
+    "log_N_min": 10777,
+    "loglog_N_enclosure": [
+      "9.2851695125968317",
+      "9.2851695125968318"
+    ],
+    "sufficient_loglog": "928517/100000",
+    "parameters": {
+      "ell": "29/2",
+      "tiny_prime_cutoff": 31,
+      "tiny_odd_primorial": 100280245065,
+      "m0": 8,
+      "order": "m0+2*j",
+      "K": 6,
+      "theta": "1204291/2500000",
+      "a": "4703/50000",
+      "b": "1/3",
+      "eta": "1/1000",
+      "strict_epsilon": "97039/1000000000",
+      "penalty": "59887/20000000",
+      "mass_upper": "44159/31250",
+      "inverse_tail_product_upper": "2153391/500000"
+    },
+    "row": {
+      "inverse_epsilon": 10000,
+      "C1": 106,
+      "C2": 108
+    },
+    "epsilon": [
+      "0.000097038219643",
+      "0.000097038219644"
+    ],
+    "tail_mass": [
+      "1.413087998838682",
+      "1.413087998838683"
+    ],
+    "max_theta": [
+      "0.481716409795896",
+      "0.481716409795897"
+    ],
+    "log_tiny_primorial_upper": "5066247/200000",
+    "level_slack": [
+      "0.000105570378152",
+      "0.000105570378153"
+    ],
+    "previous_integer_level_slack_same_theta": [
+      "-0.017621262582057",
+      "-0.017621262582056"
+    ],
+    "factorial_ratio_upper": [
+      "0.022186863286044",
+      "0.022186863286045"
+    ],
+    "tau_upper": [
+      "0.001698189036434",
+      "0.001698189036435"
+    ],
+    "log_z_min": [
+      "1013.68461",
+      "1013.68463"
+    ],
+    "log_progression_cutoff": [
+      "42.83282603",
+      "42.83282604"
+    ],
+    "rectangles_per_L_upper": 240,
+    "volume_cap": [
+      "0.528252015034588",
+      "0.528252015034589"
+    ],
+    "independent_switch_integral": [
+      "0.527334631156972",
+      "0.527340074575718"
+    ],
+    "switch_endpoint_allowance": [
+      "0.000001299062818",
+      "0.000001299062819"
+    ],
+    "normalized_lower": [
+      "0.280024913601292",
+      "0.280024913601293"
+    ],
+    "normalized_medium_upper": [
+      "0.227038805275763",
+      "0.227038805275764"
+    ],
+    "normalized_switch_upper": [
+      "0.051870020461968",
+      "0.051870020461969"
+    ],
+    "normalized_errors": {
+      "relative_presieve": [
+        "0.001051024182420",
+        "0.001051024182421"
+      ],
+      "distribution_polynomial": [
+        "0.000062112694866",
+        "0.000062112694867"
+      ],
+      "distribution_exponential_kernel_cap": [
+        "2.112715E-16",
+        "2.112716E-16"
+      ],
+      "elementary_reserve": [
+        "0.000001722004293",
+        "0.000001722004294"
+      ],
+      "prime_measure": "1e-24",
+      "rational_rounding": "6e-23"
+    },
+    "margin": [
+      "0.000001228981980",
+      "0.000001228981981"
+    ]
+  },
+  "schoenfeld_only_dimension_witness": {
+    "log_N_min": 15262,
+    "loglog_N_enclosure": [
+      "9.6331213578495784",
+      "9.6331213578495785"
+    ],
+    "sufficient_loglog": "4816561/500000",
+    "parameters": {
+      "ell": "21",
+      "tiny_prime_cutoff": 23,
+      "tiny_odd_primorial": 111546435,
+      "m0": 10,
+      "order": "m0+2*j",
+      "K": 6,
+      "theta": "4812391/10000000",
+      "a": "9387/100000",
+      "b": "1/3",
+      "eta": "3/4000",
+      "strict_epsilon": "10327/100000000",
+      "penalty": "324563/100000000",
+      "mass_upper": "23252231/12500000",
+      "inverse_tail_product_upper": "6991759/1000000"
+    },
+    "row": {
+      "inverse_epsilon": 2000,
+      "C1": 109,
+      "C2": 110
+    },
+    "epsilon": [
+      "0.000103269291735",
+      "0.000103269291736"
+    ],
+    "tail_mass": [
+      "1.860178472189718",
+      "1.860178472189719"
+    ],
+    "max_theta": [
+      "0.481239111540645",
+      "0.481239111540646"
+    ],
+    "log_tiny_primorial_upper": "579061/31250",
+    "level_slack": [
+      "0.000176133333292",
+      "0.000176133333293"
+    ],
+    "previous_integer_level_slack_same_theta": [
+      "-0.018191620514486",
+      "-0.018191620514485"
+    ],
+    "factorial_ratio_upper": [
+      "0.026214121041326",
+      "0.026214121041327"
+    ],
+    "tau_upper": [
+      "0.000955805610226",
+      "0.000955805610227"
+    ],
+    "log_z_min": [
+      "1432.64393",
+      "1432.64395"
+    ],
+    "log_progression_cutoff": [
+      "42.83282603",
+      "42.83282604"
+    ],
+    "rectangles_per_L_upper": 320,
+    "volume_cap": [
+      "0.529462283249885",
+      "0.529462283249886"
+    ],
+    "independent_switch_integral": [
+      "0.528542487800783",
+      "0.528547944197211"
+    ],
+    "switch_endpoint_allowance": [
+      "6.87983226E-7",
+      "6.87983227E-7"
+    ],
+    "normalized_lower": [
+      "0.280017061101292",
+      "0.280017061101293"
+    ],
+    "normalized_medium_upper": [
+      "0.227447616798541",
+      "0.227447616798542"
+    ],
+    "normalized_switch_upper": [
+      "0.051934432750775",
+      "0.051934432750776"
+    ],
+    "normalized_errors": {
+      "relative_presieve": [
+        "0.000592008837832",
+        "0.000592008837833"
+      ],
+      "distribution_polynomial": [
+        "0.000041274442828",
+        "0.000041274442829"
+      ],
+      "distribution_exponential_kernel_cap": [
+        "0E-22",
+        "1E-22"
+      ],
+      "elementary_reserve": [
+        "8.58632053E-7",
+        "8.58632054E-7"
+      ],
+      "prime_measure": "1e-24",
+      "rational_rounding": "6e-23"
+    },
+    "margin": [
+      "8.69639260E-7",
+      "8.69639261E-7"
+    ]
+  },
+  "fixed_theta_048_schoenfeld_witness": {
+    "log_N_min": 16119,
+    "loglog_N_enclosure": [
+      "9.6877539793969311",
+      "9.6877539793969312"
+    ],
+    "sufficient_loglog": "4843877/500000",
+    "parameters": {
+      "ell": "22",
+      "tiny_prime_cutoff": 53,
+      "tiny_odd_primorial": 16294579238595022365,
+      "m0": 10,
+      "order": "m0+2*j",
+      "K": 6,
+      "theta": "12/25",
+      "a": "467/5000",
+      "b": "1/3",
+      "eta": "1/1000",
+      "strict_epsilon": "32709/500000000",
+      "penalty": "100931/50000000",
+      "mass_upper": "1700429/1000000",
+      "inverse_tail_product_upper": "1131667/200000"
+    },
+    "row": {
+      "inverse_epsilon": 10000,
+      "C1": 106,
+      "C2": 108
+    },
+    "epsilon": [
+      "0.000065417971264",
+      "0.000065417971265"
+    ],
+    "tail_mass": [
+      "1.700428994193759",
+      "1.700428994193760"
+    ],
+    "max_theta": [
+      "0.480000999563203",
+      "0.480000999563204"
+    ],
+    "log_tiny_primorial_upper": "8847473/200000",
+    "level_slack": [
+      "0.016111959273280",
+      "0.016111959273281"
+    ],
+    "previous_integer_level_slack_same_theta": [
+      "-0.003515797651873",
+      "-0.003515797651872"
+    ],
+    "factorial_ratio_upper": [
+      "0.021904990788189",
+      "0.021904990788190"
+    ],
+    "tau_upper": [
+      "0.000315145168766",
+      "0.000315145168767"
+    ],
+    "log_z_min": [
+      "1505.51459",
+      "1505.51461"
+    ],
+    "log_progression_cutoff": [
+      "42.83282603",
+      "42.83282604"
+    ],
+    "rectangles_per_L_upper": 241,
+    "volume_cap": [
+      "0.532468759131370",
+      "0.532468759131371"
+    ],
+    "independent_switch_integral": [
+      "0.531542978454678",
+      "0.531548467042376"
+    ],
+    "switch_endpoint_allowance": [
+      "8.68540232E-7",
+      "8.68540233E-7"
+    ],
+    "normalized_lower": [
+      "0.280055405163792",
+      "0.280055405163793"
+    ],
+    "normalized_medium_upper": [
+      "0.227766205800308",
+      "0.227766205800309"
+    ],
+    "normalized_switch_upper": [
+      "0.052021919088531",
+      "0.052021919088532"
+    ],
+    "normalized_errors": {
+      "relative_presieve": [
+        "0.000195323233217",
+        "0.000195323233218"
+      ],
+      "distribution_polynomial": [
+        "0.000027880608690",
+        "0.000027880608691"
+      ],
+      "distribution_exponential_kernel_cap": [
+        "0E-22",
+        "1E-22"
+      ],
+      "elementary_reserve": [
+        "7.69757280E-7",
+        "7.69757281E-7"
+      ],
+      "prime_measure": "1e-24",
+      "rational_rounding": "6e-23"
+    },
+    "margin": [
+      "0.000043306675764",
+      "0.000043306675765"
+    ]
+  },
+  "historical_table_rows": {
+    "18": {
+      "epsilon": [
+        "0.000401208015637",
+        "0.000401208015638"
+      ],
+      "row": [
+        2000,
+        109,
+        110
+      ]
+    },
+    "19": {
+      "epsilon": [
+        "0.000255793270026",
+        "0.000255793270027"
+      ],
+      "row": [
+        2000,
+        109,
+        110
+      ]
+    },
+    "20": {
+      "epsilon": [
+        "0.000162702499725",
+        "0.000162702499726"
+      ],
+      "row": [
+        2000,
+        109,
+        110
+      ]
+    },
+    "21": {
+      "epsilon": [
+        "0.000103269291735",
+        "0.000103269291736"
+      ],
+      "row": [
+        2000,
+        109,
+        110
+      ]
+    },
+    "22": {
+      "epsilon": [
+        "0.000065417971264",
+        "0.000065417971265"
+      ],
+      "row": [
+        10000,
+        106,
+        108
+      ]
+    }
+  },
+  "mertens_constant_upper": "0.268627256397328"
+}

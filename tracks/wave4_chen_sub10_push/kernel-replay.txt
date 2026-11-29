@@ -1,0 +1,57 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Build completed successfully (32 jobs).
+'ChenSubTenGRH.exact_prefix_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.weighted_bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.SieveRun.auxiliary_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.SieveRun.positive_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.tail_product_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.tail_product_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.tiny_prime_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.exp_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.log_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.gamma_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.bjs_riemann_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.base_integral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.lower_log_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.medium_log_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.switch_midpoint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.switch_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.modulus_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.previous_level_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.dyadic_conductors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.imprimitive_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.reciprocal_dyadic_conductors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.exponential_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.loglog_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.checked_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.margin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.numerical_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.chen_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.normalized_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.conductor_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.normalized_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.normalized_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.chen_block_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.chen_above_log_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSubTenGRH.chen_theorem_sub_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem ChenSubTenGRH.chen_theorem_sub_ten : ExplicitAnalyticInputs →
+  ∀ (N : Nat), 2 ∣ N → ExpLE 10777 N ∨ AboveLogLog N lambda → ∃ p m, Prime p ∧ P2 m ∧ N = p + m :=
+replaying ChenSubTenGRH.Basic
+replaying ChenSubTenGRH.Bonferroni
+replaying ChenSubTenGRH.ChenCertificate
+replaying ChenSubTenGRH.ChenWeights
+replaying ChenSubTenGRH.Distribution
+replaying ChenSubTenGRH.Domain
+replaying ChenSubTenGRH.LowerIntegral
+replaying ChenSubTenGRH.Midpoint
+replaying ChenSubTenGRH.PositiveTransfer
+replaying ChenSubTenGRH.RationalAnalysis
+replaying ChenSubTenGRH.RawBounds
+replaying ChenSubTenGRH.SieveRun
+replaying ChenSubTenGRH.TailProduct
+replaying ChenSubTenGRH.VerifyAxioms
+replaying ChenSubTenGRH with --fresh
+Verified 14 submodules and the root in a fresh environment.
+verification_exit=0
