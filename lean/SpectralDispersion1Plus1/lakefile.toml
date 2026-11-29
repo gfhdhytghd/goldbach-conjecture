@@ -1,0 +1,11 @@
+name = "SpectralDispersion1Plus1"
+version = "0.1.0"
+defaultTargets = ["SpectralDispersion1Plus1"]
+
+[[lean_lib]]
+name = "SpectralDispersion1Plus1"
+
+# Read sibling proofs as sources. Lake writes all build products in this package.
+[[lean_lib]]
+name = "GaussKloostermanDuality"
+srcDir = "../GaussKloostermanDuality"

@@ -5,11 +5,13 @@ build/
 *.ilean
 *.trace
 
-# Python bytecode & caches
+# Python bytecode, virtualenvs & caches
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.venv/
+venv/
 
 # Compiled temporary C helpers / binaries
 *.so
@@ -20,3 +22,6 @@ __pycache__/
 .DS_Store
 *.swp
 *~
+
+# Confidential movan.tech Goldbach checkout
+goldbach-work/

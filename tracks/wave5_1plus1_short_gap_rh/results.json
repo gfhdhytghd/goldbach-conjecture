@@ -1,0 +1,285 @@
+{
+  "target": "even sums of two primes; all real x >= 2; (x, x + C log(x)^2]",
+  "paper_assumptions": [
+    "Riemann hypothesis",
+    "Oliveira e Silva-Herzog-Pardi finite verification"
+  ],
+  "formal_status": "Deduction from finite prime moment inequalities; RH-to-moments is a paper proof",
+  "sharp_global_C": {
+    "exact": "2 / log(2)^2",
+    "outward": [
+      "4.162737962011",
+      "4.162737962012"
+    ]
+  },
+  "large_x_C": 4,
+  "large_x_from": 1152921504606846976,
+  "finite_verified_to": 4000000000000000000,
+  "log_finite_cutoff_minus_two": [
+    "42.832826035012",
+    "42.832826035013"
+  ],
+  "log_two": [
+    "0.693147180559",
+    "0.693147180560"
+  ],
+  "pi": [
+    "3.141592653589",
+    "3.141592653590"
+  ],
+  "cover": {
+    "mesh": 128,
+    "scale": 10000,
+    "cutoff": "1/16",
+    "continuous_uncut_optimal_b": "(5 - sqrt(7)) / 6",
+    "grid_b_and_mass": [
+      [
+        "1/10",
+        "52187/320000"
+      ],
+      [
+        "1/5",
+        "10699/40000"
+      ],
+      [
+        "3/10",
+        "203839/640000"
+      ],
+      [
+        "2/5",
+        "211017/640000"
+      ],
+      [
+        "1/2",
+        "41599/128000"
+      ]
+    ],
+    "selected_b": "2/5",
+    "center_squared": "6/25",
+    "weights": [
+      162,
+      205,
+      254,
+      307,
+      366,
+      429,
+      498,
+      572,
+      651,
+      734,
+      823,
+      918,
+      1017,
+      1121,
+      1230,
+      1345,
+      1464,
+      1589,
+      1719,
+      1853,
+      1993,
+      2138,
+      2288,
+      2443,
+      2604,
+      2769,
+      2939,
+      3115,
+      3295,
+      3481,
+      3672,
+      3868,
+      4069,
+      4275,
+      4486,
+      4702,
+      4923,
+      5149,
+      5381,
+      5617,
+      5859,
+      6106,
+      6357,
+      6614,
+      6807,
+      6990,
+      7180,
+      7378,
+      7585,
+      7800,
+      8024,
+      8259,
+      8503,
+      8759,
+      9026,
+      9306
+    ],
+    "mass": "211017/640000",
+    "weight_sum_left": 211017
+  },
+  "bandwidth_candidates": [
+    {
+      "B": 65536,
+      "radius": "1/256",
+      "retention_lower": "634873/643072"
+    },
+    {
+      "B": 131072,
+      "radius": "1/512",
+      "retention_lower": "1274745/1286144"
+    },
+    {
+      "B": 262144,
+      "radius": "1/512",
+      "retention_lower": "2555865/2572288"
+    },
+    {
+      "B": 524288,
+      "radius": "1/1024",
+      "retention_lower": "5121753/5144576"
+    },
+    {
+      "B": 1048576,
+      "radius": "1/1024",
+      "retention_lower": "10256281/10289152"
+    },
+    {
+      "B": 2097152,
+      "radius": "1/2048",
+      "retention_lower": "20532633/20578304"
+    },
+    {
+      "B": 4194304,
+      "radius": "1/2048",
+      "retention_lower": "41090841/41156608"
+    },
+    {
+      "B": 8388608,
+      "radius": "1/4096",
+      "retention_lower": "82221849/82313216"
+    },
+    {
+      "B": 16777216,
+      "radius": "1/4096",
+      "retention_lower": "164494873/164626432"
+    }
+  ],
+  "trapezoids": [
+    {
+      "eta": "1/2",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "33226768613376/12851161953125",
+      "power_norm_sq_upper": "1/120000",
+      "remainder_norm_upper": "3/87960930222080",
+      "variance_upper": "768596819481187786637033371257826307529/1180591620717411303424000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/4",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "22151179075584/12851161953125",
+      "power_norm_sq_upper": "1/270000",
+      "remainder_norm_upper": "1/21990232555520",
+      "variance_upper": "31982830764320423468164292126404931521/73786976294838206464000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/8",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "132907074453504/89958133671875",
+      "power_norm_sq_upper": "1/367500",
+      "remainder_norm_upper": "3/38482906972160",
+      "variance_upper": "83918525541936722533329547631566122441/225972614902942007296000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/16",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "88604716302336/64255809765625",
+      "power_norm_sq_upper": "1/421875",
+      "remainder_norm_upper": "1/6871947673600",
+      "variance_upper": "99884667968731768024844651931124201/288230376151711744000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/32",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "531628297814016/398386020546875",
+      "power_norm_sq_upper": "4/1801875",
+      "remainder_norm_upper": "3/10651518894080",
+      "variance_upper": "5805302508373618073773306064811716041/17311836967612186624000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/64",
+      "bandwidth": 16777216,
+      "tube_radius": "1/4096",
+      "retention_lower": "164494873/164626432",
+      "spectral_upper": "118139621736448/89958133671875",
+      "power_norm_sq_upper": "16/7441875",
+      "remainder_norm_upper": "1/1803886264320",
+      "variance_upper": "163852626654049290242374898793213889/496521858917597184000000000000000000",
+      "passes": false
+    },
+    {
+      "eta": "1/128",
+      "bandwidth": 4194304,
+      "tube_radius": "1/2048",
+      "retention_lower": "41090841/41156608",
+      "spectral_upper": "59069810868224/45299798671875",
+      "power_norm_sq_upper": "64/30241875",
+      "remainder_norm_upper": "3/2727304232960",
+      "variance_upper": "371883420744205702180354311626026441/1134977474841542656000000000000000000",
+      "passes": true
+    },
+    {
+      "eta": "1/256",
+      "bandwidth": 524288,
+      "tube_radius": "1/1024",
+      "retention_lower": "5121753/5144576",
+      "spectral_upper": "1135957901312/872093359375",
+      "power_norm_sq_upper": "256/121921875",
+      "remainder_norm_upper": "1/456340275200",
+      "variance_upper": "416006117950063461557257682829801/1271035441709056000000000000000000",
+      "passes": true
+    },
+    {
+      "eta": "1/512",
+      "bandwidth": 262144,
+      "tube_radius": "1/512",
+      "retention_lower": "2555865/2572288",
+      "spectral_upper": "1135957901312/872093359375",
+      "power_norm_sq_upper": "1024/489601875",
+      "remainder_norm_upper": "3/685852590080",
+      "variance_upper": "23491967329322133802797491139505609/71776393939124224000000000000000000",
+      "passes": true
+    },
+    {
+      "eta": "1/1024",
+      "bandwidth": 262144,
+      "tube_radius": "1/512",
+      "retention_lower": "2555865/2572288",
+      "spectral_upper": "2271915802624/1745893359375",
+      "power_norm_sq_upper": "4096/1962241875",
+      "remainder_norm_upper": "1/114420613120",
+      "variance_upper": "653191538374085516636787661238209/1997692368584704000000000000000000",
+      "passes": true
+    }
+  ],
+  "selected_eta": "1/128",
+  "selected_bandwidth": 4194304,
+  "first_moment_loss_upper": "1/1000000",
+  "norm_upper": "573/1000",
+  "certified_variance_upper": "328329/1000000",
+  "empty_interval_variance_lower": "5275393/16000000"
+}

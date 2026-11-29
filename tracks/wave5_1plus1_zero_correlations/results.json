@@ -1,0 +1,400 @@
+{
+  "moduli": 60,
+  "primitive_characters": 662,
+  "positive_brackets": 1324,
+  "bracket_width": 2.3283064365386963e-10,
+  "flint": "0.9.0",
+  "sign_precision_bits": 128,
+  "induced_character_occurrences": 1102,
+  "ordered_mode_pairs_including_zero_coefficients": 494112,
+  "distinct_character_mode_pairs_including_zero_coefficients": 476480,
+  "max_kernel_quadrature_change": 1.9538254504992378e-15,
+  "max_direct_square_discrepancy": 1.0445558136360091e-12,
+  "max_ramanujan_coefficient_discrepancy": 2.9876737763472498e-15,
+  "rows": [
+    {
+      "N": 4096,
+      "all": {
+        "signed": -10.079348129824051,
+        "ordered_term_rms": 13.95409149441765,
+        "unit_phase_count": 419152,
+        "unit_phase_ratio": 0.7097321766652324,
+        "ordered_term_ratio": 0.7223220611572101,
+        "phase_mean": 1.6961109693910628,
+        "centered_rms": 20.011780187652956,
+        "centered_ratio": -0.5884263663100018
+      },
+      "distinct_characters": {
+        "signed": -8.606016751045528,
+        "ordered_term_rms": 13.258247173828288,
+        "unit_phase_count": 404000,
+        "unit_phase_ratio": 0.7978767754190463,
+        "ordered_term_ratio": 0.649106675883503,
+        "phase_mean": 0.8804278745076674,
+        "centered_rms": 19.315516413618816,
+        "centered_ratio": -0.4911307791317749
+      },
+      "centered_modulus_ratio": -0.958334705785461
+    },
+    {
+      "N": 4598,
+      "all": {
+        "signed": 2.529497032091799,
+        "ordered_term_rms": 14.19053915416029,
+        "unit_phase_count": 357360,
+        "unit_phase_ratio": 1.0687102529615482,
+        "ordered_term_ratio": 0.1782523556443039,
+        "phase_mean": 1.9336250708111242,
+        "centered_rms": 20.000851712061955,
+        "centered_ratio": 0.029792329339721126
+      },
+      "distinct_characters": {
+        "signed": 1.7642309561751386,
+        "ordered_term_rms": 13.615421259092653,
+        "unit_phase_count": 344480,
+        "unit_phase_ratio": 0.9779091560209264,
+        "ordered_term_ratio": 0.129575936183168,
+        "phase_mean": 3.913968108930139,
+        "centered_rms": 19.42601535320091,
+        "centered_ratio": -0.11066279489997308
+      },
+      "centered_modulus_ratio": 0.033084157272462625
+    },
+    {
+      "N": 5100,
+      "all": {
+        "signed": -44.310989176039165,
+        "ordered_term_rms": 15.791773078734472,
+        "unit_phase_count": 337264,
+        "unit_phase_ratio": 2.3504249935392183,
+        "ordered_term_ratio": 2.8059540214460945,
+        "phase_mean": -5.557701699995767,
+        "centered_rms": 21.84154788176958,
+        "centered_ratio": -1.774292174062878
+      },
+      "distinct_characters": {
+        "signed": -44.17607580870095,
+        "ordered_term_rms": 15.107538649298972,
+        "unit_phase_count": 325216,
+        "unit_phase_ratio": 2.2414344169493425,
+        "ordered_term_ratio": 2.9241080783699225,
+        "phase_mean": -8.252424445788037,
+        "centered_rms": 21.226329544719754,
+        "centered_ratio": -1.6924099518585518
+      },
+      "centered_modulus_ratio": -1.5594601404935917
+    },
+    {
+      "N": 5602,
+      "all": {
+        "signed": 24.04456548312368,
+        "ordered_term_rms": 13.954531240685936,
+        "unit_phase_count": 419856,
+        "unit_phase_ratio": 0.9660636218776132,
+        "ordered_term_ratio": 1.7230650796079172,
+        "phase_mean": 1.8834880923962647,
+        "centered_rms": 20.4184156823682,
+        "centered_ratio": 1.0853475477954955
+      },
+      "distinct_characters": {
+        "signed": 20.025573360257134,
+        "ordered_term_rms": 13.34556291684269,
+        "unit_phase_count": 404800,
+        "unit_phase_ratio": 0.6271483835927321,
+        "ordered_term_ratio": 1.5005416770381395,
+        "phase_mean": 2.047498773598381,
+        "centered_rms": 19.816645515748146,
+        "centered_ratio": 0.9072208801621701
+      },
+      "centered_modulus_ratio": 1.2099362939312723
+    },
+    {
+      "N": 6104,
+      "all": {
+        "signed": -26.336927109348192,
+        "ordered_term_rms": 14.178379964876687,
+        "unit_phase_count": 391408,
+        "unit_phase_ratio": 0.852450909324638,
+        "ordered_term_ratio": 1.8575413534262164,
+        "phase_mean": -1.0488108526757178,
+        "centered_rms": 19.953962192782235,
+        "centered_ratio": -1.2673230515501184
+      },
+      "distinct_characters": {
+        "signed": -27.53819344566579,
+        "ordered_term_rms": 13.582796275538936,
+        "unit_phase_count": 377664,
+        "unit_phase_ratio": 0.8932394077402407,
+        "ordered_term_ratio": 2.0274318253052894,
+        "phase_mean": -2.152501246268396,
+        "centered_rms": 19.365917546209126,
+        "centered_ratio": -1.310843761408384
+      },
+      "centered_modulus_ratio": -1.2763124456418693
+    },
+    {
+      "N": 6606,
+      "all": {
+        "signed": 39.99216416140622,
+        "ordered_term_rms": 15.192046945492947,
+        "unit_phase_count": 386480,
+        "unit_phase_ratio": 0.6540739233545096,
+        "ordered_term_ratio": 2.632440796483371,
+        "phase_mean": 8.27973344452465,
+        "centered_rms": 22.116518297022992,
+        "centered_ratio": 1.4338798852055408
+      },
+      "distinct_characters": {
+        "signed": 36.09225161774073,
+        "ordered_term_rms": 14.405692936721442,
+        "unit_phase_count": 372256,
+        "unit_phase_ratio": 0.8291469840421946,
+        "ordered_term_ratio": 2.505415864150363,
+        "phase_mean": 8.233741775225194,
+        "centered_rms": 21.32271159272493,
+        "centered_ratio": 1.306518156537865
+      },
+      "centered_modulus_ratio": 1.4177035914729341
+    },
+    {
+      "N": 7108,
+      "all": {
+        "signed": 30.49910462026453,
+        "ordered_term_rms": 13.877895772025605,
+        "unit_phase_count": 419280,
+        "unit_phase_ratio": 1.0734751654260362,
+        "ordered_term_ratio": 2.1976750021241087,
+        "phase_mean": -0.09050153179120787,
+        "centered_rms": 20.247386192428802,
+        "centered_ratio": 1.5107928431519841
+      },
+      "distinct_characters": {
+        "signed": 31.890052973307636,
+        "ordered_term_rms": 13.178028674538181,
+        "unit_phase_count": 404128,
+        "unit_phase_ratio": 1.3755138969169294,
+        "ordered_term_ratio": 2.419941082304953,
+        "phase_mean": 0.3922975641292157,
+        "centered_rms": 19.55951113067999,
+        "centered_ratio": 1.6103549418355732
+      },
+      "centered_modulus_ratio": 1.1830801584107744
+    },
+    {
+      "N": 7610,
+      "all": {
+        "signed": -23.677400465672424,
+        "ordered_term_rms": 14.215319176019547,
+        "unit_phase_count": 384848,
+        "unit_phase_ratio": 0.2999663219699945,
+        "ordered_term_ratio": 1.6656256656983743,
+        "phase_mean": 1.980955682191161,
+        "centered_rms": 20.694158931637173,
+        "centered_ratio": -1.2398839804326216
+      },
+      "distinct_characters": {
+        "signed": -28.15546961716607,
+        "ordered_term_rms": 13.63244174343021,
+        "unit_phase_count": 371232,
+        "unit_phase_ratio": 0.32543788019862746,
+        "ordered_term_ratio": 2.06532843837274,
+        "phase_mean": 0.7692738891136914,
+        "centered_rms": 20.13170853746991,
+        "centered_ratio": -1.4367753960099272
+      },
+      "centered_modulus_ratio": -1.241982995410063
+    },
+    {
+      "N": 8112,
+      "all": {
+        "signed": -25.83403602280215,
+        "ordered_term_rms": 15.426282594553113,
+        "unit_phase_count": 377328,
+        "unit_phase_ratio": 0.7830885407821223,
+        "ordered_term_ratio": 1.6746766996167906,
+        "phase_mean": -2.534790872454252,
+        "centered_rms": 21.472492757773004,
+        "centered_ratio": -1.0850740718919842
+      },
+      "distinct_characters": {
+        "signed": -13.351490430657531,
+        "ordered_term_rms": 14.605232717599563,
+        "unit_phase_count": 363808,
+        "unit_phase_ratio": 0.8255515025628618,
+        "ordered_term_ratio": 0.9141580068470083,
+        "phase_mean": 0.11207031257733124,
+        "centered_rms": 20.690711678387526,
+        "centered_ratio": -0.6507055413322597
+      },
+      "centered_modulus_ratio": -1.3283437187576115
+    },
+    {
+      "N": 8614,
+      "all": {
+        "signed": 18.68392426931565,
+        "ordered_term_rms": 14.110626153046827,
+        "unit_phase_count": 366960,
+        "unit_phase_ratio": 0.733531026984724,
+        "ordered_term_ratio": 1.3241031309784461,
+        "phase_mean": -7.339628665289961,
+        "centered_rms": 19.955237234153252,
+        "centered_ratio": 1.3040963948084003
+      },
+      "distinct_characters": {
+        "signed": 17.270603606581595,
+        "ordered_term_rms": 13.514026553247435,
+        "unit_phase_count": 352800,
+        "unit_phase_ratio": 0.9661234032309253,
+        "ordered_term_ratio": 1.2779761485988386,
+        "phase_mean": -6.7009404290342784,
+        "centered_rms": 19.34855606484029,
+        "centered_ratio": 1.2389319365891267
+      },
+      "centered_modulus_ratio": 1.4832428483914544
+    },
+    {
+      "N": 9116,
+      "all": {
+        "signed": -13.054433052192868,
+        "ordered_term_rms": 14.126652823749277,
+        "unit_phase_count": 349296,
+        "unit_phase_ratio": 0.8573523540359993,
+        "ordered_term_ratio": 0.9240995170665037,
+        "phase_mean": -15.101848721256884,
+        "centered_rms": 19.593652256255677,
+        "centered_ratio": 0.10449382495345329
+      },
+      "distinct_characters": {
+        "signed": -10.985980162722969,
+        "ordered_term_rms": 13.388569673309906,
+        "unit_phase_count": 335584,
+        "unit_phase_ratio": 1.0567224895519223,
+        "ordered_term_ratio": 0.8205492021021114,
+        "phase_mean": -14.219682354908677,
+        "centered_rms": 18.86858308399387,
+        "centered_ratio": 0.17138023442411227
+      },
+      "centered_modulus_ratio": 0.10496469257889499
+    },
+    {
+      "N": 9618,
+      "all": {
+        "signed": 6.224596879964519,
+        "ordered_term_rms": 15.244120948342356,
+        "unit_phase_count": 362640,
+        "unit_phase_ratio": 2.6440405054218292,
+        "ordered_term_ratio": 0.4083277022701254,
+        "phase_mean": 1.460202304968225,
+        "centered_rms": 22.383000844902988,
+        "centered_ratio": 0.2128577221620055
+      },
+      "distinct_characters": {
+        "signed": 3.386258013320552,
+        "ordered_term_rms": 14.502973472323852,
+        "unit_phase_count": 349696,
+        "unit_phase_ratio": 2.490024654610985,
+        "ordered_term_ratio": 0.23348715487776192,
+        "phase_mean": 1.2676645813731746,
+        "centered_rms": 21.64298972806567,
+        "centered_ratio": 0.09788820576854404
+      },
+      "centered_modulus_ratio": 0.2149567642971946
+    },
+    {
+      "N": 10120,
+      "all": {
+        "signed": -14.283431061793967,
+        "ordered_term_rms": 14.68899707867299,
+        "unit_phase_count": 353520,
+        "unit_phase_ratio": 3.2622061301071765,
+        "ordered_term_ratio": 0.9723898088680359,
+        "phase_mean": -11.914596209492622,
+        "centered_rms": 19.68161143488231,
+        "centered_ratio": -0.1203577694915259
+      },
+      "distinct_characters": {
+        "signed": -6.799171758872933,
+        "ordered_term_rms": 14.027002953685818,
+        "unit_phase_count": 341408,
+        "unit_phase_ratio": 3.360236399997758,
+        "ordered_term_ratio": 0.48472020582888253,
+        "phase_mean": -9.674875611905037,
+        "centered_rms": 19.05789885195149,
+        "centered_ratio": 0.15089301687303466
+      },
+      "centered_modulus_ratio": -0.15707503963825573
+    },
+    {
+      "N": 10622,
+      "all": {
+        "signed": -46.94012280197786,
+        "ordered_term_rms": 14.074192684526873,
+        "unit_phase_count": 386736,
+        "unit_phase_ratio": 0.8617043699100959,
+        "ordered_term_ratio": 3.335191144113274,
+        "phase_mean": -5.426386304413204,
+        "centered_rms": 20.121140226302714,
+        "centered_ratio": -2.0631900593435133
+      },
+      "distinct_characters": {
+        "signed": -50.07384495860827,
+        "ordered_term_rms": 13.482021010606138,
+        "unit_phase_count": 372384,
+        "unit_phase_ratio": 0.5038428806858333,
+        "ordered_term_ratio": 3.7141200803066394,
+        "phase_mean": -5.089608697038708,
+        "centered_rms": 19.520926338718297,
+        "centered_ratio": -2.304410942443172
+      },
+      "centered_modulus_ratio": -2.3950464344840694
+    },
+    {
+      "N": 11124,
+      "all": {
+        "signed": 64.43862523819169,
+        "ordered_term_rms": 15.183948173224884,
+        "unit_phase_count": 385648,
+        "unit_phase_ratio": 1.2445479503058332,
+        "ordered_term_ratio": 4.243864935723481,
+        "phase_mean": -3.069123766600759,
+        "centered_rms": 21.85951885701592,
+        "centered_ratio": 3.088254112378393
+      },
+      "distinct_characters": {
+        "signed": 53.254436900491314,
+        "ordered_term_rms": 14.440507993687623,
+        "unit_phase_count": 371328,
+        "unit_phase_ratio": 1.1306550469259418,
+        "ordered_term_ratio": 3.687850657592546,
+        "phase_mean": -3.577225266870749,
+        "centered_rms": 21.106363376758853,
+        "centered_ratio": 2.6926316558134267
+      },
+      "centered_modulus_ratio": 3.062659032830392
+    },
+    {
+      "N": 11626,
+      "all": {
+        "signed": 28.033439488336764,
+        "ordered_term_rms": 13.954531240685938,
+        "unit_phase_count": 419856,
+        "unit_phase_ratio": 2.8572099204515893,
+        "ordered_term_ratio": 2.0089130193497473,
+        "phase_mean": 1.8834880923962656,
+        "centered_rms": 20.418415682368195,
+        "centered_ratio": 1.280704233018511
+      },
+      "distinct_characters": {
+        "signed": 22.02637532182093,
+        "ordered_term_rms": 13.345562916842688,
+        "unit_phase_count": 404800,
+        "unit_phase_ratio": 3.066512847289172,
+        "ordered_term_ratio": 1.6504643123013323,
+        "phase_mean": 2.0474987735983814,
+        "centered_rms": 19.816645515748146,
+        "centered_ratio": 1.008186604152831
+      },
+      "centered_modulus_ratio": 1.7336320523764563
+    }
+  ]
+}

@@ -28,7 +28,9 @@
 
 | 问题与定理 | 先前文献基准 | 本仓库推进结果 | 论文级推导与证书 | Lean 4 形式化包 |
 |---|---|---|---|---|
-| **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
+| **全区间 1+1 素数和短间隙锐常数** $(x, x + C_*(\ln x)^2] \cap (\mathbb{P}+\mathbb{P}) \ne \emptyset$ | RH 下渐近 $O((\log x)^2)$（Kaniecki / Dudek–Gourdon，无全范围最优常数） | **全局精确最优常数 $C_* = \frac{2}{(\ln 2)^2} \in [4.162737962011,\,4.162737962012]$**（$\forall x\ge 2^{60}$ 达 $C=4$；结合 $4\times 10^{18}$ 有限验证在 $x=2$ 处取到下界 $4=2+2$） | [THEOREMS.md](tracks/wave5_1plus1_short_gap_rh/THEOREMS.md) · [optimize_short_gap.py](tracks/wave5_1plus1_short_gap_rh/optimize_short_gap.py) | [`lean/ShortGap1Plus1RH`](lean/ShortGap1Plus1RH/)（133 条声明 / 267 条内核审计定理） |
+| **零点对相关显式对数幂 1+1 例外集** $E_{\mathbb{P}}(Y)$（GRH + $\mathrm{DPC}_4(1)$） | Languasco–Perelli 定性 $O_\varepsilon(X^\varepsilon)$ 及无显式常数的对数幂陈述 | **$E_{\mathbb{P}}(2X)-E_{\mathbb{P}}(X) \le \frac{7143424}{9}(\log X)^9,\quad E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$**（保留跨特征零点交叉项，修正文献天真对角近似） | [THEOREMS.md](tracks/wave5_1plus1_zero_correlations/THEOREMS.md) · [zero_correlation_lab.py](tracks/wave5_1plus1_zero_correlations/zero_correlation_lab.py) | [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/)（38 条声明） |
+| **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$，仅用 GRH） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
 | **中心短区间例外集上界** $E(X; H)$（$|p_i - n| \le H$） | 仅渐近 $O(X^{3/2}(\log X)^3 / H)$，无显式常数 | **$E(X; H) \le \frac{243}{10}\,\frac{X^{3/2}(\log X)^3}{H}$**（$\forall X\ge 4\times 10^{18},\;\sqrt{X}\log^3 X \le H \le X/4$，块内平均约数尾项 $(7+10\log T)\tau(2n)/T$ 零损失吸收） | [SHORT_INTERVAL_GRH.md](lean/ShortIntervalGoldbach/SHORT_INTERVAL_GRH.md) · [optimize_short.py](lean/ShortIntervalGoldbach/optimize_short.py) | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/)（30 条定理） |
 | **显式 GRH 陈氏定理**（$N = p + P_2$）充分阈值 | Bordignon–Starichkova (2024)：$\log\log N \ge 14$（约 $5.22\times 10^5$ 位十进制数） | **$\log N \ge 10{,}777$**（即 **$\log\log N \ge 9.28517 < 10$**，约 $4{,}681$ 位十进制数；纯 Schoenfeld 界亦达 $\log N \ge 15{,}262$） | [THEOREMS.md](tracks/wave4_chen_sub10_push/THEOREMS.md) · [sub10_chen.py](tracks/wave4_chen_sub10_push/sub10_chen.py) | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/)（35 条定理） · [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/)（28 条定理） |
 | **Linnik–Goldbach 定理**（$N = p_1 + p_2 + \sum_{i=1}^r 2^{\nu_i}$） | GRH 下 $r=7$（Pintz–Ruzsa / Platt–Trudgian）；Li–Liu (2026) $r=5$ | **Lean 4 完整证明 $r=6$ 归约定理**；给出带符号联合小弧五幂判据比值 **$< 0.983669 < 1$**；**发现并修正 Platt–Trudgian (2014, p. 55) 常数误差**（原文 $C_2 R_0 = 1.2784421041$ 严格小于正项部分和，真实区间 $[1.27851366,\,1.27884126]$） | [THEOREMS.md](tracks/wave4_linnik_goldbach_push/THEOREMS.md) · [linnik_push.py](tracks/wave4_linnik_goldbach_push/linnik_push.py) | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/)（15 条定理） |
@@ -45,37 +47,43 @@
      $$\left|\sum_{q\le\sqrt{N}} Z_1(q)\right| \ll N \cdot \frac{N}{\varphi(N)} (\log N)^{-\delta_0} (\log\log N)^{\delta_0-1} \qquad (\delta_0 = 1 - \tfrac{1+\ln\ln 2}{\ln 2} = 0.086071332\dots),$$
      对全体偶数一致为 $O(N(\frac{\log\log N}{\log N})^{\delta_0})$，且在 $N \in (X, 2X]$ 均方根意义下于 GRH 下降至 $O(X^{3/4}\log^2 X)$（见 [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/)，77 条声明，自建 Cauchy 实数完备有序域与自然对数证明连续鞍点最优性与 $\delta_0$ 精度界；[THEOREMS.md](tracks/wave5_z1_ford_grh_push/THEOREMS.md)）；
    - 在 [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/)（219 条定理）中构造特征零具体分圆相位环，无条件形式化证明 Vaughan 恒等式、Kluyver–Ramanujan 公式、三 Gauss 和坍缩 `(F4)/(F13)/(F14)`（含 $N=512,d=1,\ell=3 \implies -1/4$ 内核符号验证）以及 Kloosterman 非单位提升 `(M5)` 与完成公式；
-   - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失。
+   - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失；
+   - 在 [Track Y1](tracks/wave5_1plus1_dispersion_deligne/THEOREMS.md) 与 [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/)（113 条声明）中完成无互素限制 Kloosterman 重组 `(Y1)`、BFI 弥散 + Poisson 完全三变量相关和 $\mathcal{K}_q$ 的精确穿孔射影直线 Weil/Deligne 界 $4p^{3/2}$ 与退化纤维分类，建立从双线性 Kloosterman 弥散判据直达 **1+1 强二元哥德巴赫猜想**的端到端形式化桥；
+   - 在 [Track Y5](tracks/wave5_1plus1_ramanujan_circle/THEOREMS.md) 与 [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/)（168 条声明）中建立精确分圆环离散圆法恒等式、分母加权 Ramanujan–Fourier 平均与高次素数幂精确剥离，给出无连续分析截断的真素数 `1+1` 存在判据。
 4. **Harman 向量筛线性规划对偶证书与窄窗口双线性临界指数**：
    - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（有理证书 $7357783/10000000$）；
    - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）。
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（627 Public Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（14 包 · 1,079 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
-| Lean 4 包路径 | 公开声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
+| Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
+| [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
+| [`lean/ShortGap1Plus1RH`](lean/ShortGap1Plus1RH/) | **133** | 素数矩配对方差不等式、56 格对称有理网格证书、$x=2$ 最优性下界与 `every_short_interval_contains_1plus1_goldbach_of_moments`（$C_* = 2/(\ln 2)^2$） | `0 / 0 / 0` |
+| [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/) | **113** | Kloosterman 重组 `(Y1)`、有限弥散与移位相关恒等式 `(Y6)`、素数幂剥离与 `typeII_kloosterman_bound_implies_strong_goldbach_1plus1` | `0 / 0 / 0` |
 | [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
 | [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/) | **77** | 光滑/粗糙唯一分解、除数重排 `F7` 与居中 Ramanujan 恒等式 `F5`、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $0.0860713<\delta_0<0.0860714$ | `0 / 0 / 0` |
+| [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/) | **38** | 主次弧预算组合、素数幂剥离与显式对数十次幂 1+1 例外集上界（$\frac{14286848}{9}(\log Y)^{10}$） | `0 / 0 / 0` |
 | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/) | **35** | 二倍区间归纳余量 `uniform_margin`、模数预算精确下限 `previous_level_fails`（$10776$ 失效）、`chen_theorem_sub_ten`（$\log N \ge 10{,}777$，$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
 | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/) | **30** | 块覆盖聚合、块内约数和 `block_divisor_mass`、显式中心短区间上界 `short_goldbach_explicit`（$\frac{243}{10}X^{3/2}L^3/H$） | `0 / 0 / 0` |
 | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/) | **28** | Bonferroni 乘积余项界与反例、预筛误差转移、有理中点求积、`chen_theorem_above_threshold`（覆盖 $\log\log N \ge 10.82$） | `0 / 0 / 0` |
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 10 包）** | **627** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 14 包）** | **1,079** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in GaussKloostermanDuality RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH ZeroCorrelation1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -101,3 +109,9 @@ done
   - [`tracks/wave3_chen_further_push/`](tracks/wave3_chen_further_push/) — 显式 GRH 陈氏定理推进至 $\log N \ge 50{,}000$（$\log\log N \ge 10.82$）
   - [`tracks/wave3_kloosterman_gl2_attack/`](tracks/wave3_kloosterman_gl2_attack/) — $GL(2)$ Kuznetsov 谱分析与临界模数块 Type-I 消去
   - [`tracks/wave4_linnik_goldbach_push/`](tracks/wave4_linnik_goldbach_push/) — Linnik–Goldbach 六幂/五幂证书与 $C_2 R_0$ 文献常数修正
+  - [`tracks/wave4_chen_sub10_push/`](tracks/wave4_chen_sub10_push/) — 显式 GRH 陈氏定理突破 $\log\log N < 10$（$\log N \ge 10{,}777$）
+  - [`tracks/wave5_z1_ford_grh_push/`](tracks/wave5_z1_ford_grh_push/) — 单零点混合项 $Z_1(q)$ 的 Ford 连续鞍点最优性与无条件上界
+  - [`tracks/wave5_1plus1_dispersion_deligne/`](tracks/wave5_1plus1_dispersion_deligne/) — 1+1 Kloosterman 重组、BFI 弥散与穿孔射影直线 Weil/Deligne 界
+  - [`tracks/wave5_1plus1_short_gap_rh/`](tracks/wave5_1plus1_short_gap_rh/) — RH 下全范围 1+1 短间隙最优常数 $C_* = 2/(\ln 2)^2$
+  - [`tracks/wave5_1plus1_zero_correlations/`](tracks/wave5_1plus1_zero_correlations/) — 跨特征零点对相关与显式 $(\log Y)^{10}$ 真素数 1+1 例外集
+  - [`tracks/wave5_1plus1_ramanujan_circle/`](tracks/wave5_1plus1_ramanujan_circle/) — 分圆环离散圆法恒等式与 Ramanujan–Fourier 真素数 1+1 判据

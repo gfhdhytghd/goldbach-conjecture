@@ -1,0 +1,6 @@
+name = "ShortGap1Plus1RH"
+version = "0.1.0"
+defaultTargets = ["ShortGap1Plus1RH"]
+
+[[lean_lib]]
+name = "ShortGap1Plus1RH"
