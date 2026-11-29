@@ -1,0 +1,7 @@
+name = "BuchstabCenteredShort1Plus1"
+version = "0.1.0"
+leanOptions = { warningAsError = true }
+defaultTargets = ["BuchstabCenteredShort1Plus1"]
+
+[[lean_lib]]
+name = "BuchstabCenteredShort1Plus1"

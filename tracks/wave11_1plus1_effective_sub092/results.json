@@ -1,0 +1,520 @@
+{
+  "finite_euler_products": {
+    "by_discriminant": [
+      {
+        "D": -40,
+        "max_squared_ratio_after_removing_K": "225/289",
+        "nonzero_unmatched_slots": 24918,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 960,
+        "targets": 17100,
+        "zero": 16864
+      },
+      {
+        "D": -39,
+        "max_squared_ratio_after_removing_K": "184041/525625",
+        "nonzero_unmatched_slots": 36422,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 728,
+        "targets": 17100,
+        "zero": 9143
+      },
+      {
+        "D": -35,
+        "max_squared_ratio_after_removing_K": "275625/395641",
+        "nonzero_unmatched_slots": 36618,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 600,
+        "targets": 17100,
+        "zero": 8898
+      },
+      {
+        "D": -31,
+        "max_squared_ratio_after_removing_K": "808201/811801",
+        "nonzero_unmatched_slots": 28279,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 29,
+        "targets": 17100,
+        "zero": 5676
+      },
+      {
+        "D": -24,
+        "max_squared_ratio_after_removing_K": "9/25",
+        "nonzero_unmatched_slots": 22926,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1240,
+        "targets": 17100,
+        "zero": 16904
+      },
+      {
+        "D": -23,
+        "max_squared_ratio_after_removing_K": "233289/235225",
+        "nonzero_unmatched_slots": 28980,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 42,
+        "targets": 17100,
+        "zero": 5879
+      },
+      {
+        "D": -20,
+        "max_squared_ratio_after_removing_K": "225/289",
+        "nonzero_unmatched_slots": 24918,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1200,
+        "targets": 17100,
+        "zero": 16659
+      },
+      {
+        "D": -19,
+        "max_squared_ratio_after_removing_K": "104329/105625",
+        "nonzero_unmatched_slots": 29193,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 51,
+        "targets": 17100,
+        "zero": 6057
+      },
+      {
+        "D": -15,
+        "max_squared_ratio_after_removing_K": "81/289",
+        "nonzero_unmatched_slots": 32958,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1000,
+        "targets": 17100,
+        "zero": 10136
+      },
+      {
+        "D": -11,
+        "max_squared_ratio_after_removing_K": "9801/10201",
+        "nonzero_unmatched_slots": 28581,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 90,
+        "targets": 17100,
+        "zero": 6434
+      },
+      {
+        "D": -8,
+        "max_squared_ratio_after_removing_K": "1",
+        "nonzero_unmatched_slots": 14886,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 600,
+        "targets": 17100,
+        "zero": 16856
+      },
+      {
+        "D": -7,
+        "max_squared_ratio_after_removing_K": "1225/1369",
+        "nonzero_unmatched_slots": 26586,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 240,
+        "targets": 17100,
+        "zero": 6936
+      },
+      {
+        "D": -4,
+        "max_squared_ratio_after_removing_K": "1",
+        "nonzero_unmatched_slots": 14886,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 840,
+        "targets": 17100,
+        "zero": 16596
+      },
+      {
+        "D": -3,
+        "max_squared_ratio_after_removing_K": "9/25",
+        "nonzero_unmatched_slots": 22926,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 640,
+        "targets": 17100,
+        "zero": 8547
+      },
+      {
+        "D": 1,
+        "max_squared_ratio_after_removing_K": "1",
+        "nonzero_unmatched_slots": 14886,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 0,
+        "targets": 17100,
+        "zero": 5489
+      },
+      {
+        "D": 5,
+        "max_squared_ratio_after_removing_K": "225/289",
+        "nonzero_unmatched_slots": 24918,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 360,
+        "targets": 17100,
+        "zero": 7634
+      },
+      {
+        "D": 8,
+        "max_squared_ratio_after_removing_K": "1",
+        "nonzero_unmatched_slots": 14886,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 600,
+        "targets": 17100,
+        "zero": 16856
+      },
+      {
+        "D": 12,
+        "max_squared_ratio_after_removing_K": "9/25",
+        "nonzero_unmatched_slots": 22926,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1480,
+        "targets": 17100,
+        "zero": 16734
+      },
+      {
+        "D": 13,
+        "max_squared_ratio_after_removing_K": "20449/21025",
+        "nonzero_unmatched_slots": 28382,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 88,
+        "targets": 17100,
+        "zero": 6244
+      },
+      {
+        "D": 17,
+        "max_squared_ratio_after_removing_K": "65025/66049",
+        "nonzero_unmatched_slots": 29421,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 45,
+        "targets": 17100,
+        "zero": 6063
+      },
+      {
+        "D": 21,
+        "max_squared_ratio_after_removing_K": "441/1369",
+        "nonzero_unmatched_slots": 34626,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 880,
+        "targets": 17100,
+        "zero": 9712
+      },
+      {
+        "D": 24,
+        "max_squared_ratio_after_removing_K": "9/25",
+        "nonzero_unmatched_slots": 22926,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1240,
+        "targets": 17100,
+        "zero": 16904
+      },
+      {
+        "D": 28,
+        "max_squared_ratio_after_removing_K": "1225/1369",
+        "nonzero_unmatched_slots": 26586,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 1080,
+        "targets": 17100,
+        "zero": 16623
+      },
+      {
+        "D": 29,
+        "max_squared_ratio_after_removing_K": "613089/616225",
+        "nonzero_unmatched_slots": 28284,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 54,
+        "targets": 17100,
+        "zero": 5867
+      },
+      {
+        "D": 33,
+        "max_squared_ratio_after_removing_K": "88209/255025",
+        "nonzero_unmatched_slots": 36621,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 730,
+        "targets": 17100,
+        "zero": 9333
+      },
+      {
+        "D": 37,
+        "max_squared_ratio_after_removing_K": "1677025/1682209",
+        "nonzero_unmatched_slots": 27571,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 35,
+        "targets": 17100,
+        "zero": 5670
+      },
+      {
+        "D": 40,
+        "max_squared_ratio_after_removing_K": "225/289",
+        "nonzero_unmatched_slots": 24918,
+        "pairs": 285,
+        "shared_at_divisors_of_target": 960,
+        "targets": 17100,
+        "zero": 16864
+      }
+    ],
+    "direct_free_factor_checks": {
+      "prime_power_frequencies": 1457,
+      "prime_upper_bound": 120,
+      "primes": 30
+    },
+    "distinct_global_profiles": 786,
+    "distinct_local_gauss_tables": 248,
+    "fundamental_discriminants": [
+      -40,
+      -39,
+      -35,
+      -31,
+      -24,
+      -23,
+      -20,
+      -19,
+      -15,
+      -11,
+      -8,
+      -7,
+      -4,
+      -3,
+      1,
+      5,
+      8,
+      12,
+      13,
+      17,
+      21,
+      24,
+      28,
+      29,
+      33,
+      37,
+      40
+    ],
+    "pair_targets": 461700,
+    "pairs": 7695,
+    "pole_discriminant": 1,
+    "pole_example_m_three_halves_fails": {
+      "c": 5,
+      "d": 5,
+      "gcd_envelope_squared": "1/25",
+      "n": 2,
+      "proposed_squared": "1/125",
+      "r": 1
+    },
+    "primitive_characters_by_conductor": {
+      "1": 1,
+      "10": 0,
+      "11": 9,
+      "12": 1,
+      "13": 11,
+      "14": 0,
+      "15": 3,
+      "16": 4,
+      "17": 15,
+      "18": 0,
+      "19": 17,
+      "2": 0,
+      "20": 3,
+      "21": 5,
+      "22": 0,
+      "23": 21,
+      "24": 2,
+      "25": 16,
+      "26": 0,
+      "27": 12,
+      "28": 5,
+      "29": 27,
+      "3": 1,
+      "30": 0,
+      "31": 29,
+      "32": 8,
+      "33": 9,
+      "34": 0,
+      "35": 15,
+      "36": 4,
+      "37": 35,
+      "38": 0,
+      "39": 11,
+      "4": 1,
+      "40": 6,
+      "5": 3,
+      "6": 0,
+      "7": 5,
+      "8": 2,
+      "9": 4
+    },
+    "target_interval": [
+      2,
+      120,
+      2
+    ]
+  },
+  "rational_schedule": {
+    "B": "131/20",
+    "continuous_regions": {
+      "large_conductor_vertices": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/2"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "small_conductor_polygons": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ]
+      ],
+      "v_endpoints": [
+        "0",
+        "1/5"
+      ]
+    },
+    "derivative_order": 40001,
+    "e": "1/10000",
+    "f": "1/2",
+    "hypothetical_hybrid_repulsion": [
+      {
+        "B": "6",
+        "Jutila_density_right_endpoint": "1/5",
+        "assumptions": [
+          "effective common-modulus slope 2+e through v=1/5 with polynomial heights"
+        ],
+        "margins": {
+          "bulk_integral_slope": "11/6",
+          "deep": "3/4",
+          "exc": "1/5",
+          "exc_low": "1",
+          "exc_middle": "7/20",
+          "extended_density_weight": "7/20",
+          "pole": "9/20",
+          "pole_low": "1",
+          "pole_middle": "11/20",
+          "square_root": "3/40",
+          "square_root_low": "1/2",
+          "square_root_middle": "11/40",
+          "weight": "1/4"
+        },
+        "pre_slack": "11/12"
+      },
+      {
+        "B": "277/50",
+        "Jutila_density_right_endpoint": "11/50",
+        "assumptions": [
+          "effective common-modulus slope 2+e through v=1/5 with polynomial heights",
+          "effective log-free density with coefficient 2+e through v=11/50"
+        ],
+        "margins": {
+          "bulk_integral_slope": "280717/186050",
+          "deep": "13/25",
+          "exc": "5998/38125",
+          "exc_low": "27/50",
+          "exc_middle": "129/500",
+          "extended_density_weight": "31/100",
+          "pole": "32621/76250",
+          "pole_low": "27/50",
+          "pole_middle": "229/500",
+          "square_root": "3609/305000",
+          "square_root_low": "1/25",
+          "square_root_middle": "183/1000",
+          "weight": "51/244"
+        },
+        "pre_slack": "252/277"
+      }
+    ],
+    "incorrect_theta_only_cut": [
+      "1/15",
+      "1/30"
+    ],
+    "power_boxes": 10000,
+    "pre_slack": "121/131",
+    "s": "1/10000",
+    "strict_margins": {
+      "bulk": "29/500",
+      "cofactor_capacity": "49807/200000",
+      "completion": "1/4",
+      "concrete_slack": "11/32750",
+      "exc_density": "924997/100000000",
+      "exceptional": {
+        "cut": "1/14",
+        "intermediate_strip": "1/350",
+        "k": "351/100",
+        "k_padding": "3789993/700000000",
+        "power_of_Delta": "1001/1000",
+        "small_strip": "2649/100000"
+      },
+      "large_conductor_density": "919997/100000000",
+      "large_conductor_repulsion": "1879997/300000000",
+      "large_r": {
+        "cut": "1/18",
+        "intermediate_strip": "127/900",
+        "k": "601/100",
+        "k_padding": "1879997/300000000",
+        "power_of_Delta": "1/4",
+        "small_strip": "83/80"
+      },
+      "left_of_half": "10247/10000",
+      "linear_relative_power": "1/1000",
+      "mismatch_capacity": "4999/50000",
+      "moderate": "51/10",
+      "montgomery_padding": "37/4000",
+      "nonstationary_tail": "5/4",
+      "pole": {
+        "cut": "1/18",
+        "intermediate_strip": "1/450",
+        "k": "451/100",
+        "k_padding": "1894997/300000000",
+        "power_of_Delta": "1001/1000",
+        "small_strip": "2549/100000"
+      },
+      "pole_density": "929997/100000000",
+      "quadratic": {
+        "cut": "1/18",
+        "intermediate_strip": "29/1800",
+        "k": "451/100",
+        "k_padding": "1894997/300000000",
+        "power_of_Delta": "501/1000",
+        "small_strip": "28049/100000"
+      },
+      "quadratic_relative_power": "1/500",
+      "reg_density": "919997/100000000"
+    },
+    "target_powers": [
+      "12/13 + epsilon",
+      "231/250",
+      "25/27 + epsilon",
+      "463/500"
+    ],
+    "width": "20/131"
+  }
+}
