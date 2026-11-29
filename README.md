@@ -49,6 +49,7 @@
    - 在 [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/)（219 条定理）中构造特征零具体分圆相位环，无条件形式化证明 Vaughan 恒等式、Kluyver–Ramanujan 公式、三 Gauss 和坍缩 `(F4)/(F13)/(F14)`（含 $N=512,d=1,\ell=3 \implies -1/4$ 内核符号验证）以及 Kloosterman 非单位提升 `(M5)` 与完成公式；
    - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失；
    - 在 [Track Y1](tracks/wave5_1plus1_dispersion_deligne/THEOREMS.md) 与 [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/)（113 条声明）中完成无互素限制 Kloosterman 重组 `(Y1)`、BFI 弥散 + Poisson 完全三变量相关和 $\mathcal{K}_q$ 的精确穿孔射影直线 Weil/Deligne 界 $4p^{3/2}$ 与退化纤维分类，建立从双线性 Kloosterman 弥散判据直达 **1+1 强二元哥德巴赫猜想**的端到端形式化桥；
+   - 在 [Track AA1](tracks/wave7_1plus1_kuznetsov_kloosterman/THEOREMS.md) 与 [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/)（265 条声明 / 784 条内核审计定理）中证明临界模数 $q \ge 2\eta\sqrt{N}$ 上 DFI 负支核 $h_- \equiv 0$（精确 $\beta=0$ 分离与互补因子分解 $R_w = \mathcal{L}_+ - \mathcal{C}_{\mathrm{off}}$），并通过仅对 $m$ 作保符号跨模数弥散将均衡块自配对对角指数从 $1$ 压降至 $3/4$（互素异模零频严格为零、可逆非零频率归一化幅值恒为 $1$；高水平 $b_1\ge N^\delta$ 谱大筛指数降至 $1-\delta/2$）；
    - 在 [Track Y5](tracks/wave5_1plus1_ramanujan_circle/THEOREMS.md) 与 [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/)（168 条声明）中建立精确分圆环离散圆法恒等式、分母加权 Ramanujan–Fourier 平均与高次素数幂精确剥离，给出无连续分析截断的真素数 `1+1` 存在判据；
    - 在 [Track Z1](tracks/wave6_1plus1_goldston_majorant/THEOREMS.md)（及 [RMS.md](tracks/wave6_1plus1_goldston_majorant/RMS.md)）与 [`lean/TruncatedGoldston1Plus1`](lean/TruncatedGoldston1Plus1/)（36 条声明）中证明逐点截断除数等价定理 $N = p + q \iff E_R(N) > P_N - A_R(N)$，发现 $A_R = 2(\Lambda*\Lambda_R) - (\Lambda_R*\Lambda_R)$ 中两项一维截断误差在 GRH 下精确抵消至 $O_\varepsilon(N^{1-\delta+\varepsilon})$，并给出上筛系数 $\kappa(2-\kappa)$ 在 $\kappa=2$ 处的精确零点；
    - 在 [Track Z2](tracks/wave6_1plus1_transference_obstruction/THEOREMS.md) 与 [`lean/TransferenceThreshold1Plus1`](lean/TransferenceThreshold1Plus1/)（73 条声明）中构造反射对径反例族（去中点精确半密度 $1/2$、满足一切 $p>2$ 傅里叶限制估计但二元表示恒为零；含中点且前 $W$ 阶原特征傅里叶系数归零时极小值精确为 $(1-\frac{1}{2W})^2$），并证明逐点混合卷积超半阈值定理 $(f*f)(N) \ge 2(f*\nu)(N) - (\nu*\nu)(N)$ 与真素数 `1+1` 转移充分判据。
@@ -59,12 +60,13 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（17 包 · 1,367 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（18 包 · 1,632 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
+| [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/) | **265** | DFI 临界模数负支核归零与互补因子恒等式、保符号跨模数最小公倍数补全 $\mathcal{K}_{p,r}$、互素单相位分解与 `1+1` 强哥德巴赫形式化桥 | `0 / 0 / 0` |
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
 | [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
 | [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
@@ -82,14 +84,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 17 包）** | **1,367** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 18 包）** | **1,632** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH TransferenceThreshold1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH TransferenceThreshold1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -124,3 +126,4 @@ done
   - [`tracks/wave5_1plus1_ramanujan_circle/`](tracks/wave5_1plus1_ramanujan_circle/) — 分圆环离散圆法恒等式与 Ramanujan–Fourier 真素数 1+1 判据
   - [`tracks/wave6_1plus1_goldston_majorant/`](tracks/wave6_1plus1_goldston_majorant/) — Goldston–Pintz 截断除数逼近、一维截断抵消与真素数 1+1 逐点等价判据
   - [`tracks/wave6_1plus1_transference_obstruction/`](tracks/wave6_1plus1_transference_obstruction/) — 二元转移原理的对径 $\alpha=1/2$ 障碍、中点极值与逐点混合卷积超半定理
+  - [`tracks/wave7_1plus1_kuznetsov_kloosterman/`](tracks/wave7_1plus1_kuznetsov_kloosterman/) — DFI 临界模数核解耦与保符号跨模数 Kloosterman 弥散
