@@ -1,0 +1,6 @@
+name = "CharacterQuotientExceptional1Plus1"
+version = "0.1.0"
+defaultTargets = ["CharacterQuotientExceptional1Plus1"]
+
+[[lean_lib]]
+name = "CharacterQuotientExceptional1Plus1"

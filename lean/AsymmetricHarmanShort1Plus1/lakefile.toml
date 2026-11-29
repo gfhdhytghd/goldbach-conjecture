@@ -1,0 +1,7 @@
+name = "AsymmetricHarmanShort1Plus1"
+version = "0.1.0"
+leanOptions = { warningAsError = true }
+defaultTargets = ["AsymmetricHarmanShort1Plus1"]
+
+[[lean_lib]]
+name = "AsymmetricHarmanShort1Plus1"
