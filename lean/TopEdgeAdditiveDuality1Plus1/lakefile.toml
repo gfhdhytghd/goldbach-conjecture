@@ -1,0 +1,9 @@
+name = "TopEdgeAdditiveDuality1Plus1"
+version = "0.1.0"
+defaultTargets = ["TopEdgeAdditiveDuality1Plus1"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "TopEdgeAdditiveDuality1Plus1"
