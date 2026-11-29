@@ -1,0 +1,6 @@
+name = "GoldenRoughChowla1Plus1"
+version = "0.1.0"
+defaultTargets = ["GoldenRoughChowla1Plus1"]
+
+[[lean_lib]]
+name = "GoldenRoughChowla1Plus1"

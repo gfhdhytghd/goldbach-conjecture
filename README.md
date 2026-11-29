@@ -67,11 +67,12 @@
    - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）；
    - 在 [Track Y3](tracks/wave5_1plus1_bilinear_phase_diagram/THEOREMS.md) 与 [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/)（179 条声明）中完成十格双线性相图与真素数 `1+1` 算术归约，**推翻“一维与二维双线性破奇偶阈值普遍等价”的猜想**：证明在 $\vartheta_I = 4/7$、窗口 $[29/100, 31/100]$ 处一维极小值为 $0$，而双向条件耦合二维 `1+1` 极小值严格为正 $\frac{54439}{102400} > 0$，并给出十格模型下等价成立的充要条件；
    - 在 [Track AA4](tracks/wave7_1plus1_buchstab_switching/THEOREMS.md) 与 [`lean/BuchstabSwitching1Plus1`](lean/BuchstabSwitching1Plus1/)（57 条声明 / 150 条内核审计定理）中建立 $z > N^{1/3}$ 处精确两步粗数/半素数分解与双换筛恒等式 $(a*a)(N) = (a*r)(N) - (r*b)(N) + (b*b)(N) = (r*r)(N) - 2(r*b)(N) + (b*b)(N)$，证明在 GEH 极限下连续区间 $1/3 < \gamma < 1/2$ 上两筛界精确同为 $2I(\gamma) = 2\ln\frac{1-\gamma}{\gamma}$（净差恒为零），从而将 `1+1` 强哥德巴赫猜想归约为半素数对下界 $\mathcal{Q}_{2,2} \ge c_0 W_N$ 或粗数对下界 $(r*r)(N) \ge (4I + \eta) W_N$（启发式余量精确为正平方 $(1-I)^2 \ge (1-\ln 2)^2 \approx 0.094159$）；
-   - 在 [Track AB4](tracks/wave8_1plus1_rough_chowla_duality/THEOREMS.md) 与 [`lean/RoughChowlaGoldbach1Plus1`](lean/RoughChowlaGoldbach1Plus1/)（59 条声明 / 174 条内核审计定理）中引入粗数 Liouville 函数 $\lambda r = -a + b$，证明精确主恒等式 $4(a*a)(N) = 2((a*r)-(r*b)) + (r*r)(N) + ((\lambda r)*(\lambda r))(N)$：利用 Motohashi 无条件双线性卷积筛界 $r*b \le (4I + o(1))W_N$，证明无需 GEH/RH，在临界指数 $\gamma > \frac{1}{1+e^{2-\sqrt{3}}} = 0.4334106344\dots$（$I < 2-\sqrt{3}$）上仅凭 $rr + ss > 8IW_N$ 即可提取两真素数，并证明若两渐近式的例外集提升至 $O(X^{1-\delta})$ 将直接排除任意高质量 Siegel 零点。
+   - 在 [Track AB4](tracks/wave8_1plus1_rough_chowla_duality/THEOREMS.md) 与 [`lean/RoughChowlaGoldbach1Plus1`](lean/RoughChowlaGoldbach1Plus1/)（59 条声明 / 174 条内核审计定理）中引入粗数 Liouville 函数 $\lambda r = -a + b$，证明精确主恒等式 $4(a*a)(N) = 2((a*r)-(r*b)) + (r*r)(N) + ((\lambda r)*(\lambda r))(N)$：利用 Motohashi 无条件双线性卷积筛界 $r*b \le (4I + o(1))W_N$，证明无需 GEH/RH，在临界指数 $\gamma > \frac{1}{1+e^{2-\sqrt{3}}} = 0.4334106344\dots$（$I < 2-\sqrt{3}$）上仅凭 $rr + ss > 8IW_N$ 即可提取两真素数，并证明若两渐近式的例外集提升至 $O(X^{1-\delta})$ 将直接排除任意高质量 Siegel 零点；
+   - 在 [Track AD3](tracks/wave10_1plus1_golden_rough_chowla/THEOREMS.md) 与 [`lean/GoldenRoughChowla1Plus1`](lean/GoldenRoughChowla1Plus1/)（115 条声明 / 294 条内核审计定理）中建立**对任意截断 $z \ge 2$ 成立的全阶奇偶分裂 Rough–Chowla 恒等式** $4(a*a) = 3(r*r) + (s*s) - 4(r*B_{\mathrm{even}}) - 8(r*B_{\mathrm{odd}}) + 8(B_{\mathrm{even}}*B_{\mathrm{odd}}) + 4(B_{\mathrm{odd}}*B_{\mathrm{odd}})$，证明三类对称锥线性规划极值可达性，将无条件 Motohashi BV 门槛从 `AB4` 的 $2-\sqrt{3}$ 大幅推进至**黄金比例平方根 $I_2(\gamma) < \frac{3-\sqrt{5}}{2} = \phi^{-2}$（即 $\gamma > \gamma_\phi = \frac{1}{1+e^{(3-\sqrt{5})/2}} = 0.4056528067\dots$）**；同时证明三素因子积的无条件 $\vartheta=1/2$ 分布界 $r*b_3 \le (4I_3+o(1))W_N$，揭示全阶奇偶粗数质量满足 Rosser–Iwaniec 线性筛微分差分方程，并定出全模型相变下限 $\gamma_0 = 1/u_0 = 0.2115592060\dots$。
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（30 包 · 2,920 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（31 包 · 3,035 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
@@ -84,6 +85,7 @@
 | [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
 | [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
 | [`lean/ShortGap1Plus1RH`](lean/ShortGap1Plus1RH/) | **133** | 素数矩配对方差不等式、56 格对称有理网格证书、$x=2$ 最优性下界与 `every_short_interval_contains_1plus1_goldbach_of_moments`（$C_* = 2/(\ln 2)^2$） | `0 / 0 / 0` |
+| [`lean/GoldenRoughChowla1Plus1`](lean/GoldenRoughChowla1Plus1/) | **115** | 任意截断全阶奇偶分裂 Rough–Chowla 恒等式 `all_order_identity`、三类锥极值见证、黄金比例阈值严格有理隔离与 `1+1` 提取定理 | `0 / 0 / 0` |
 | [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/) | **113** | Kloosterman 重组 `(Y1)`、有限弥散与移位相关恒等式 `(Y6)`、素数幂剥离与 `typeII_kloosterman_bound_implies_strong_goldbach_1plus1` | `0 / 0 / 0` |
 | [`lean/CharacterQuotientExceptional1Plus1`](lean/CharacterQuotientExceptional1Plus1/) | **113** | 全周期角色商正交定理 `gauss_orthogonality`、本原乘积导子判据、双误差转移与无条件有效例外集证书 $E_{\mathbb{P}}(Y)\ll_{\mathrm{eff}} Y^{0.942}$（渐近 $16/17+\varepsilon$） | `0 / 0 / 0` |
 | [`lean/TwoZoneZeroDensity1Plus1`](lean/TwoZoneZeroDensity1Plus1/) | **113** | 导子相关三区零点密度预算、`joint_box_certificate`（最小整数 $5275$）与无条件有效上界 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{10550/10551}$ | `0 / 0 / 0` |
@@ -107,14 +109,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 30 包）** | **2,920** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 31 包）** | **3,035** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -162,3 +164,4 @@ done
   - [`tracks/wave9_1plus1_character_quotient_exceptional/`](tracks/wave9_1plus1_character_quotient_exceptional/) — 无条件有效 1+1 例外集推进至 $X^{16/17+\varepsilon}$（$0.942$）、Li 证明有效化审计与角色商正交性
   - [`tracks/wave9_1plus1_asymmetric_harman_short/`](tracks/wave9_1plus1_asymmetric_harman_short/) — 非对称 Harman 下筛耦合推进无条件短区间 1+1 至 $\theta > 7/55$ 与中心 $4/7$ 子积障碍
   - [`tracks/wave10_1plus1_universal_siegel_window/`](tracks/wave10_1plus1_universal_siegel_window/) — 发散 Siegel 窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$ 逐点 1+1 定理与消去类分裂素因子重数二分
+  - [`tracks/wave10_1plus1_golden_rough_chowla/`](tracks/wave10_1plus1_golden_rough_chowla/) — 全阶奇偶分裂 Rough–Chowla 恒等式、无条件黄金比例阈值 $\gamma_\phi = 0.40565\dots$ 与四次方根相图
