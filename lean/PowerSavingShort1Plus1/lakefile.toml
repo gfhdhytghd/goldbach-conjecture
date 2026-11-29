@@ -1,0 +1,7 @@
+name = "PowerSavingShort1Plus1"
+version = "0.1.0"
+defaultTargets = ["PowerSavingShort1Plus1"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "PowerSavingShort1Plus1"

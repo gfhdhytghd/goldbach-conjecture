@@ -1,0 +1,209 @@
+{
+  "candidate": {
+    "H_as_power_of_Y": "114/341",
+    "P_as_power_of_Y": "3/1705000",
+    "compact_family_bound": {
+      "X_epsilon": "1/1000000",
+      "compact_margin": "120952497/1300000000000",
+      "deduced_zero_weight_saving": "1/12000",
+      "lambda": "1/1000000",
+      "large_conductor_discard_delta_only": "1/4000000",
+      "mesh_width": "1/1000000",
+      "u_at_or_above_half_margin": "67497/1000000"
+    },
+    "compact_uniform_margin_before_conductor_losses": "1/10400",
+    "effective_goldbach_delta": null,
+    "fixed_character_strips": [
+      {
+        "coefficient_max": "2",
+        "lower_power_margin": "0",
+        "monotonicity": "constant, touching one",
+        "u_from": "0",
+        "u_to": "1/20"
+      },
+      {
+        "coefficient_max": "2",
+        "lower_power_margin": "27/4000",
+        "monotonicity": "constant",
+        "u_from": "1/20",
+        "u_to": "1/6"
+      },
+      {
+        "coefficient_max": "15/7",
+        "lower_power_margin": "41/3360",
+        "monotonicity": "increasing",
+        "u_from": "1/6",
+        "u_to": "1/5"
+      },
+      {
+        "coefficient_max": "30/13",
+        "lower_power_margin": "1/2600",
+        "monotonicity": "increasing",
+        "u_from": "1/5",
+        "u_to": "3/10"
+      },
+      {
+        "coefficient_max": "30/13",
+        "lower_power_margin": "3/5200",
+        "monotonicity": "decreasing",
+        "u_from": "3/10",
+        "u_to": "1/2"
+      }
+    ],
+    "height_exponent": "173/400",
+    "height_margin": "1/1200",
+    "margin_over_17_30": "1/600",
+    "margin_over_y_thirds": "1/1800",
+    "near_one": {
+      "infimum_of_density_power_margin": "0",
+      "optimistic_relative_repulsion_exponent": "27/173"
+    },
+    "product_only": "17/90",
+    "short_prime_exponent": "341/600",
+    "theta": "19/100",
+    "u_above_half": {
+      "total_count_margin": "27/400"
+    },
+    "unconditional_goldbach_delta": null
+  },
+  "detector": {
+    "M_over_eta_log_T_limiting_bounds": [
+      "32760000/909091",
+      "135677/3750"
+    ],
+    "maximum_polynomial_arc_exponent_in_implication": "1/1000",
+    "prefactor_exponent_at_most": "100 eta",
+    "prime_support_powers_of_T": [
+      3,
+      410
+    ],
+    "raw_clipped_implication": "fixed zero-free strip for zeta, conditional on the uniform local power bound",
+    "uncut_peak_geometry": {
+      "H": 1048576,
+      "P": 16,
+      "Y": 1099511627776,
+      "minor_center": "1/34359738368",
+      "zero_peak_endpoint": "1/17592186044416"
+    }
+  },
+  "finite_fourier": {
+    "cyclic_group_order": 4,
+    "exact_complex_examples": 240,
+    "nonempty_minor_masks": 15
+  },
+  "finite_goldbach": {
+    "actual_two_prime_misses": 0,
+    "allows_2_plus_2": true,
+    "dyadic_prime_misses_with_multiplicity": 2642,
+    "primitive_quadratic_conductors_tested": 668,
+    "restricted_prime_windows": 468,
+    "retained_misses_charged_to_energy": 1750
+  },
+  "full_scale_effective_examples": [
+    {
+      "B": "601/100",
+      "J0": 32000,
+      "e_and_s": "1/32000",
+      "effective_delta_on_X": "1/9600",
+      "exception_count_exponent": "1603/1920",
+      "f": "1/600",
+      "integrations_by_parts": 128002,
+      "positive_margins": {
+        "above_half": "96391/96000",
+        "completion": "399/400",
+        "discard_after_slack": "22571/144240000",
+        "endpoint_after_slack": "200371/240000",
+        "high_zero_tail": "143923/96000",
+        "large_conductor_repulsion": "4949374552785/9880092068824",
+        "no_close_zero_common_modulus": "3598",
+        "one_fifth_to_half": "239/1200",
+        "prime_power_removal": "721/240",
+        "primitive_induction": "4211/1200",
+        "retained_energy_after_slack": "47657/48080000",
+        "shifted_line_integral": "5417/1200",
+        "shifted_line_residue": "4211/1200",
+        "small_conductor_repulsion": "902579321/4948471973464",
+        "u0_to_one_fifth": "228469331/1646592000000"
+      },
+      "theta": "167/200",
+      "u0": "7/14472",
+      "w": "100/601"
+    },
+    {
+      "B": "32/5",
+      "J0": 1000,
+      "e_and_s": "1/1000",
+      "effective_delta_on_X": "1/240",
+      "exception_count_exponent": "43/48",
+      "f": "1/15",
+      "integrations_by_parts": 4002,
+      "positive_margins": {
+        "above_half": "3491/3000",
+        "completion": "9/10",
+        "discard_after_slack": "67/12000",
+        "endpoint_after_slack": "5371/6000",
+        "high_zero_tail": "4403/3000",
+        "large_conductor_repulsion": "11954985/22192088",
+        "no_close_zero_common_modulus": "88",
+        "one_fifth_to_half": "367/1500",
+        "prime_power_removal": "19/6",
+        "primitive_induction": "58/15",
+        "retained_energy_after_slack": "41/1000",
+        "shifted_line_integral": "76/15",
+        "shifted_line_residue": "58/15",
+        "small_conductor_repulsion": "1384861/154029944",
+        "u0_to_one_fifth": "778993/144000000"
+      },
+      "theta": "9/10",
+      "u0": "7/432",
+      "w": "5/32"
+    },
+    {
+      "B": "7",
+      "J0": 1000,
+      "e_and_s": "1/1000",
+      "effective_delta_on_X": "1/96",
+      "exception_count_exponent": "95/96",
+      "f": "1/6",
+      "integrations_by_parts": 4002,
+      "positive_margins": {
+        "above_half": "4241/3000",
+        "completion": "3/4",
+        "discard_after_slack": "197/16800",
+        "endpoint_after_slack": "2371/2400",
+        "high_zero_tail": "4253/3000",
+        "large_conductor_repulsion": "2990997/4973968",
+        "no_close_zero_common_modulus": "34",
+        "one_fifth_to_half": "118/375",
+        "prime_power_removal": "41/12",
+        "primitive_induction": "53/12",
+        "retained_energy_after_slack": "599/5600",
+        "shifted_line_integral": "71/12",
+        "shifted_line_residue": "53/12",
+        "small_conductor_repulsion": "87029/2903968",
+        "u0_to_one_fifth": "108777/8000000"
+      },
+      "theta": "1",
+      "u0": "7/216",
+      "w": "1/7"
+    }
+  ],
+  "large_exceptional_conductor_example": {
+    "conditional_exception_exponent": "189/1000",
+    "conductor_max_power": "1/20",
+    "conductor_min_power": "1/1000",
+    "requires": "Matomaki-Merikoski Theorem 1.4 with sufficiently large eta on this block",
+    "theta": "19/100"
+  },
+  "progressions": {
+    "nonempty_hits_with_spacing_over_length": 78675,
+    "rational_power_cases": 284544,
+    "singleton": {
+      "count": 1,
+      "d": 101,
+      "h": 1,
+      "x": 100
+    },
+    "windows_times_moduli": 301056
+  }
+}
