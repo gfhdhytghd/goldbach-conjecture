@@ -1,0 +1,1302 @@
+{
+  "density": {
+    "Ingham_Huxley": {
+      "cap": "12/5",
+      "unique_argmax": "3/4",
+      "branches": [
+        {
+          "sigma": [
+            "1/2",
+            "3/4"
+          ],
+          "numerator": 3,
+          "denominator_coefficients": [
+            2,
+            -1
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "3/5",
+            "0"
+          ],
+          "equality_endpoints": [
+            "3/4"
+          ]
+        },
+        {
+          "sigma": [
+            "3/4",
+            "5/6"
+          ],
+          "numerator": 3,
+          "denominator_coefficients": [
+            -1,
+            3
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "0",
+            "3/5"
+          ],
+          "equality_endpoints": [
+            "3/4"
+          ]
+        },
+        {
+          "sigma": [
+            "5/6",
+            "1"
+          ],
+          "numerator": 2,
+          "denominator_coefficients": [
+            1,
+            0
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "2/5",
+            "2/5"
+          ],
+          "equality_endpoints": []
+        }
+      ]
+    },
+    "Ingham_Guth_Maynard_Huxley": {
+      "cap": "30/13",
+      "unique_argmax": "7/10",
+      "branches": [
+        {
+          "sigma": [
+            "1/2",
+            "7/10"
+          ],
+          "numerator": 3,
+          "denominator_coefficients": [
+            2,
+            -1
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "6/13",
+            "0"
+          ],
+          "equality_endpoints": [
+            "7/10"
+          ]
+        },
+        {
+          "sigma": [
+            "7/10",
+            "4/5"
+          ],
+          "numerator": 15,
+          "denominator_coefficients": [
+            3,
+            5
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "0",
+            "15/13"
+          ],
+          "equality_endpoints": [
+            "7/10"
+          ]
+        },
+        {
+          "sigma": [
+            "4/5",
+            "5/6"
+          ],
+          "numerator": 3,
+          "denominator_coefficients": [
+            -1,
+            3
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "3/13",
+            "6/13"
+          ],
+          "equality_endpoints": []
+        },
+        {
+          "sigma": [
+            "5/6",
+            "1"
+          ],
+          "numerator": 2,
+          "denominator_coefficients": [
+            1,
+            0
+          ],
+          "cap_times_denominator_minus_numerator_at_endpoints": [
+            "4/13",
+            "4/13"
+          ],
+          "equality_endpoints": []
+        }
+      ]
+    },
+    "class_I_switch_cleared_quadratic": {
+      "coefficients_ascending": [
+        141,
+        -375,
+        250
+      ],
+      "completed_square": {
+        "multiplier": 250,
+        "center": "3/4",
+        "minimum": "3/8"
+      },
+      "applies_on": [
+        "7/10",
+        "4/5"
+      ]
+    },
+    "exponents": {
+      "old_all_interval_PNT": "7/12",
+      "new_all_interval_PNT": "17/30",
+      "old_PP_restricted": "7/36",
+      "updated_PP_restricted": "17/90",
+      "updated_restricted_with_MRT_local_minor": "68/495",
+      "unrestricted_full_asymptotic_MRT_1_3_iv": "8/33",
+      "unrestricted_full_asymptotic_inferred_from_density_substitution": null,
+      "centered_raw_minor_at_17_over_30_established_here": false
+    }
+  },
+  "census": {
+    "interval_convention": "[X, X + floor(X^theta)]",
+    "representation_convention": "unordered pairs p<=q; two prime summands; equality allowed",
+    "centered_radius_per_even_target_n": "floor(n^(17/30))",
+    "largest_left_endpoint": 200000,
+    "largest_upper_endpoint": 201236,
+    "distinct_even_targets_up_to_last_start": {
+      "interval_closed": [
+        4,
+        200000
+      ],
+      "even_targets": 99999,
+      "unrestricted": {
+        "representations": 88689688,
+        "exceptions": 0,
+        "least_representations_per_target": 1
+      },
+      "centered": {
+        "representations": 1103070,
+        "exceptions": 86,
+        "least_representations_per_target": 0
+      }
+    },
+    "centered_exceptions_through_largest_upper_endpoint": [
+      44,
+      92,
+      116,
+      272,
+      292,
+      476,
+      530,
+      536,
+      572,
+      616,
+      682,
+      688,
+      724,
+      796,
+      824,
+      968,
+      992,
+      1016,
+      1052,
+      1106,
+      1152,
+      1468,
+      1576,
+      1724,
+      1808,
+      1832,
+      1862,
+      1922,
+      2228,
+      2312,
+      2666,
+      2764,
+      2830,
+      3182,
+      3382,
+      3412,
+      3436,
+      3472,
+      3502,
+      3526,
+      3550,
+      3562,
+      3652,
+      3706,
+      3836,
+      4432,
+      4528,
+      4952,
+      5036,
+      5048,
+      5612,
+      5696,
+      5726,
+      5732,
+      5780,
+      6044,
+      6194,
+      6196,
+      6316,
+      6352,
+      6844,
+      7102,
+      7718,
+      7802,
+      8194,
+      10262,
+      11206,
+      11456,
+      13156,
+      13246,
+      14132,
+      14222,
+      14488,
+      14548,
+      16822,
+      17008,
+      17158,
+      20504,
+      20648,
+      20684,
+      21814,
+      37052,
+      45128,
+      49552,
+      61456,
+      80144
+    ],
+    "all_distinct_even_targets_including_last_window": {
+      "interval_closed": [
+        4,
+        201236
+      ],
+      "even_targets": 100617,
+      "unrestricted": {
+        "representations": 89684967,
+        "exceptions": 0,
+        "least_representations_per_target": 1
+      },
+      "centered": {
+        "representations": 1112164,
+        "exceptions": 86,
+        "least_representations_per_target": 0
+      }
+    },
+    "independent_exact_pair_counts_audited": 382,
+    "windows": [
+      {
+        "theta": "68/495",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 2,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              5
+            ],
+            "even_targets": 1,
+            "unrestricted": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              101
+            ],
+            "even_targets": 1,
+            "unrestricted": {
+              "representations": 6,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            },
+            "centered": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1002
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 64,
+              "exceptions": 0,
+              "least_representations_per_target": 28
+            },
+            "centered": {
+              "representations": 5,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10003
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 324,
+              "exceptions": 0,
+              "least_representations_per_target": 127
+            },
+            "centered": {
+              "representations": 8,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50004
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 1505,
+              "exceptions": 0,
+              "least_representations_per_target": 362
+            },
+            "centered": {
+              "representations": 30,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100004
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 2860,
+              "exceptions": 0,
+              "least_representations_per_target": 627
+            },
+            "centered": {
+              "representations": 37,
+              "exceptions": 0,
+              "least_representations_per_target": 10
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150005
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 3961,
+              "exceptions": 0,
+              "least_representations_per_target": 842
+            },
+            "centered": {
+              "representations": 45,
+              "exceptions": 0,
+              "least_representations_per_target": 8
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              200005
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 5136,
+              "exceptions": 0,
+              "least_representations_per_target": 1172
+            },
+            "centered": {
+              "representations": 40,
+              "exceptions": 0,
+              "least_representations_per_target": 11
+            }
+          }
+        ]
+      },
+      {
+        "theta": "17/90",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 2,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              5
+            ],
+            "even_targets": 1,
+            "unrestricted": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              102
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 14,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            },
+            "centered": {
+              "representations": 4,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1003
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 64,
+              "exceptions": 0,
+              "least_representations_per_target": 28
+            },
+            "centered": {
+              "representations": 5,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10005
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 423,
+              "exceptions": 0,
+              "least_representations_per_target": 99
+            },
+            "centered": {
+              "representations": 10,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50007
+            ],
+            "even_targets": 4,
+            "unrestricted": {
+              "representations": 1900,
+              "exceptions": 0,
+              "least_representations_per_target": 362
+            },
+            "centered": {
+              "representations": 35,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100008
+            ],
+            "even_targets": 5,
+            "unrestricted": {
+              "representations": 4699,
+              "exceptions": 0,
+              "least_representations_per_target": 627
+            },
+            "centered": {
+              "representations": 60,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150009
+            ],
+            "even_targets": 5,
+            "unrestricted": {
+              "representations": 6610,
+              "exceptions": 0,
+              "least_representations_per_target": 842
+            },
+            "centered": {
+              "representations": 71,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              200010
+            ],
+            "even_targets": 6,
+            "unrestricted": {
+              "representations": 10204,
+              "exceptions": 0,
+              "least_representations_per_target": 1071
+            },
+            "centered": {
+              "representations": 85,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      },
+      {
+        "theta": "7/36",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 2,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              5
+            ],
+            "even_targets": 1,
+            "unrestricted": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              102
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 14,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            },
+            "centered": {
+              "representations": 4,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1003
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 64,
+              "exceptions": 0,
+              "least_representations_per_target": 28
+            },
+            "centered": {
+              "representations": 5,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10005
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 423,
+              "exceptions": 0,
+              "least_representations_per_target": 99
+            },
+            "centered": {
+              "representations": 10,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50008
+            ],
+            "even_targets": 5,
+            "unrestricted": {
+              "representations": 2354,
+              "exceptions": 0,
+              "least_representations_per_target": 362
+            },
+            "centered": {
+              "representations": 39,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100009
+            ],
+            "even_targets": 5,
+            "unrestricted": {
+              "representations": 4699,
+              "exceptions": 0,
+              "least_representations_per_target": 627
+            },
+            "centered": {
+              "representations": 60,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150010
+            ],
+            "even_targets": 6,
+            "unrestricted": {
+              "representations": 7968,
+              "exceptions": 0,
+              "least_representations_per_target": 842
+            },
+            "centered": {
+              "representations": 87,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              200010
+            ],
+            "even_targets": 6,
+            "unrestricted": {
+              "representations": 10204,
+              "exceptions": 0,
+              "least_representations_per_target": 1071
+            },
+            "centered": {
+              "representations": 85,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      },
+      {
+        "theta": "8/33",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 2,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              5
+            ],
+            "even_targets": 1,
+            "unrestricted": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 1,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              103
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 14,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            },
+            "centered": {
+              "representations": 4,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1005
+            ],
+            "even_targets": 3,
+            "unrestricted": {
+              "representations": 82,
+              "exceptions": 0,
+              "least_representations_per_target": 18
+            },
+            "centered": {
+              "representations": 7,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10009
+            ],
+            "even_targets": 5,
+            "unrestricted": {
+              "representations": 707,
+              "exceptions": 0,
+              "least_representations_per_target": 92
+            },
+            "centered": {
+              "representations": 21,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50013
+            ],
+            "even_targets": 7,
+            "unrestricted": {
+              "representations": 3622,
+              "exceptions": 0,
+              "least_representations_per_target": 342
+            },
+            "centered": {
+              "representations": 61,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100016
+            ],
+            "even_targets": 9,
+            "unrestricted": {
+              "representations": 8218,
+              "exceptions": 0,
+              "least_representations_per_target": 627
+            },
+            "centered": {
+              "representations": 113,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150017
+            ],
+            "even_targets": 9,
+            "unrestricted": {
+              "representations": 11360,
+              "exceptions": 0,
+              "least_representations_per_target": 842
+            },
+            "centered": {
+              "representations": 122,
+              "exceptions": 0,
+              "least_representations_per_target": 6
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              200019
+            ],
+            "even_targets": 10,
+            "unrestricted": {
+              "representations": 15888,
+              "exceptions": 0,
+              "least_representations_per_target": 1065
+            },
+            "centered": {
+              "representations": 130,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      },
+      {
+        "theta": "11/20",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 4,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              6
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              112
+            ],
+            "even_targets": 7,
+            "unrestricted": {
+              "representations": 46,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            },
+            "centered": {
+              "representations": 11,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1044
+            ],
+            "even_targets": 23,
+            "unrestricted": {
+              "representations": 654,
+              "exceptions": 0,
+              "least_representations_per_target": 18
+            },
+            "centered": {
+              "representations": 45,
+              "exceptions": 1,
+              "least_representations_per_target": 0
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10158
+            ],
+            "even_targets": 80,
+            "unrestricted": {
+              "representations": 11934,
+              "exceptions": 0,
+              "least_representations_per_target": 92
+            },
+            "centered": {
+              "representations": 408,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50384
+            ],
+            "even_targets": 193,
+            "unrestricted": {
+              "representations": 101090,
+              "exceptions": 0,
+              "least_representations_per_target": 334
+            },
+            "centered": {
+              "representations": 1562,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100562
+            ],
+            "even_targets": 282,
+            "unrestricted": {
+              "representations": 258264,
+              "exceptions": 0,
+              "least_representations_per_target": 570
+            },
+            "centered": {
+              "representations": 3219,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150702
+            ],
+            "even_targets": 352,
+            "unrestricted": {
+              "representations": 449385,
+              "exceptions": 0,
+              "least_representations_per_target": 812
+            },
+            "centered": {
+              "representations": 4925,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              200823
+            ],
+            "even_targets": 412,
+            "unrestricted": {
+              "representations": 663135,
+              "exceptions": 0,
+              "least_representations_per_target": 1030
+            },
+            "centered": {
+              "representations": 5954,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      },
+      {
+        "theta": "17/30",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 5,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              6
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              113
+            ],
+            "even_targets": 7,
+            "unrestricted": {
+              "representations": 46,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            },
+            "centered": {
+              "representations": 11,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1050
+            ],
+            "even_targets": 26,
+            "unrestricted": {
+              "representations": 749,
+              "exceptions": 0,
+              "least_representations_per_target": 18
+            },
+            "centered": {
+              "representations": 53,
+              "exceptions": 1,
+              "least_representations_per_target": 0
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10184
+            ],
+            "even_targets": 93,
+            "unrestricted": {
+              "representations": 13900,
+              "exceptions": 0,
+              "least_representations_per_target": 92
+            },
+            "centered": {
+              "representations": 479,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50459
+            ],
+            "even_targets": 230,
+            "unrestricted": {
+              "representations": 120482,
+              "exceptions": 0,
+              "least_representations_per_target": 334
+            },
+            "centered": {
+              "representations": 1882,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100681
+            ],
+            "even_targets": 341,
+            "unrestricted": {
+              "representations": 312757,
+              "exceptions": 0,
+              "least_representations_per_target": 570
+            },
+            "centered": {
+              "representations": 3903,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              150857
+            ],
+            "even_targets": 429,
+            "unrestricted": {
+              "representations": 546733,
+              "exceptions": 0,
+              "least_representations_per_target": 812
+            },
+            "centered": {
+              "representations": 5966,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              201009
+            ],
+            "even_targets": 505,
+            "unrestricted": {
+              "representations": 813223,
+              "exceptions": 0,
+              "least_representations_per_target": 1030
+            },
+            "centered": {
+              "representations": 7354,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      },
+      {
+        "theta": "7/12",
+        "number_of_window_starts": 199997,
+        "maximum_exceptions_unrestricted": 0,
+        "maximum_exceptions_centered": 5,
+        "samples": [
+          {
+            "interval_closed": [
+              4,
+              6
+            ],
+            "even_targets": 2,
+            "unrestricted": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            },
+            "centered": {
+              "representations": 2,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              100,
+              114
+            ],
+            "even_targets": 8,
+            "unrestricted": {
+              "representations": 56,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            },
+            "centered": {
+              "representations": 14,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              1000,
+              1056
+            ],
+            "even_targets": 29,
+            "unrestricted": {
+              "representations": 835,
+              "exceptions": 0,
+              "least_representations_per_target": 18
+            },
+            "centered": {
+              "representations": 58,
+              "exceptions": 2,
+              "least_representations_per_target": 0
+            }
+          },
+          {
+            "interval_closed": [
+              10000,
+              10215
+            ],
+            "even_targets": 108,
+            "unrestricted": {
+              "representations": 16177,
+              "exceptions": 0,
+              "least_representations_per_target": 92
+            },
+            "centered": {
+              "representations": 562,
+              "exceptions": 0,
+              "least_representations_per_target": 1
+            }
+          },
+          {
+            "interval_closed": [
+              50000,
+              50550
+            ],
+            "even_targets": 276,
+            "unrestricted": {
+              "representations": 145154,
+              "exceptions": 0,
+              "least_representations_per_target": 334
+            },
+            "centered": {
+              "representations": 2287,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              100000,
+              100825
+            ],
+            "even_targets": 413,
+            "unrestricted": {
+              "representations": 378444,
+              "exceptions": 0,
+              "least_representations_per_target": 570
+            },
+            "centered": {
+              "representations": 4695,
+              "exceptions": 0,
+              "least_representations_per_target": 2
+            }
+          },
+          {
+            "interval_closed": [
+              150000,
+              151045
+            ],
+            "even_targets": 523,
+            "unrestricted": {
+              "representations": 667311,
+              "exceptions": 0,
+              "least_representations_per_target": 812
+            },
+            "centered": {
+              "representations": 7261,
+              "exceptions": 0,
+              "least_representations_per_target": 5
+            }
+          },
+          {
+            "interval_closed": [
+              200000,
+              201236
+            ],
+            "even_targets": 619,
+            "unrestricted": {
+              "representations": 996696,
+              "exceptions": 0,
+              "least_representations_per_target": 1030
+            },
+            "centered": {
+              "representations": 9108,
+              "exceptions": 0,
+              "least_representations_per_target": 4
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
