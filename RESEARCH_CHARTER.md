@@ -27,4 +27,5 @@
 - `lean/UnitBoundedRigidity/` — Track O: Unconditional Lean 4.36.0 Proof of Selberg $\Lambda^2$ Sieve Minimum $1/G$, $|\lambda_d^*|\le 1$, and Theorem G1c (84 theorems).
 - `lean/LinnikGoldbach/` & `tracks/wave4_linnik_goldbach_push/` — Track P: Lean 4.36.0 Proof of `linnik_goldbach_six_powers`, Correction of Platt–Trudgian (2014) $C_2 R_0$ Constant, and Signed 5-Power Ratio $< 0.983669$ (15 theorems).
 - `lean/GaussKloostermanDuality/` — Track Q: Unconditional Lean 4.36.0 Proofs of Cyclotomic Phase Ring, Vaughan's Identity, Kluyver–Ramanujan, Gauss `(F4)/(F13)/(F14)`, and Kloosterman `(M5)/(M15)` & Completion (219 theorems).
+- `lean/HarmanSieveLP/` & `tracks/wave3_critical_bilinear_threshold/` — Track N: Critical Bilinear Exponent Bracket $\frac{119}{262} \le a_* \le \frac{58}{127}$ & Unconditional Lean 4.36.0 Proofs of Weak LP Duality, Bidirectional Joint Parity Witness, and Chen Constant Certificate (16 theorems).
 - `lean/ShortIntervalGoldbach/` — Track R: Lean 4.36.0 Formalization of Explicit Centered Short-Interval Goldbach Bound $E(X; H) \le \frac{243}{10} X^{3/2}(\log X)^3 / H$ via Block-Averaged Divisor Tail Absorption (30 theorems).

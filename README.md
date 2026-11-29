@@ -44,12 +44,13 @@
    - 建立 $Q=\sqrt{N}$ 处无次弧平滑 $\delta$-展开与导子互反律 $1+|\gamma| \lesssim 1+\sqrt{N}/q$；利用 Ford 除数重分配**无条件证明**单零点混合项 $|\sum_{q\le\sqrt{N}} Z_1(q)| \ll N(\log N)^{-\delta}$（$\delta < \delta_0 = 0.0860713\dots$），将二元哥德巴赫精确压缩至双零点对偶项 $\sum Z_2(q)$；
    - 在 [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/)（219 条定理）中构造特征零具体分圆相位环，无条件形式化证明 Vaughan 恒等式、Kluyver–Ramanujan 公式、三 Gauss 和坍缩 `(F4)/(F13)/(F14)`（含 $N=512,d=1,\ell=3 \implies -1/4$ 内核符号验证）以及 Kloosterman 非单位提升 `(M5)` 与完成公式；
    - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失。
-4. **Harman 向量筛线性规划对偶证书**：
-   - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（[THEOREMS.md](tracks/wave2_harman_lp_duality/THEOREMS.md)）。
+4. **Harman 向量筛线性规划对偶证书与窄窗口双线性临界指数**：
+   - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（有理证书 $7357783/10000000$）；
+   - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）。
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（499 Public Theorems）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（515 Public Theorems）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
@@ -61,15 +62,16 @@
 | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/) | **30** | 块覆盖聚合、块内约数和 `block_divisor_mass`、显式中心短区间上界 `short_goldbach_explicit`（$\frac{243}{10}X^{3/2}L^3/H$） | `0 / 0 / 0` |
 | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/) | **28** | Bonferroni 乘积余项界与反例、预筛误差转移、有理中点求积、`chen_theorem_above_threshold`（覆盖 $\log\log N \ge 10.82$） | `0 / 0 / 0` |
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
+| [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（Waves 1–4 已归档 7 包）** | **499** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（Waves 1–4 已归档 8 包）** | **515** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH LinnikGoldbach; do
+for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done

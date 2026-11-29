@@ -1,0 +1,9 @@
+name = "HarmanSieveLP"
+version = "0.1.0"
+defaultTargets = ["HarmanSieveLP", "VerifyAxioms"]
+
+[[lean_lib]]
+name = "HarmanSieveLP"
+
+[[lean_lib]]
+name = "VerifyAxioms"
