@@ -39,7 +39,8 @@
 
 1. **真素数支撑 Rademacher 对偶湮灭反例（定理 6）与 1-有界刚性相变（定理 G1c）**：
    - 在**严格真素数支撑**上构造非负权 $0 \le F_N \le 2\vartheta_0$，使目标偶数处卷积恒为零 $(F_N * F_N)(N) = 0$，但同时在**全体模数 $q\ge 1$ 算术级数、全体 Dirichlet 特征和**上服从亚 GRH 误差界，并在**任意有限阶 Gowers $U^s$ 范数**下与素数不可区分（解释了为何单凭 GRH 平方根误差黑箱 + Green–Tao 转移原理无法直接推出二元哥德巴赫）。
-   - 反过来，**定理 G1c** 无条件证明反例中的因子 $2$ 不可压缩：一旦恢复自然素数上界 $0 \le F(n) \le \log n$ 并检验 $\le \sqrt{N}$ 的非本原特征，Selberg $\Lambda^2$ 上界筛强制 $0 \le R_{\mathbb{P}}(N) - R_{F_{\mathbb{P}}}(N) \ll \frac{\mathfrak{S}(N)N}{\log\log N}$（见 [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/)，84 条定理）。
+   - **定理 G1c** 无条件证明反例中的因子 $2$ 不可压缩：一旦恢复自然素数上界 $0 \le F(n) \le \log n$ 并检验 $\le \sqrt{N}$ 的非本原特征，Selberg $\Lambda^2$ 上界筛强制 $0 \le R_{\mathbb{P}}(N) - R_{F_{\mathbb{P}}}(N) \ll \frac{\mathfrak{S}(N)N}{\log\log N}$（见 [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/)，84 条定理）。
+   - **奇 Kronecker–Jacobi 乘法对径模型（Track AA3）**：对 $N = 2D$（$D \equiv 3 \pmod 4$ 无平方因子奇数，含素数中点与 $D = 3r$ 合数中点），由真实 $GL(1)$ 特征构造真素数支撑模型 $F_D = (\chi_{0,D} + \chi_D)\Lambda$，严格证明 $(F_D * F_D)(2D) \equiv 0$、混合卷积 $(\Lambda * (\chi_D\Lambda))(2D) \equiv 0$；在 GRH 下其对全部 $q \le \sqrt{N}$ 服从完全相同的逐模上界 $|Z_2^F(q)| \ll \sqrt{N}\log^2 N$ 且 $\sum_{q\le\sqrt{N}} Z_1^F(q) = o(N)$，但纯双零点项跨模数相干累加出负主项 $-\mathfrak{S}(N)I_w N$——严格证明跨模数平方根抵消必须依赖 **1-有界性**或**低导子 $d_\chi \le \sqrt{N}$ 谱纯度**（见 [THEOREMS.md](tracks/wave7_1plus1_kronecker_antipodal/THEOREMS.md) 与 [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/)，76 条声明 / 283 条内核审计定理）。
 2. **二维耦合 Maynard–Tao 变分极限与 Selberg 乘法对称唯一性**：
    - 严格证明二维耦合二次筛变分泛函的连续上确界 $\sup M_2(F) = \frac{1}{1 - W_L(1/e)} = 1.385933275998194\dots$（GRH 下双素数指标上限 $0.346483 < 1$），并在 Lean 4 中完成 12 次多项式 **91 维有理 $L D L^{\mathsf T}$ 核证书**、Type-II 双线性增广 Schur 补判据及 Selberg 对称唯一性的无条件证明（见 [`lean/RigidityAndVariational`](lean/RigidityAndVariational/)，104 条定理）。
 3. **无次弧平滑 $\delta$-展开、混合项 $Z_1(q)$ 无条件消去与 Gauss–Kloosterman 对偶**：
@@ -57,11 +58,12 @@
 4. **Harman 向量筛线性规划对偶证书与窄窗口双线性临界指数**：
    - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（有理证书 $7357783/10000000$）；
    - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）；
-   - 在 [Track Y3](tracks/wave5_1plus1_bilinear_phase_diagram/THEOREMS.md) 与 [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/)（179 条声明）中完成十格双线性相图与真素数 `1+1` 算术归约，**推翻“一维与二维双线性破奇偶阈值普遍等价”的猜想**：证明在 $\vartheta_I = 4/7$、窗口 $[29/100, 31/100]$ 处一维极小值为 $0$，而双向条件耦合二维 `1+1` 极小值严格为正 $\frac{54439}{102400} > 0$，并给出十格模型下等价成立的充要条件。
+   - 在 [Track Y3](tracks/wave5_1plus1_bilinear_phase_diagram/THEOREMS.md) 与 [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/)（179 条声明）中完成十格双线性相图与真素数 `1+1` 算术归约，**推翻“一维与二维双线性破奇偶阈值普遍等价”的猜想**：证明在 $\vartheta_I = 4/7$、窗口 $[29/100, 31/100]$ 处一维极小值为 $0$，而双向条件耦合二维 `1+1` 极小值严格为正 $\frac{54439}{102400} > 0$，并给出十格模型下等价成立的充要条件；
+   - 在 [Track AA4](tracks/wave7_1plus1_buchstab_switching/THEOREMS.md) 与 [`lean/BuchstabSwitching1Plus1`](lean/BuchstabSwitching1Plus1/)（57 条声明 / 150 条内核审计定理）中建立 $z > N^{1/3}$ 处精确两步粗数/半素数分解与双换筛恒等式 $(a*a)(N) = (a*r)(N) - (r*b)(N) + (b*b)(N) = (r*r)(N) - 2(r*b)(N) + (b*b)(N)$，证明在 GEH 极限下连续区间 $1/3 < \gamma < 1/2$ 上两筛界精确同为 $2I(\gamma) = 2\ln\frac{1-\gamma}{\gamma}$（净差恒为零），从而将 `1+1` 强哥德巴赫猜想归约为半素数对下界 $\mathcal{Q}_{2,2} \ge c_0 W_N$ 或粗数对下界 $(r*r)(N) \ge (4I + \eta) W_N$（启发式余量精确为正平方 $(1-I)^2 \ge (1-\ln 2)^2 \approx 0.094159$）。
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（19 包 · 1,718 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（21 包 · 1,851 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
@@ -77,7 +79,9 @@
 | [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/) | **86** | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 均匀余量、有效三分支二分与无条件幂次节省 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{45347/45348}$ | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
 | [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/) | **77** | 光滑/粗糙唯一分解、除数重排 `F7` 与居中 Ramanujan 恒等式 `F5`、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $0.0860713<\delta_0<0.0860714$ | `0 / 0 / 0` |
+| [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/) | **76** | 乘法对径特征逆刚性定理与模 14 反例、奇 Jacobi 模型零二元卷积与混合项归零、低导子谱下界推 `1+1` 强哥德巴赫桥 | `0 / 0 / 0` |
 | [`lean/TransferenceThreshold1Plus1`](lean/TransferenceThreshold1Plus1/) | **73** | 对径半密度反例、Rudin–Shapiro/Walsh 傅里叶平坦模型、混合卷积下界 $(f*f)\ge 2(f*\nu)-(\nu*\nu)$ 与超半密度真素数 `1+1` 定理 | `0 / 0 / 0` |
+| [`lean/BuchstabSwitching1Plus1`](lean/BuchstabSwitching1Plus1/) | **57** | 立方根粗数/半素数精确二分、双换筛恒等式、GEH 奇偶守恒与 $\mathcal{Q}_{2,2}$ / $(1-I)^2$ 两条 `1+1` 强哥德巴赫桥 | `0 / 0 / 0` |
 | [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/) | **38** | 主次弧预算组合、素数幂剥离与显式对数十次幂 1+1 例外集上界（$\frac{14286848}{9}(\log Y)^{10}$） | `0 / 0 / 0` |
 | [`lean/TruncatedGoldston1Plus1`](lean/TruncatedGoldston1Plus1/) | **36** | 残差自卷积恒等式 $R = A_R + E_R$、高次素数幂权重上界、真素数 `1+1` 逐点充要判据与 $\kappa(2-\kappa)$ 临界上筛不等式 | `0 / 0 / 0` |
 | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/) | **35** | 二倍区间归纳余量 `uniform_margin`、模数预算精确下限 `previous_level_fails`（$10776$ 失效）、`chen_theorem_sub_ten`（$\log N \ge 10{,}777$，$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
@@ -86,14 +90,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 19 包）** | **1,718** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 21 包）** | **1,851** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in KuznetsovKloosterman1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity MixedTermFordGRH TransferenceThreshold1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -130,3 +134,5 @@ done
   - [`tracks/wave6_1plus1_transference_obstruction/`](tracks/wave6_1plus1_transference_obstruction/) — 二元转移原理的对径 $\alpha=1/2$ 障碍、中点极值与逐点混合卷积超半定理
   - [`tracks/wave7_1plus1_kuznetsov_kloosterman/`](tracks/wave7_1plus1_kuznetsov_kloosterman/) — DFI 临界模数核解耦与保符号跨模数 Kloosterman 弥散
   - [`tracks/wave7_1plus1_montgomery_vaughan/`](tracks/wave7_1plus1_montgomery_vaughan/) — 无条件有效 Montgomery–Vaughan 真素数 1+1 例外集幂次节省 $X^{45347/45348}$
+  - [`tracks/wave7_1plus1_kronecker_antipodal/`](tracks/wave7_1plus1_kronecker_antipodal/) — 奇 Kronecker–Jacobi 乘法对径障碍、混合项归零与低导子谱分离
+  - [`tracks/wave7_1plus1_buchstab_switching/`](tracks/wave7_1plus1_buchstab_switching/) — 立方根两步 Buchstab 换筛恒等式、GEH 奇偶守恒与粗数/半素数对 1+1 桥

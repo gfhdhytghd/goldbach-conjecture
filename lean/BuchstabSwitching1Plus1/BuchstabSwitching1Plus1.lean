@@ -1,0 +1,1 @@
+import BuchstabSwitching1Plus1.VerifyAxioms
