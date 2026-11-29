@@ -41,7 +41,9 @@
 2. **二维耦合 Maynard–Tao 变分极限与 Selberg 乘法对称唯一性**：
    - 严格证明二维耦合二次筛变分泛函的连续上确界 $\sup M_2(F) = \frac{1}{1 - W_L(1/e)} = 1.385933275998194\dots$（GRH 下双素数指标上限 $0.346483 < 1$），并在 Lean 4 中完成 12 次多项式 **91 维有理 $L D L^{\mathsf T}$ 核证书**、Type-II 双线性增广 Schur 补判据及 Selberg 对称唯一性的无条件证明（见 [`lean/RigidityAndVariational`](lean/RigidityAndVariational/)，104 条定理）。
 3. **无次弧平滑 $\delta$-展开、混合项 $Z_1(q)$ 无条件消去与 Gauss–Kloosterman 对偶**：
-   - 建立 $Q=\sqrt{N}$ 处无次弧平滑 $\delta$-展开与导子互反律 $1+|\gamma| \lesssim 1+\sqrt{N}/q$；利用 Ford 除数重分配**无条件证明**单零点混合项 $|\sum_{q\le\sqrt{N}} Z_1(q)| \ll N(\log N)^{-\delta}$（$\delta < \delta_0 = 0.0860713\dots$），将二元哥德巴赫精确压缩至双零点对偶项 $\sum Z_2(q)$；
+   - 建立 $Q=\sqrt{N}$ 处无次弧平滑 $\delta$-展开与导子互反律 $1+|\gamma| \lesssim 1+\sqrt{N}/q$；利用 Ford 除数重分配**无条件证明**单零点混合项
+     $$\left|\sum_{q\le\sqrt{N}} Z_1(q)\right| \ll N \cdot \frac{N}{\varphi(N)} (\log N)^{-\delta_0} (\log\log N)^{\delta_0-1} \qquad (\delta_0 = 1 - \tfrac{1+\ln\ln 2}{\ln 2} = 0.086071332\dots),$$
+     对全体偶数一致为 $O(N(\frac{\log\log N}{\log N})^{\delta_0})$，且在 $N \in (X, 2X]$ 均方根意义下于 GRH 下降至 $O(X^{3/4}\log^2 X)$（见 [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/)，77 条声明，自建 Cauchy 实数完备有序域与自然对数证明连续鞍点最优性与 $\delta_0$ 精度界；[THEOREMS.md](tracks/wave5_z1_ford_grh_push/THEOREMS.md)）；
    - 在 [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/)（219 条定理）中构造特征零具体分圆相位环，无条件形式化证明 Vaughan 恒等式、Kluyver–Ramanujan 公式、三 Gauss 和坍缩 `(F4)/(F13)/(F14)`（含 $N=512,d=1,\ell=3 \implies -1/4$ 内核符号验证）以及 Kloosterman 非单位提升 `(M5)` 与完成公式；
    - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失。
 4. **Harman 向量筛线性规划对偶证书与窄窗口双线性临界指数**：
@@ -50,29 +52,30 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（550 Public Theorems）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（627 Public Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
-| Lean 4 包路径 | 公开定理数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
+| Lean 4 包路径 | 公开声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
 | [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
+| [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/) | **77** | 光滑/粗糙唯一分解、除数重排 `F7` 与居中 Ramanujan 恒等式 `F5`、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $0.0860713<\delta_0<0.0860714$ | `0 / 0 / 0` |
 | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/) | **35** | 二倍区间归纳余量 `uniform_margin`、模数预算精确下限 `previous_level_fails`（$10776$ 失效）、`chen_theorem_sub_ten`（$\log N \ge 10{,}777$，$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
 | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/) | **30** | 块覆盖聚合、块内约数和 `block_divisor_mass`、显式中心短区间上界 `short_goldbach_explicit`（$\frac{243}{10}X^{3/2}L^3/H$） | `0 / 0 / 0` |
 | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/) | **28** | Bonferroni 乘积余项界与反例、预筛误差转移、有理中点求积、`chen_theorem_above_threshold`（覆盖 $\log\log N \ge 10.82$） | `0 / 0 / 0` |
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（Waves 1–4 已归档 9 包）** | **550** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 10 包）** | **627** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done

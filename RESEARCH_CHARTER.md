@@ -30,6 +30,7 @@
 - `lean/HarmanSieveLP/` & `tracks/wave3_critical_bilinear_threshold/` — Track N: Critical Bilinear Exponent Bracket $\frac{119}{262} \le a_* \le \frac{58}{127}$ & Unconditional Lean 4.36.0 Proofs of Weak LP Duality, Bidirectional Joint Parity Witness, and Chen Constant Certificate (16 theorems).
 - `lean/ShortIntervalGoldbach/` — Track R: Lean 4.36.0 Formalization of Explicit Centered Short-Interval Goldbach Bound $E(X; H) \le \frac{243}{10} X^{3/2}(\log X)^3 / H$ via Block-Averaged Divisor Tail Absorption (30 theorems).
 - `lean/ChenSubTenGRH/` & `tracks/wave4_chen_sub10_push/` — Track S: Breaking Below $\log\log N = 10$ to $\log N \ge 10{,}777$ ($\log\log N \ge 9.28517$) with Lean 4.36.0 Formalization (35 theorems).
+- `lean/MixedTermFordGRH/` & `tracks/wave5_z1_ford_grh_push/` — Track T: Unconditional Sharp Endpoint Bound $|\sum Z_1(q)| \ll N \frac{N}{\varphi(N)} (\log N)^{-\delta_0}(\log\log N)^{\delta_0-1}$ + GRH Root-Mean-Square $O(X^{3/4}\log^2 X)$ + Pure-Std Dedekind-Complete Real Saddle-Point Proof in Lean 4.36.0 (77 declarations).
 
 ## Wave 5 Strategic Focus: 100% Pure `1+1` Strong Binary Goldbach ($N = p_1 + p_2$)
 All active research from Wave 5 onward targets **exclusively** the $1+1$ Strong Binary Goldbach Conjecture ($N = p_1 + p_2$, two true primes, zero almost-prime or power-of-2 surrogates).

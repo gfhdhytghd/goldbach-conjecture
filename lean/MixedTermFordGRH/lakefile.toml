@@ -1,0 +1,6 @@
+name = "MixedTermFordGRH"
+version = "0.1.0"
+defaultTargets = ["MixedTermFordGRH"]
+
+[[lean_lib]]
+name = "MixedTermFordGRH"
