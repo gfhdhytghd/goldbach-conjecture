@@ -1,0 +1,106 @@
+{
+  "H_max": "X/4",
+  "H_min": "sqrt(X)*log(X)^3",
+  "T": "floor(27*H/(200*sqrt(X)))",
+  "T_min": 10000,
+  "X_min": 4000000000000000000,
+  "analytic": {
+    "K": "28801495/17091648",
+    "Pz": "1429/1764",
+    "Q": "463/200",
+    "Qc": "653/1000",
+    "b1": "1737/1000",
+    "b2": "2671/1000",
+    "core_amplitude": "1049/1000",
+    "core_radius_u": "17/100",
+    "core_residual": "1/1000000",
+    "cutoff_c": "27/100",
+    "energy": "8503993916039/1064934000000",
+    "floor_adjusted_c": "125011/463050",
+    "height_ratio_upper": "2546525453478799/17315291700000000000",
+    "model_mass": "4/3",
+    "outer_amplitude": "397/200",
+    "outer_residual": "12501323/1323000000",
+    "prime_mass": "151/100"
+  },
+  "arithmetic": {
+    "arc_loss": "33750/419033",
+    "bad_block": "5788125/2125187",
+    "divisor_mass": "21/20",
+    "gap": "199/200",
+    "good_block": "8503993916039/1054311283350",
+    "mean_totient_upper": "4037711849263911/2055719117619200",
+    "power_count_over_sqrt_X": "24973771/22400000",
+    "power_loss": "3/50",
+    "primes_through_31": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31
+    ],
+    "singular_lower": "2525412543901/1932735283200",
+    "tail_per_divisor": "(7+10*log(T))/T",
+    "tail_threshold": "17/100"
+  },
+  "assumption": "Dirichlet GRH including the Riemann zeta function",
+  "conclusions": {
+    "C_absorbed": "243/10",
+    "C_log6_over_L3_on_full_domain": "3159/10",
+    "C_log6_over_L_on_full_domain": "9/50",
+    "C_polynomial_full_domain": "486/5",
+    "C_short_two_terms": 19,
+    "C_tail_two_terms": 8
+  },
+  "enclosures": {
+    "euler_derivative_upper": "575/336",
+    "log_2": [
+      "56/81",
+      "1123/1620"
+    ],
+    "log_5_over_4": [
+      "488/2187",
+      "97603/437400"
+    ],
+    "log_X_min": [
+      "10384/243",
+      "1040923/24300"
+    ],
+    "pi": [
+      "1231847548/392109375",
+      "670143059704/213311234375"
+    ]
+  },
+  "grid_search": {
+    "cells": 1331,
+    "scale": 100,
+    "scaled_c": [
+      22,
+      32
+    ],
+    "scaled_delta": [
+      12,
+      22
+    ],
+    "scaled_u": [
+      12,
+      22
+    ],
+    "selected_objective_upper": "8665017018944402170965790951654321219317484794945290084619172649/357286056199555721806435973618668440605166468707904000000000000",
+    "sqrt_grid": 100000000
+  },
+  "h_over_H": "1/2",
+  "log": "natural",
+  "quadratures": {
+    "I0": "28217/17280",
+    "I1": "242039/49152",
+    "I2": "2377/8064",
+    "int_w2": "4/3"
+  }
+}

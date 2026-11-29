@@ -1,0 +1,3252 @@
+{
+  "definitions": {
+    "log": "natural",
+    "weights": "Lambda(p^j)=log(p), j>=1; ordered sums",
+    "R_exact": "For each listed k use (2-[2*k=N])*log(base(k))*log(base(N-k)); sum. base(p^j)=p.",
+    "main_term": "C2 times the exact rational in each row; C2=product over odd primes of 1-1/(p-1)^2",
+    "C2_binary64": 0.6601618158468696,
+    "Q_siegel_walfisz": "max(2,floor(log(N)^2/2))",
+    "Q_grh": "max(2,floor(sqrt(N)/log(N)))",
+    "arc": "Union of closed torus intervals about reduced a/q, q<=Q; radius Q/(q*N)",
+    "continuous": "Analytic Fourier moments of union times DFT coefficients; zero quadrature error in exact arithmetic.",
+    "cyclic": "Uniform counting measure on Z/MZ, endpoints included; complementary finite masks.",
+    "arithmetic": "R_exact and rational arc endpoints are symbolic; FFT, sin, logs and display values use binary64.",
+    "fit": "Unweighted OLS of log(abs_I_minor) on 1 and log(N); positive observations only; descriptive."
+  },
+  "sampling": {
+    "seed": 20261129,
+    "stratified_targets": [
+      512,
+      578,
+      638,
+      662,
+      704,
+      804,
+      814,
+      924,
+      982,
+      1038,
+      1122,
+      1266,
+      1282,
+      1392,
+      1552,
+      1646,
+      1750,
+      1936,
+      2120,
+      2318,
+      2488,
+      2566,
+      2946,
+      3194,
+      3364,
+      3670,
+      3730,
+      4338,
+      4632,
+      5004,
+      5460,
+      5488,
+      6016,
+      6672,
+      7318,
+      7418,
+      8242,
+      9138,
+      10040,
+      10460,
+      10916,
+      11742,
+      13228,
+      14548,
+      15764,
+      15906,
+      18176,
+      19868
+    ],
+    "anchors": [
+      512,
+      1018,
+      2048,
+      2310,
+      4096,
+      6006,
+      8192,
+      10010,
+      12012,
+      16384,
+      19994,
+      20000
+    ]
+  },
+  "validation": {
+    "alternate_M_targets": [
+      64,
+      512,
+      2048,
+      8192,
+      20000
+    ],
+    "max_absolute_errors": {
+      "DFT_vs_direct_R": 2.2216561905787273e-11,
+      "DFT_vs_Parseval": 5.820766091346741e-11,
+      "out_of_band_coefficient": 2.9264662977884584e-11,
+      "Fourier_coefficient_imaginary_part": 2.4182274835177825e-11,
+      "continuous_vs_direct_polynomial": 1.00046882388099e-11,
+      "continuous_arc_change_of_M": 8.003890412319935e-11,
+      "continuous_recomposition": 5.820766091346741e-11,
+      "continuous_imaginary_part": 6.697871121912269e-12,
+      "cyclic_recomposition": 1.280568540096283e-09,
+      "cyclic_imaginary_part": 6.966871524127782e-12,
+      "analytic_kernel_crosscheck": 7.946524297960944e-16
+    },
+    "passed": true,
+    "prime_base_trial_division_through": 20000,
+    "full_cover_test_N": 64,
+    "C2_partial_product_cut": 100000,
+    "C2_partial_product": 0.6601623454667366,
+    "C2_product_tail_abs_bound": 1.000010000100001e-05,
+    "absolute_tolerance_per_sample": "2e-11 * max(1,total_energy); moment crosscheck: 2e-12"
+  },
+  "fits": {
+    "siegel_walfisz": {
+      "continuous": {
+        "all": {
+          "n_used": 59,
+          "n_zero_excluded": 0,
+          "gamma": 0.8990728213545737,
+          "c": 0.08814461536690811,
+          "R_squared_log_scale": 0.4412110512616453
+        },
+        "stratified_only": {
+          "n_used": 48,
+          "n_zero_excluded": 0,
+          "gamma": 0.8886090757909554,
+          "c": 0.08625314981275069,
+          "R_squared_log_scale": 0.4714411805299997
+        }
+      },
+      "cyclic": {
+        "all": {
+          "n_used": 59,
+          "n_zero_excluded": 0,
+          "gamma": 0.9168737399665845,
+          "c": 0.07441084681096836,
+          "R_squared_log_scale": 0.41837493078865384
+        },
+        "stratified_only": {
+          "n_used": 48,
+          "n_zero_excluded": 0,
+          "gamma": 0.9000818071984517,
+          "c": 0.07661546556989869,
+          "R_squared_log_scale": 0.43582768451277465
+        }
+      }
+    },
+    "grh": {
+      "continuous": {
+        "all": {
+          "n_used": 59,
+          "n_zero_excluded": 0,
+          "gamma": 0.46287362603519683,
+          "c": 9.952571489751623,
+          "R_squared_log_scale": 0.17360510039862453
+        },
+        "stratified_only": {
+          "n_used": 48,
+          "n_zero_excluded": 0,
+          "gamma": 0.3593857978553605,
+          "c": 18.445433159953343,
+          "R_squared_log_scale": 0.13818382203581492
+        }
+      },
+      "cyclic": {
+        "all": {
+          "n_used": 59,
+          "n_zero_excluded": 0,
+          "gamma": 0.46627907098790206,
+          "c": 9.676277843806254,
+          "R_squared_log_scale": 0.17431242408843783
+        },
+        "stratified_only": {
+          "n_used": 48,
+          "n_zero_excluded": 0,
+          "gamma": 0.3655923218962985,
+          "c": 17.570361975785246,
+          "R_squared_log_scale": 0.14044880775331292
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "N": 512,
+      "M": 2048,
+      "R": 722.3643140107532,
+      "R_exact": {
+        "left_prime_powers": [3, 9, 13, 25, 49, 73, 79, 81, 103, 139, 151, 163, 169, 181, 199, 223, 229, 241, 243, 256]
+      },
+      "ordered_prime_prime_count": 22,
+      "singular_series_times_N": 676.0056994271945,
+      "singular_series_times_N_exact_C2_multiplier": "1024",
+      "total_energy": 2633.752356216245,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 19,
+          "measure_exact": "51688383469/59594895360",
+          "major_grid_points": 1794,
+          "continuous": {
+            "I_major": 718.5296303698619,
+            "I_minor": 3.834683640891427,
+            "abs_I_minor": 3.834683640891427,
+            "major_energy": 2513.866691670675,
+            "minor_energy": 119.88566454556965
+          },
+          "cyclic": {
+            "I_major": 719.0362980441886,
+            "I_minor": 3.3280159665653164,
+            "abs_I_minor": 3.3280159665653164,
+            "major_energy": 2522.8395430020187,
+            "minor_energy": 110.91281321422696
+          }
+        },
+        "grh": {
+          "Q": 3,
+          "measure_exact": "13/512",
+          "major_grid_points": 54,
+          "continuous": {
+            "I_major": 850.594148731178,
+            "I_minor": -128.2298347204246,
+            "abs_I_minor": 128.2298347204246,
+            "major_energy": 1189.6997137556525,
+            "minor_energy": 1444.0526424605928
+          },
+          "cyclic": {
+            "I_major": 856.2418579336975,
+            "I_minor": -133.87754392294448,
+            "abs_I_minor": 133.87754392294448,
+            "major_energy": 1195.3886891268921,
+            "minor_energy": 1438.3636670893507
+          }
+        }
+      }
+    },
+    {
+      "N": 578,
+      "M": 2048,
+      "R": 763.2092074546215,
+      "R_exact": {
+        "left_prime_powers": [7, 9, 31, 37, 49, 79, 121, 139, 157, 169, 181, 199, 211, 229, 241, 271, 289]
+      },
+      "ordered_prime_prime_count": 24,
+      "singular_series_times_N": 814.0235297269134,
+      "singular_series_times_N_exact_C2_multiplier": "18496/15",
+      "total_energy": 3002.2952388947406,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 20,
+          "measure_exact": "1013444797/1201375890",
+          "major_grid_points": 1716,
+          "continuous": {
+            "I_major": 755.6502116306428,
+            "I_minor": 7.558995823978748,
+            "abs_I_minor": 7.558995823978748,
+            "major_energy": 2822.073978384066,
+            "minor_energy": 180.22126051067494
+          },
+          "cyclic": {
+            "I_major": 759.6691074826149,
+            "I_minor": 3.540099972006265,
+            "abs_I_minor": 3.540099972006265,
+            "major_energy": 2816.446349109547,
+            "minor_energy": 185.84888978519442
+          }
+        },
+        "grh": {
+          "Q": 3,
+          "measure_exact": "13/578",
+          "major_grid_points": 46,
+          "continuous": {
+            "I_major": 940.7384961035672,
+            "I_minor": -177.52928864894568,
+            "abs_I_minor": 177.52928864894568,
+            "major_energy": 1314.8061395157908,
+            "minor_energy": 1687.4890993789497
+          },
+          "cyclic": {
+            "I_major": 943.4003504263773,
+            "I_minor": -180.19114297175562,
+            "abs_I_minor": 180.19114297175562,
+            "major_energy": 1317.3617052225056,
+            "minor_energy": 1684.9335336722356
+          }
+        }
+      }
+    },
+    {
+      "N": 638,
+      "M": 2048,
+      "R": 970.0415541907093,
+      "R_exact": {
+        "left_prime_powers": [7, 13, 19, 25, 31, 37, 61, 67, 81, 97, 109, 139, 151, 181, 199, 229, 241, 271, 277, 289, 307]
+      },
+      "ordered_prime_prime_count": 30,
+      "singular_series_times_N": 970.6280393653069,
+      "singular_series_times_N_exact_C2_multiplier": "357280/243",
+      "total_energy": 3374.5704482726333,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 20,
+          "measure_exact": "205703819/265217238",
+          "major_grid_points": 1610,
+          "continuous": {
+            "I_major": 935.4468742496326,
+            "I_minor": 34.59467994107666,
+            "abs_I_minor": 34.59467994107666,
+            "major_energy": 3058.9629249798395,
+            "minor_energy": 315.60752329279404
+          },
+          "cyclic": {
+            "I_major": 932.4277319372219,
+            "I_minor": 37.613822253487804,
+            "abs_I_minor": 37.613822253487804,
+            "major_energy": 3066.89742268304,
+            "minor_energy": 307.67302558959443
+          }
+        },
+        "grh": {
+          "Q": 3,
+          "measure_exact": "13/638",
+          "major_grid_points": 40,
+          "continuous": {
+            "I_major": 1042.8330510231574,
+            "I_minor": -72.79149683244805,
+            "abs_I_minor": 72.79149683244805,
+            "major_energy": 1453.959929396949,
+            "minor_energy": 1920.6105188756846
+          },
+          "cyclic": {
+            "I_major": 1037.3927123378091,
+            "I_minor": -67.35115814709994,
+            "abs_I_minor": 67.35115814709994,
+            "major_energy": 1448.8320837095544,
+            "minor_energy": 1925.7383645630791
+          }
+        }
+      }
+    },
+    {
+      "N": 662,
+      "M": 2048,
+      "R": 881.5247912751748,
+      "R_exact": {
+        "left_prime_powers": [3, 9, 19, 31, 37, 43, 49, 61, 121, 139, 163, 199, 223, 229, 241, 243, 283, 289, 313, 331]
+      },
+      "ordered_prime_prime_count": 27,
+      "singular_series_times_N": 876.7109440115935,
+      "singular_series_times_N_exact_C2_multiplier": "436920/329",
+      "total_energy": 3626.3526652010755,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 21,
+          "measure_exact": "1901765633/2334979920",
+          "major_grid_points": 1672,
+          "continuous": {
+            "I_major": 908.4473471378079,
+            "I_minor": -26.922555862633203,
+            "abs_I_minor": 26.922555862633203,
+            "major_energy": 3343.6067894238204,
+            "minor_energy": 282.7458757772556
+          },
+          "cyclic": {
+            "I_major": 910.3595329880777,
+            "I_minor": -28.83474171290396,
+            "abs_I_minor": 28.83474171290396,
+            "major_energy": 3341.185669603202,
+            "minor_energy": 285.1669955978732
+          }
+        },
+        "grh": {
+          "Q": 3,
+          "measure_exact": "13/662",
+          "major_grid_points": 40,
+          "continuous": {
+            "I_major": 1104.7892415514357,
+            "I_minor": -223.26445027626107,
+            "abs_I_minor": 223.26445027626107,
+            "major_energy": 1556.3874999014251,
+            "minor_energy": 2069.9651652996504
+          },
+          "cyclic": {
+            "I_major": 1102.4323242875832,
+            "I_minor": -220.90753301240883,
+            "abs_I_minor": 220.90753301240883,
+            "major_energy": 1554.0288134373532,
+            "minor_energy": 2072.3238517637233
+          }
+        }
+      }
+    },
+    {
+      "N": 704,
+      "M": 2048,
+      "R": 1085.3742234843671,
+      "R_exact": {
+        "left_prime_powers": [3, 13, 27, 31, 43, 61, 73, 79, 97, 103, 127, 157, 163, 181, 241, 243, 271, 283, 307, 331, 337, 343]
+      },
+      "ordered_prime_prime_count": 36,
+      "singular_series_times_N": 1032.7864852359914,
+      "singular_series_times_N_exact_C2_multiplier": "14080/9",
+      "total_energy": 3839.5132983777626,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 21,
+          "measure_exact": "2107338829/2731432704",
+          "major_grid_points": 1576,
+          "continuous": {
+            "I_major": 1052.6031620693252,
+            "I_minor": 32.77106141504197,
+            "abs_I_minor": 32.77106141504197,
+            "major_energy": 3493.8453774349236,
+            "minor_energy": 345.6679209428388
+          },
+          "cyclic": {
+            "I_major": 1048.2352612386212,
+            "I_minor": 37.138962245745645,
+            "abs_I_minor": 37.138962245745645,
+            "major_energy": 3494.303314696001,
+            "minor_energy": 345.2099836817552
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "1/33",
+          "major_grid_points": 60,
+          "continuous": {
+            "I_major": 1183.2159356963728,
+            "I_minor": -97.84171221200563,
+            "abs_I_minor": 97.84171221200563,
+            "major_energy": 1669.4358911571499,
+            "minor_energy": 2170.0774072206123
+          },
+          "cyclic": {
+            "I_major": 1182.8561177455467,
+            "I_minor": -97.48189426117997,
+            "abs_I_minor": 97.48189426117997,
+            "major_energy": 1670.711993008923,
+            "minor_energy": 2168.8013053688373
+          }
+        }
+      }
+    },
+    {
+      "N": 804,
+      "M": 2048,
+      "R": 2115.1849369451866,
+      "R_exact": {
+        "left_prime_powers": [7, 17, 31, 43, 47, 53, 61, 71, 103, 113, 121, 127, 131, 151, 157, 163, 173, 179, 191, 197, 211, 227, 233, 241, 257, 263, 281, 283, 313, 317, 337, 343, 347, 361, 373, 383]
+      },
+      "ordered_prime_prime_count": 64,
+      "singular_series_times_N": 2155.74317514451,
+      "singular_series_times_N_exact_C2_multiplier": "212256/65",
+      "total_energy": 4410.632615485238,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 22,
+          "measure_exact": "3127028687/4253754960",
+          "major_grid_points": 1524,
+          "continuous": {
+            "I_major": 2148.6337469599725,
+            "I_minor": -33.44881001478598,
+            "abs_I_minor": 33.44881001478598,
+            "major_energy": 3936.2139143012073,
+            "minor_energy": 474.41870118403006
+          },
+          "cyclic": {
+            "I_major": 2144.7695710480257,
+            "I_minor": -29.584634102835118,
+            "abs_I_minor": 29.584634102835118,
+            "major_energy": 3955.3034358022414,
+            "minor_energy": 455.32917968299546
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "16/603",
+          "major_grid_points": 56,
+          "continuous": {
+            "I_major": 1856.648911585496,
+            "I_minor": 258.5360253596907,
+            "abs_I_minor": 258.5360253596907,
+            "major_energy": 1860.181824846559,
+            "minor_energy": 2550.450790638679
+          },
+          "cyclic": {
+            "I_major": 1858.8857642015753,
+            "I_minor": 256.29917274361117,
+            "abs_I_minor": 256.29917274361117,
+            "major_energy": 1862.7096810883886,
+            "minor_energy": 2547.9229343968523
+          }
+        }
+      }
+    },
+    {
+      "N": 814,
+      "M": 2048,
+      "R": 1233.9594836037143,
+      "R_exact": {
+        "left_prime_powers": [3, 5, 17, 27, 41, 53, 71, 81, 113, 131, 137, 167, 173, 197, 227, 243, 251, 257, 293, 311, 347, 353, 383]
+      },
+      "ordered_prime_prime_count": 40,
+      "singular_series_times_N": 1228.2782127985186,
+      "singular_series_times_N_exact_C2_multiplier": "13024/7",
+      "total_energy": 4500.333133547702,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 22,
+          "measure_exact": "130422583/179444265",
+          "major_grid_points": 1478,
+          "continuous": {
+            "I_major": 1201.7393848463435,
+            "I_minor": 32.22009875737058,
+            "abs_I_minor": 32.22009875737058,
+            "major_energy": 3981.3102255436106,
+            "minor_energy": 519.0229080040922
+          },
+          "cyclic": {
+            "I_major": 1199.501969688675,
+            "I_minor": 34.45751391504053,
+            "abs_I_minor": 34.45751391504053,
+            "major_energy": 3973.858786276432,
+            "minor_energy": 526.4743472712744
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1221",
+          "major_grid_points": 56,
+          "continuous": {
+            "I_major": 1347.6259353061214,
+            "I_minor": -113.66645170240736,
+            "abs_I_minor": 113.66645170240736,
+            "major_energy": 1887.671026579836,
+            "minor_energy": 2612.6621069678677
+          },
+          "cyclic": {
+            "I_major": 1345.3413251732593,
+            "I_minor": -111.3818415695448,
+            "abs_I_minor": 111.3818415695448,
+            "major_energy": 1891.0875764117347,
+            "minor_energy": 2609.245557135968
+          }
+        }
+      }
+    },
+    {
+      "N": 924,
+      "M": 2048,
+      "R": 3158.870850273131,
+      "R_exact": {
+        "left_prime_powers": [5, 13, 17, 37, 41, 43, 47, 61, 67, 71, 83, 97, 101, 103, 113, 127, 137, 151, 163, 167, 173, 181, 191, 197, 223, 233, 241, 251, 263, 271, 277, 281, 283, 293, 307, 311, 317, 331, 337, 347, 353, 361, 367, 383, 401, 421, 433, 457, 461]
+      },
+      "ordered_prime_prime_count": 94,
+      "singular_series_times_N": 3253.2774284933735,
+      "singular_series_times_N_exact_C2_multiplier": "4928",
+      "total_energy": 5243.243334054109,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 23,
+          "measure_exact": "221907556447/309206717820",
+          "major_grid_points": 1466,
+          "continuous": {
+            "I_major": 3133.55036189184,
+            "I_minor": 25.320488381290943,
+            "abs_I_minor": 25.320488381290943,
+            "major_energy": 4605.37893139166,
+            "minor_energy": 637.8644026624493
+          },
+          "cyclic": {
+            "I_major": 3136.432590622605,
+            "I_minor": 22.438259650527588,
+            "abs_I_minor": 22.438259650527588,
+            "major_energy": 4604.67854794187,
+            "minor_energy": 638.5647861122371
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "16/693",
+          "major_grid_points": 48,
+          "continuous": {
+            "I_major": 2154.8967084586952,
+            "I_minor": 1003.9741418144367,
+            "abs_I_minor": 1003.9741418144367,
+            "major_energy": 2158.271815094986,
+            "minor_energy": 3084.9715189591243
+          },
+          "cyclic": {
+            "I_major": 2154.956852289911,
+            "I_minor": 1003.9139979832203,
+            "abs_I_minor": 1003.9139979832203,
+            "major_energy": 2158.0234723671683,
+            "minor_energy": 3085.219861686944
+          }
+        }
+      }
+    },
+    {
+      "N": 982,
+      "M": 2048,
+      "R": 1072.6487469311892,
+      "R_exact": {
+        "left_prime_powers": [5, 11, 29, 41, 53, 71, 101, 125, 173, 239, 243, 263, 281, 383, 389, 419, 461, 479, 491]
+      },
+      "ordered_prime_prime_count": 33,
+      "singular_series_times_N": 1299.2092537799456,
+      "singular_series_times_N_exact_C2_multiplier": "962360/489",
+      "total_energy": 5631.427750794894,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 23,
+          "measure_exact": "7059961553/10432247540",
+          "major_grid_points": 1360,
+          "continuous": {
+            "I_major": 1136.7711396991658,
+            "I_minor": -64.12239276797658,
+            "abs_I_minor": 64.12239276797658,
+            "major_energy": 4879.8712265528975,
+            "minor_energy": 751.5565242419971
+          },
+          "cyclic": {
+            "I_major": 1126.8704673765315,
+            "I_minor": -54.22172044534139,
+            "abs_I_minor": 54.22172044534139,
+            "major_energy": 4844.199850280796,
+            "minor_energy": 787.2279005140921
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1473",
+          "major_grid_points": 48,
+          "continuous": {
+            "I_major": 1649.8263860864447,
+            "I_minor": -577.1776391552555,
+            "abs_I_minor": 577.1776391552555,
+            "major_energy": 2291.2334401176213,
+            "minor_energy": 3340.1943106772724
+          },
+          "cyclic": {
+            "I_major": 1646.0506399685594,
+            "I_minor": -573.4018930373705,
+            "abs_I_minor": 573.4018930373705,
+            "major_energy": 2296.021204785245,
+            "minor_energy": 3335.406546009635
+          }
+        }
+      }
+    },
+    {
+      "N": 1018,
+      "M": 2048,
+      "R": 1356.6366054320993,
+      "R_exact": {
+        "left_prime_powers": [5, 9, 27, 41, 47, 71, 81, 89, 107, 131, 137, 179, 191, 197, 257, 289, 317, 359, 401, 419, 431, 449, 461, 509]
+      },
+      "ordered_prime_prime_count": 39,
+      "singular_series_times_N": 1346.7405210821046,
+      "singular_series_times_N_exact_C2_multiplier": "1034288/507",
+      "total_energy": 5869.912731005518,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 23,
+          "measure_exact": "74166100313/113554270830",
+          "major_grid_points": 1336,
+          "continuous": {
+            "I_major": 1378.6229171254,
+            "I_minor": -21.986311693300593,
+            "abs_I_minor": 21.986311693300593,
+            "major_energy": 5025.1842585460445,
+            "minor_energy": 844.7284724594747
+          },
+          "cyclic": {
+            "I_major": 1373.4330722533252,
+            "I_minor": -16.796466821228194,
+            "abs_I_minor": 16.796466821228194,
+            "major_energy": 5012.992244477204,
+            "minor_energy": 856.9204865283126
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1527",
+          "major_grid_points": 48,
+          "continuous": {
+            "I_major": 1703.2140103566376,
+            "I_minor": -346.5774049245381,
+            "abs_I_minor": 346.5774049245381,
+            "major_energy": 2371.050011349163,
+            "minor_energy": 3498.8627196563566
+          },
+          "cyclic": {
+            "I_major": 1698.7688923754367,
+            "I_minor": -342.13228694333714,
+            "abs_I_minor": 342.13228694333714,
+            "major_energy": 2378.6202364570527,
+            "minor_energy": 3491.2924945484665
+          }
+        }
+      }
+    },
+    {
+      "N": 1038,
+      "M": 4096,
+      "R": 2775.24164588035,
+      "R_exact": {
+        "left_prime_powers": [5, 7, 17, 19, 25, 29, 41, 47, 61, 67, 71, 97, 101, 109, 127, 131, 151, 157, 179, 181, 197, 199, 211, 227, 229, 241, 251, 269, 277, 281, 311, 337, 347, 361, 379, 397, 419, 421, 431, 439, 461, 467, 491, 509]
+      },
+      "ordered_prime_prime_count": 80,
+      "singular_series_times_N": 2757.021051556414,
+      "singular_series_times_N_exact_C2_multiplier": "238048/57",
+      "total_energy": 6062.681769216367,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 24,
+          "measure_exact": "17582238217/25730044340",
+          "major_grid_points": 2790,
+          "continuous": {
+            "I_major": 2807.7685818491723,
+            "I_minor": -32.52693596882193,
+            "abs_I_minor": 32.52693596882193,
+            "major_energy": 5235.38368951084,
+            "minor_energy": 827.2980797055282
+          },
+          "cyclic": {
+            "I_major": 2805.5212912805982,
+            "I_minor": -30.27964540024713,
+            "abs_I_minor": 30.27964540024713,
+            "major_energy": 5224.55910197225,
+            "minor_energy": 838.1226672441055
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1557",
+          "major_grid_points": 80,
+          "continuous": {
+            "I_major": 2436.7908857388875,
+            "I_minor": 338.450760141463,
+            "abs_I_minor": 338.450760141463,
+            "major_energy": 2439.207278447061,
+            "minor_energy": 3623.4744907693066
+          },
+          "cyclic": {
+            "I_major": 2434.026976911437,
+            "I_minor": 341.214668968913,
+            "abs_I_minor": 341.214668968913,
+            "major_energy": 2436.3976782661407,
+            "minor_energy": 3626.2840909502183
+          }
+        }
+      }
+    },
+    {
+      "N": 1122,
+      "M": 4096,
+      "R": 3436.9353609468976,
+      "R_exact": {
+        "left_prime_powers": [5, 13, 19, 25, 29, 31, 53, 59, 61, 71, 73, 83, 89, 101, 103, 109, 113, 125, 131, 139, 151, 169, 181, 193, 211, 239, 241, 263, 269, 281, 283, 293, 311, 313, 349, 353, 361, 379, 383, 389, 421, 431, 439, 449, 461, 463, 479, 491, 503, 509, 521, 523, 529]
+      },
+      "ordered_prime_prime_count": 94,
+      "singular_series_times_N": 3511.4740498023716,
+      "singular_series_times_N_exact_C2_multiplier": "47872/9",
+      "total_energy": 6696.721660733151,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 24,
+          "measure_exact": "52787235001/83436733380",
+          "major_grid_points": 2574,
+          "continuous": {
+            "I_major": 3357.6671138553897,
+            "I_minor": 79.26824709150833,
+            "abs_I_minor": 79.26824709150833,
+            "major_energy": 5654.23624458779,
+            "minor_energy": 1042.4854161453618
+          },
+          "cyclic": {
+            "I_major": 3349.937657466261,
+            "I_minor": 86.99770348064499,
+            "abs_I_minor": 86.99770348064499,
+            "major_energy": 5646.9899518016355,
+            "minor_energy": 1049.7317089315175
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1683",
+          "major_grid_points": 78,
+          "continuous": {
+            "I_major": 2667.1645858947068,
+            "I_minor": 769.7707750521918,
+            "abs_I_minor": 769.7707750521918,
+            "major_energy": 2672.180467989717,
+            "minor_energy": 4024.5411927434347
+          },
+          "cyclic": {
+            "I_major": 2668.435702331877,
+            "I_minor": 768.4996586150186,
+            "abs_I_minor": 768.4996586150186,
+            "major_energy": 2673.4977028881417,
+            "minor_energy": 4023.2239578450153
+          }
+        }
+      }
+    },
+    {
+      "N": 1266,
+      "M": 4096,
+      "R": 3172.0321272416886,
+      "R_exact": {
+        "left_prime_powers": [7, 17, 29, 37, 43, 49, 53, 73, 79, 103, 113, 137, 149, 157, 163, 169, 173, 179, 197, 227, 233, 257, 269, 283, 289, 313, 337, 347, 359, 379, 383, 389, 409, 439, 443, 457, 479, 509, 523, 547, 557, 593, 607, 613, 619, 625]
+      },
+      "ordered_prime_prime_count": 84,
+      "singular_series_times_N": 3359.054935139689,
+      "singular_series_times_N_exact_C2_multiplier": "1063440/209",
+      "total_energy": 7600.381832038309,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 25,
+          "measure_exact": "2898147935/4707259557",
+          "major_grid_points": 2528,
+          "continuous": {
+            "I_major": 3294.5427762373956,
+            "I_minor": -122.51064899570724,
+            "abs_I_minor": 122.51064899570724,
+            "major_energy": 6321.2604301962365,
+            "minor_energy": 1279.1214018420726
+          },
+          "cyclic": {
+            "I_major": 3282.761528452989,
+            "I_minor": -110.72940121130807,
+            "abs_I_minor": 110.72940121130807,
+            "major_energy": 6326.471737927088,
+            "minor_energy": 1273.9100941112101
+          }
+        },
+        "grh": {
+          "Q": 4,
+          "measure_exact": "32/1899",
+          "major_grid_points": 68,
+          "continuous": {
+            "I_major": 2961.3034220176464,
+            "I_minor": 210.72870522404173,
+            "abs_I_minor": 210.72870522404173,
+            "major_energy": 2966.1284561113703,
+            "minor_energy": 4634.253375926937
+          },
+          "cyclic": {
+            "I_major": 2956.8605934419115,
+            "I_minor": 215.17153379977697,
+            "abs_I_minor": 215.17153379977697,
+            "major_energy": 2961.6622550362376,
+            "minor_energy": 4638.719577002061
+          }
+        }
+      }
+    },
+    {
+      "N": 1282,
+      "M": 4096,
+      "R": 1812.8914742645532,
+      "R_exact": {
+        "left_prime_powers": [3, 5, 23, 53, 59, 81, 89, 101, 131, 173, 179, 191, 233, 243, 251, 263, 269, 311, 353, 401, 419, 443, 461, 509, 521, 563, 599, 641]
+      },
+      "ordered_prime_prime_count": 51,
+      "singular_series_times_N": 1695.3038080314227,
+      "singular_series_times_N_exact_C2_multiplier": "1640960/639",
+      "total_energy": 7702.7141198878935,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 25,
+          "measure_exact": "2898147935/4766750989",
+          "major_grid_points": 2458,
+          "continuous": {
+            "I_major": 1672.75251408145,
+            "I_minor": 140.13896018310322,
+            "abs_I_minor": 140.13896018310322,
+            "major_energy": 6365.410903399944,
+            "minor_energy": 1337.3032164879512
+          },
+          "cyclic": {
+            "I_major": 1676.3390536345573,
+            "I_minor": 136.55242062999912,
+            "abs_I_minor": 136.55242062999912,
+            "major_energy": 6341.977664879421,
+            "minor_energy": 1360.7364550084633
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "52/1923",
+          "major_grid_points": 104,
+          "continuous": {
+            "I_major": 2061.3786704634767,
+            "I_minor": -248.48719619892336,
+            "abs_I_minor": 248.48719619892336,
+            "major_energy": 3306.7072911992987,
+            "minor_energy": 4396.006828688596
+          },
+          "cyclic": {
+            "I_major": 2057.586753071893,
+            "I_minor": -244.69527880733912,
+            "abs_I_minor": 244.69527880733912,
+            "major_energy": 3296.18292696367,
+            "minor_energy": 4406.531192924223
+          }
+        }
+      }
+    },
+    {
+      "N": 1392,
+      "M": 4096,
+      "R": 3645.354343343424,
+      "R_exact": {
+        "left_prime_powers": [11, 19, 23, 25, 31, 61, 71, 73, 89, 101, 103, 109, 113, 163, 169, 179, 191, 199, 211, 229, 239, 241, 263, 269, 283, 289, 331, 343, 353, 359, 361, 373, 379, 383, 401, 409, 421, 431, 439, 463, 509, 529, 563, 569, 571, 619, 631, 641, 653, 659, 673, 683, 691]
+      },
+      "ordered_prime_prime_count": 88,
+      "singular_series_times_N": 3811.921027325569,
+      "singular_series_times_N_exact_C2_multiplier": "51968/9",
+      "total_energy": 8444.702686365694,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 26,
+          "measure_exact": "596790577/995337420",
+          "major_grid_points": 2460,
+          "continuous": {
+            "I_major": 3708.5365644386993,
+            "I_minor": -63.182221095274826,
+            "abs_I_minor": 63.182221095274826,
+            "major_energy": 6971.827824418602,
+            "minor_energy": 1472.8748619470916
+          },
+          "cyclic": {
+            "I_major": 3712.673638172929,
+            "I_minor": -67.31929482950768,
+            "abs_I_minor": 67.31929482950768,
+            "major_energy": 6979.1667535233955,
+            "minor_energy": 1465.5359328422962
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "13/522",
+          "major_grid_points": 102,
+          "continuous": {
+            "I_major": 3198.8804779582974,
+            "I_minor": 446.4738653851268,
+            "abs_I_minor": 446.4738653851268,
+            "major_energy": 3598.101769984793,
+            "minor_energy": 4846.6009163809
+          },
+          "cyclic": {
+            "I_major": 3202.4078609594976,
+            "I_minor": 442.9464823839274,
+            "abs_I_minor": 442.9464823839274,
+            "major_energy": 3601.499907738821,
+            "minor_energy": 4843.202778626869
+          }
+        }
+      }
+    },
+    {
+      "N": 1552,
+      "M": 4096,
+      "R": 2175.6447441911955,
+      "R_exact": {
+        "left_prime_powers": [3, 9, 29, 41, 53, 59, 71, 81, 101, 113, 125, 179, 191, 233, 251, 263, 269, 293, 359, 389, 401, 443, 449, 461, 491, 503, 521, 569, 599, 641, 729, 743]
+      },
+      "ordered_prime_prime_count": 56,
+      "singular_series_times_N": 2070.7121950875116,
+      "singular_series_times_N_exact_C2_multiplier": "297984/95",
+      "total_energy": 9668.10097821888,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 26,
+          "measure_exact": "596790577/1109744020",
+          "major_grid_points": 2218,
+          "continuous": {
+            "I_major": 2075.7670959742236,
+            "I_minor": 99.87764821697158,
+            "abs_I_minor": 99.87764821697158,
+            "major_energy": 7766.680772384394,
+            "minor_energy": 1901.4202058344863
+          },
+          "cyclic": {
+            "I_major": 2074.8124456622945,
+            "I_minor": 100.8322985289043,
+            "abs_I_minor": 100.8322985289043,
+            "major_energy": 7777.3324660373455,
+            "minor_energy": 1890.768512181528
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "13/582",
+          "major_grid_points": 94,
+          "continuous": {
+            "I_major": 2546.250945680171,
+            "I_minor": -370.60620148897533,
+            "abs_I_minor": 370.60620148897533,
+            "major_energy": 4027.252349101179,
+            "minor_energy": 5640.848629117701
+          },
+          "cyclic": {
+            "I_major": 2544.040949623128,
+            "I_minor": -368.3962054319334,
+            "abs_I_minor": 368.3962054319334,
+            "major_energy": 4027.09279533086,
+            "minor_energy": 5641.008182888017
+          }
+        }
+      }
+    },
+    {
+      "N": 1646,
+      "M": 4096,
+      "R": 2233.933632484129,
+      "R_exact": {
+        "left_prime_powers": [9, 19, 25, 27, 37, 49, 67, 79, 97, 103, 157, 163, 193, 199, 223, 277, 343, 349, 367, 397, 409, 433, 523, 529, 577, 607, 613, 625, 709, 727, 739, 769, 787, 823]
+      },
+      "ordered_prime_prime_count": 51,
+      "singular_series_times_N": 2175.8997777895365,
+      "singular_series_times_N_exact_C2_multiplier": "2706024/821",
+      "total_energy": 10484.02074166771,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 27,
+          "measure_exact": "16782624189/30600905335",
+          "major_grid_points": 2258,
+          "continuous": {
+            "I_major": 2128.4331259778137,
+            "I_minor": 105.50050650631545,
+            "abs_I_minor": 105.50050650631545,
+            "major_energy": 8415.089404131102,
+            "minor_energy": 2068.931337536609
+          },
+          "cyclic": {
+            "I_major": 2134.2437898864177,
+            "I_minor": 99.68984259771233,
+            "abs_I_minor": 99.68984259771233,
+            "major_energy": 8428.509116531259,
+            "minor_energy": 2055.5116251364507
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "52/2469",
+          "major_grid_points": 88,
+          "continuous": {
+            "I_major": 2688.404554676249,
+            "I_minor": -454.4709221921198,
+            "abs_I_minor": 454.4709221921198,
+            "major_energy": 4347.688177679423,
+            "minor_energy": 6136.332563988289
+          },
+          "cyclic": {
+            "I_major": 2696.4386096170233,
+            "I_minor": -462.504977132895,
+            "abs_I_minor": 462.504977132895,
+            "major_energy": 4353.731519681802,
+            "minor_energy": 6130.289221985927
+          }
+        }
+      }
+    },
+    {
+      "N": 1750,
+      "M": 4096,
+      "R": 3961.129758363082,
+      "R_exact": {
+        "left_prime_powers": [3, 9, 17, 27, 29, 41, 53, 81, 83, 113, 131, 137, 149, 167, 179, 191, 197, 227, 239, 251, 257, 263, 269, 311, 317, 383, 389, 419, 431, 443, 449, 461, 467, 491, 521, 557, 563, 569, 587, 599, 641, 647, 653, 659, 701, 719, 729, 773, 797, 809, 821, 839, 863]
+      },
+      "ordered_prime_prime_count": 96,
+      "singular_series_times_N": 3696.90616874247,
+      "singular_series_times_N_exact_C2_multiplier": "5600",
+      "total_energy": 11217.2364938936,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 27,
+          "measure_exact": "16782624189/32534376875",
+          "major_grid_points": 2100,
+          "continuous": {
+            "I_major": 3867.6482623940105,
+            "I_minor": 93.48149596907274,
+            "abs_I_minor": 93.48149596907274,
+            "major_energy": 8869.959228361533,
+            "minor_energy": 2347.2772655320728
+          },
+          "cyclic": {
+            "I_major": 3850.5443165649112,
+            "I_minor": 110.58544179817278,
+            "abs_I_minor": 110.58544179817278,
+            "major_energy": 8863.495428716296,
+            "minor_energy": 2353.741065177298
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "52/2625",
+          "major_grid_points": 78,
+          "continuous": {
+            "I_major": 3395.0527487889517,
+            "I_minor": 566.0770095741309,
+            "abs_I_minor": 566.0770095741309,
+            "major_energy": 4614.843668896679,
+            "minor_energy": 6602.392824996925
+          },
+          "cyclic": {
+            "I_major": 3383.731201083953,
+            "I_minor": 577.3985572791312,
+            "abs_I_minor": 577.3985572791312,
+            "major_energy": 4607.5795884199215,
+            "minor_energy": 6609.656905473685
+          }
+        }
+      }
+    },
+    {
+      "N": 1936,
+      "M": 4096,
+      "R": 2681.3990252627113,
+      "R_exact": {
+        "left_prime_powers": [3, 5, 23, 29, 47, 59, 89, 113, 125, 149, 227, 239, 243, 269, 317, 353, 383, 443, 449, 503, 509, 563, 569, 617, 647, 653, 659, 677, 719, 743, 773, 827, 839, 887, 953]
+      },
+      "ordered_prime_prime_count": 66,
+      "singular_series_times_N": 2840.162834398977,
+      "singular_series_times_N_exact_C2_multiplier": "38720/9",
+      "total_energy": 12532.221881094156,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 28,
+          "measure_exact": "956270818/1928159805",
+          "major_grid_points": 2036,
+          "continuous": {
+            "I_major": 2736.44644968919,
+            "I_minor": -55.047424426478074,
+            "abs_I_minor": 55.047424426478074,
+            "major_energy": 9752.974688083948,
+            "minor_energy": 2779.2471930102106
+          },
+          "cyclic": {
+            "I_major": 2743.773941913071,
+            "I_minor": -62.37491665035868,
+            "abs_I_minor": 62.37491665035868,
+            "major_energy": 9748.887871838191,
+            "minor_energy": 2783.3340092559492
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "13/726",
+          "major_grid_points": 72,
+          "continuous": {
+            "I_major": 3152.6181644039916,
+            "I_minor": -471.21913914127936,
+            "abs_I_minor": 471.21913914127936,
+            "major_energy": 5062.099206573326,
+            "minor_energy": 7470.122674520833
+          },
+          "cyclic": {
+            "I_major": 3162.309393263533,
+            "I_minor": -480.9103680008221,
+            "abs_I_minor": 480.9103680008221,
+            "major_energy": 5063.444665020604,
+            "minor_energy": 7468.7772160735285
+          }
+        }
+      }
+    },
+    {
+      "N": 2048,
+      "M": 8192,
+      "R": 2413.951044683597,
+      "R_exact": {
+        "left_prime_powers": [9, 19, 31, 37, 49, 61, 97, 169, 181, 199, 271, 289, 307, 349, 367, 379, 421, 439, 499, 577, 601, 619, 625, 727, 729, 751, 757, 769, 811, 877, 919, 961, 997, 1009, 1024]
+      },
+      "ordered_prime_prime_count": 50,
+      "singular_series_times_N": 2704.022797708778,
+      "singular_series_times_N_exact_C2_multiplier": "4096",
+      "total_energy": 13341.168303039582,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 29,
+          "measure_exact": "7323375953/14277943680",
+          "major_grid_points": 4236,
+          "continuous": {
+            "I_major": 2555.7514078044933,
+            "I_minor": -141.80036312089555,
+            "abs_I_minor": 141.80036312089555,
+            "major_energy": 10440.712673418302,
+            "minor_energy": 2900.4556296212804
+          },
+          "cyclic": {
+            "I_major": 2557.7025579535516,
+            "I_minor": -143.75151326995606,
+            "abs_I_minor": 143.75151326995606,
+            "major_energy": 10452.102889493297,
+            "minor_energy": 2889.0654135462896
+          }
+        },
+        "grh": {
+          "Q": 5,
+          "measure_exact": "13/768",
+          "major_grid_points": 144,
+          "continuous": {
+            "I_major": 3350.4326669125176,
+            "I_minor": -936.4816222289201,
+            "abs_I_minor": 936.4816222289201,
+            "major_energy": 5332.042219350325,
+            "minor_energy": 8009.126083689259
+          },
+          "cyclic": {
+            "I_major": 3356.435867020538,
+            "I_minor": -942.4848223369391,
+            "abs_I_minor": 942.4848223369391,
+            "major_energy": 5343.246551406279,
+            "minor_energy": 7997.9217516333165
+          }
+        }
+      }
+    },
+    {
+      "N": 2120,
+      "M": 8192,
+      "R": 3629.6701224644476,
+      "R_exact": {
+        "left_prime_powers": [7, 9, 31, 37, 67, 81, 103, 109, 121, 127, 169, 241, 243, 271, 289, 331, 337, 343, 361, 367, 373, 379, 397, 421, 439, 457, 463, 499, 523, 541, 571, 577, 631, 661, 673, 691, 739, 751, 823, 829, 841, 883, 907, 919, 967, 991, 997, 1033, 1051]
+      },
+      "ordered_prime_prime_count": 74,
+      "singular_series_times_N": 3805.29352046844,
+      "singular_series_times_N_exact_C2_multiplier": "881920/153",
+      "total_energy": 13925.230102948557,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 29,
+          "measure_exact": "14646751906/29559805275",
+          "major_grid_points": 4098,
+          "continuous": {
+            "I_major": 3775.367383411035,
+            "I_minor": -145.697260946587,
+            "abs_I_minor": 145.697260946587,
+            "major_energy": 10799.393327947922,
+            "minor_energy": 3125.8367750006355
+          },
+          "cyclic": {
+            "I_major": 3772.3048103683723,
+            "I_minor": -142.63468790392295,
+            "abs_I_minor": 142.63468790392295,
+            "major_energy": 10814.945150449139,
+            "minor_energy": 3110.2849524994194
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "57/2650",
+          "major_grid_points": 178,
+          "continuous": {
+            "I_major": 3610.9946669864435,
+            "I_minor": 18.67545547800455,
+            "abs_I_minor": 18.67545547800455,
+            "major_energy": 6502.506899074719,
+            "minor_energy": 7422.723203873839
+          },
+          "cyclic": {
+            "I_major": 3612.1419641351595,
+            "I_minor": 17.528158329287262,
+            "abs_I_minor": 17.528158329287262,
+            "major_energy": 6504.163585675182,
+            "minor_energy": 7421.066517273379
+          }
+        }
+      }
+    },
+    {
+      "N": 2310,
+      "M": 8192,
+      "R": 10346.51686307213,
+      "R_exact": {
+        "left_prime_powers": [13, 17, 23, 29, 37, 41, 43, 59, 67, 71, 73, 89, 97, 101, 103, 107, 113, 131, 149, 157, 167, 169, 173, 179, 181, 197, 199, 211, 223, 227, 229, 241, 257, 271, 281, 283, 293, 307, 311, 313, 317, 331, 337, 359, 361, 379, 397, 409, 421, 431, 433, 439, 443, 449, 461, 463, 479, 487, 499, 509, 521, 523, 557, 563, 569, 577, 587, 601, 613, 617, 641, 643, 647, 653, 673, 683, 691, 701, 709, 727, 739, 743, 751, 757, 761, 787, 811, 821, 823, 827, 829, 839, 857, 859, 863, 877, 881, 883, 887, 911, 929, 937, 941, 983, 991, 1009, 1013, 1019, 1021, 1031, 1033, 1051, 1061, 1087, 1093, 1097, 1109, 1117, 1123, 1129]
+      },
+      "ordered_prime_prime_count": 228,
+      "singular_series_times_N": 10844.258094977913,
+      "singular_series_times_N_exact_C2_multiplier": "49280/3",
+      "total_energy": 15372.52173970785,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 29,
+          "measure_exact": "58587007624/128836132425",
+          "major_grid_points": 3702,
+          "continuous": {
+            "I_major": 9467.059138953158,
+            "I_minor": 879.4577241189709,
+            "abs_I_minor": 879.4577241189709,
+            "major_energy": 11671.589041074922,
+            "minor_energy": 3700.9326986329297
+          },
+          "cyclic": {
+            "I_major": 9463.122771249122,
+            "I_minor": 883.3940918230164,
+            "abs_I_minor": 883.3940918230164,
+            "major_energy": 11658.383221284339,
+            "minor_energy": 3714.1385184234637
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "38/1925",
+          "major_grid_points": 162,
+          "continuous": {
+            "I_major": 7075.131716596423,
+            "I_minor": 3271.385146475708,
+            "abs_I_minor": 3271.385146475708,
+            "major_energy": 7090.785795861206,
+            "minor_energy": 8281.735943846648
+          },
+          "cyclic": {
+            "I_major": 7074.116915767261,
+            "I_minor": 3272.3999473048657,
+            "abs_I_minor": 3272.3999473048657,
+            "major_energy": 7090.18623215097,
+            "minor_energy": 8282.335507556865
+          }
+        }
+      }
+    },
+    {
+      "N": 2318,
+      "M": 8192,
+      "R": 3611.6038304192152,
+      "R_exact": {
+        "left_prime_powers": [7, 9, 25, 31, 37, 49, 67, 79, 81, 97, 109, 121, 131, 139, 157, 181, 229, 289, 307, 331, 367, 439, 457, 487, 529, 541, 571, 577, 619, 625, 661, 691, 709, 739, 751, 769, 787, 829, 859, 919, 937, 991, 997, 1021, 1039, 1069, 1087, 1117]
+      },
+      "ordered_prime_prime_count": 76,
+      "singular_series_times_N": 3295.464598731181,
+      "singular_series_times_N_exact_C2_multiplier": "5006880/1003",
+      "total_energy": 15432.513512500756,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 30,
+          "measure_exact": "118899266776/249945815119",
+          "major_grid_points": 3920,
+          "continuous": {
+            "I_major": 3269.4447130710323,
+            "I_minor": 342.1591173481827,
+            "abs_I_minor": 342.1591173481827,
+            "major_energy": 12067.45204583595,
+            "minor_energy": 3365.061466664808
+          },
+          "cyclic": {
+            "I_major": 3260.450658888402,
+            "I_minor": 351.1531715308214,
+            "abs_I_minor": 351.1531715308214,
+            "major_energy": 12070.812795659738,
+            "minor_energy": 3361.700716841021
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "6/305",
+          "major_grid_points": 162,
+          "continuous": {
+            "I_major": 3318.2523314535765,
+            "I_minor": 293.3514989656387,
+            "abs_I_minor": 293.3514989656387,
+            "major_energy": 7114.655520081629,
+            "minor_energy": 8317.857992419129
+          },
+          "cyclic": {
+            "I_major": 3319.300184157811,
+            "I_minor": 292.30364626140533,
+            "abs_I_minor": 292.30364626140533,
+            "major_energy": 7114.313708329696,
+            "minor_energy": 8318.199804171067
+          }
+        }
+      }
+    },
+    {
+      "N": 2488,
+      "M": 8192,
+      "R": 3513.581052896648,
+      "R_exact": {
+        "left_prime_powers": [11, 29, 41, 47, 71, 89, 107, 131, 137, 149, 179, 191, 251, 281, 347, 359, 389, 401, 419, 449, 461, 491, 509, 557, 587, 599, 617, 641, 677, 701, 729, 821, 881, 887, 929, 977, 1049, 1061, 1181, 1187, 1229]
+      },
+      "ordered_prime_prime_count": 80,
+      "singular_series_times_N": 3295.5961509797644,
+      "singular_series_times_N_exact_C2_multiplier": "1542560/309",
+      "total_energy": 16829.637168861107,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 30,
+          "measure_exact": "29724816694/67069153151",
+          "major_grid_points": 3632,
+          "continuous": {
+            "I_major": 3461.118858060957,
+            "I_minor": 52.462194835690525,
+            "abs_I_minor": 52.462194835690525,
+            "major_energy": 12948.782679604807,
+            "minor_energy": 3880.854489256306
+          },
+          "cyclic": {
+            "I_major": 3455.401325515814,
+            "I_minor": 58.179727380842785,
+            "abs_I_minor": 58.179727380842785,
+            "major_energy": 12952.287094576255,
+            "minor_energy": 3877.3500742848278
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "57/3110",
+          "major_grid_points": 146,
+          "continuous": {
+            "I_major": 3563.100135859799,
+            "I_minor": -49.519082963151504,
+            "abs_I_minor": 49.519082963151504,
+            "major_energy": 7716.777752997055,
+            "minor_energy": 9112.859415864055
+          },
+          "cyclic": {
+            "I_major": 3563.3620421861106,
+            "I_minor": -49.78098928946149,
+            "abs_I_minor": 49.78098928946149,
+            "major_energy": 7717.3734123043605,
+            "minor_energy": 9112.263756556782
+          }
+        }
+      }
+    },
+    {
+      "N": 2566,
+      "M": 8192,
+      "R": 3382.8226724004344,
+      "R_exact": {
+        "left_prime_powers": [9, 17, 23, 27, 89, 107, 125, 149, 167, 173, 227, 233, 257, 269, 293, 353, 359, 379, 467, 479, 503, 563, 569, 587, 593, 617, 653, 659, 677, 719, 743, 857, 929, 947, 953, 983, 1013, 1193, 1259, 1277, 1283]
+      },
+      "ordered_prime_prime_count": 73,
+      "singular_series_times_N": 3390.5952089799416,
+      "singular_series_times_N_exact_C2_multiplier": "6579224/1281",
+      "total_energy": 17321.18888661785,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 30,
+          "measure_exact": "118899266776/276687213803",
+          "major_grid_points": 3496,
+          "continuous": {
+            "I_major": 3412.027848742512,
+            "I_minor": -29.205176342077948,
+            "abs_I_minor": 29.205176342077948,
+            "major_energy": 13196.06255549989,
+            "minor_energy": 4125.126331117959
+          },
+          "cyclic": {
+            "I_major": 3414.001395637885,
+            "I_minor": -31.17872323745694,
+            "abs_I_minor": 31.17872323745694,
+            "major_energy": 13176.331556151355,
+            "minor_energy": 4144.857330466459
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "114/6415",
+          "major_grid_points": 146,
+          "continuous": {
+            "I_major": 3659.8141827220234,
+            "I_minor": -276.991510321589,
+            "abs_I_minor": 276.991510321589,
+            "major_energy": 7897.558043204109,
+            "minor_energy": 9423.630843413739
+          },
+          "cyclic": {
+            "I_major": 3658.8522396421627,
+            "I_minor": -276.0295672417289,
+            "abs_I_minor": 276.0295672417289,
+            "major_energy": 7900.839757355461,
+            "minor_energy": 9420.349129262413
+          }
+        }
+      }
+    },
+    {
+      "N": 2946,
+      "M": 8192,
+      "R": 8449.842408329467,
+      "R_exact": {
+        "left_prime_powers": [7, 19, 29, 37, 43, 49, 59, 67, 89, 103, 109, 113, 127, 137, 149, 157, 169, 179, 193, 197, 227, 233, 239, 257, 263, 269, 283, 289, 313, 337, 353, 367, 389, 397, 443, 479, 487, 499, 509, 523, 529, 547, 557, 563, 569, 599, 607, 613, 653, 659, 673, 677, 709, 733, 739, 743, 809, 857, 859, 863, 877, 883, 907, 919, 929, 947, 953, 967, 997, 1013, 1033, 1039, 1069, 1097, 1123, 1163, 1187, 1193, 1213, 1223, 1237, 1249, 1277, 1279, 1283, 1289, 1319, 1327, 1367, 1423, 1447, 1453, 1459]
+      },
+      "ordered_prime_prime_count": 174,
+      "singular_series_times_N": 7795.255522679674,
+      "singular_series_times_N_exact_C2_multiplier": "1924720/163",
+      "total_energy": 20410.489846651955,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 31,
+          "measure_exact": "1939984033478/4764929063895",
+          "major_grid_points": 3346,
+          "continuous": {
+            "I_major": 8238.898998957531,
+            "I_minor": 210.94340937193283,
+            "abs_I_minor": 210.94340937193283,
+            "major_energy": 15400.232841210902,
+            "minor_energy": 5010.257005441056
+          },
+          "cyclic": {
+            "I_major": 8239.859874287185,
+            "I_minor": 209.9825340422775,
+            "abs_I_minor": 209.9825340422775,
+            "major_energy": 15414.766170797835,
+            "minor_energy": 4995.72367585406
+          }
+        },
+        "grh": {
+          "Q": 6,
+          "measure_exact": "38/2455",
+          "major_grid_points": 128,
+          "continuous": {
+            "I_major": 8328.173400348984,
+            "I_minor": 121.66900798048118,
+            "abs_I_minor": 121.66900798048118,
+            "major_energy": 9150.315938136682,
+            "minor_energy": 11260.173908515275
+          },
+          "cyclic": {
+            "I_major": 8327.890476919025,
+            "I_minor": 121.95193141044228,
+            "abs_I_minor": 121.95193141044228,
+            "major_energy": 9146.49226756588,
+            "minor_energy": 11263.99757908608
+          }
+        }
+      }
+    },
+    {
+      "N": 3194,
+      "M": 8192,
+      "R": 4135.865078035988,
+      "R_exact": {
+        "left_prime_powers": [3, 7, 13, 25, 27, 31, 73, 127, 157, 193, 223, 241, 277, 307, 337, 343, 361, 397, 463, 487, 523, 547, 577, 601, 643, 673, 691, 727, 757, 811, 823, 853, 883, 907, 991, 997, 1033, 1051, 1063, 1201, 1321, 1327, 1447, 1453, 1471, 1531, 1567, 1597]
+      },
+      "ordered_prime_prime_count": 85,
+      "singular_series_times_N": 4219.757638049633,
+      "singular_series_times_N_exact_C2_multiplier": "10195248/1595",
+      "total_energy": 22217.941890831502,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 32,
+          "measure_exact": "63683972992336/160147551368805",
+          "major_grid_points": 3286,
+          "continuous": {
+            "I_major": 4069.650356236378,
+            "I_minor": 66.21472179960938,
+            "abs_I_minor": 66.21472179960938,
+            "major_energy": 16554.94940017729,
+            "minor_energy": 5662.992490654215
+          },
+          "cyclic": {
+            "I_major": 4067.9503721351266,
+            "I_minor": 67.91470590086877,
+            "abs_I_minor": 67.91470590086877,
+            "major_energy": 16580.899292738497,
+            "minor_energy": 5637.042598093016
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/7985",
+          "major_grid_points": 164,
+          "continuous": {
+            "I_major": 4388.212074630078,
+            "I_minor": -252.3469965940908,
+            "abs_I_minor": 252.3469965940908,
+            "major_energy": 10323.393383504725,
+            "minor_energy": 11894.54850732678
+          },
+          "cyclic": {
+            "I_major": 4381.596520346083,
+            "I_minor": -245.73144231009084,
+            "abs_I_minor": 245.73144231009084,
+            "major_energy": 10305.943814893915,
+            "minor_energy": 11911.998075937581
+          }
+        }
+      }
+    },
+    {
+      "N": 3364,
+      "M": 8192,
+      "R": 4590.209848906225,
+      "R_exact": {
+        "left_prime_powers": [3, 5, 17, 41, 107, 113, 173, 197, 227, 239, 243, 281, 353, 401, 461, 467, 503, 521, 563, 587, 653, 677, 701, 743, 773, 821, 887, 941, 947, 953, 971, 983, 1013, 1031, 1091, 1097, 1151, 1223, 1277, 1283, 1301, 1361, 1367, 1433, 1451, 1487, 1493, 1553, 1667]
+      },
+      "ordered_prime_prime_count": 94,
+      "singular_series_times_N": 4606.071241351729,
+      "singular_series_times_N_exact_C2_multiplier": "188384/27",
+      "total_energy": 23660.45785456269,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 32,
+          "measure_exact": "31841986496168/84335686099665",
+          "major_grid_points": 3074,
+          "continuous": {
+            "I_major": 4477.592549533945,
+            "I_minor": 112.61729937227938,
+            "abs_I_minor": 112.61729937227938,
+            "major_energy": 17396.892560747678,
+            "minor_energy": 6263.56529381502
+          },
+          "cyclic": {
+            "I_major": 4470.517016155699,
+            "I_minor": 119.69283275050049,
+            "abs_I_minor": 119.69283275050049,
+            "major_energy": 17371.590204795462,
+            "minor_energy": 6288.867649767258
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/8410",
+          "major_grid_points": 164,
+          "continuous": {
+            "I_major": 4702.027932490208,
+            "I_minor": -111.81808358398393,
+            "abs_I_minor": 111.81808358398393,
+            "major_energy": 10881.212522164878,
+            "minor_energy": 12779.245332397815
+          },
+          "cyclic": {
+            "I_major": 4695.15832585766,
+            "I_minor": -104.94847695143663,
+            "abs_I_minor": 104.94847695143663,
+            "major_energy": 10892.693467672072,
+            "minor_energy": 12767.76438689064
+          }
+        }
+      }
+    },
+    {
+      "N": 3670,
+      "M": 8192,
+      "R": 5964.041887613359,
+      "R_exact": {
+        "left_prime_powers": [11, 27, 47, 53, 89, 113, 131, 137, 179, 257, 263, 281, 311, 347, 419, 449, 461, 467, 479, 503, 587, 647, 659, 701, 743, 761, 773, 809, 827, 881, 929, 941, 971, 977, 983, 1013, 1049, 1061, 1091, 1193, 1223, 1229, 1259, 1277, 1289, 1319, 1331, 1361, 1373, 1427, 1433, 1483, 1559, 1571, 1583, 1601, 1607, 1667, 1697, 1721, 1823]
+      },
+      "ordered_prime_prime_count": 116,
+      "singular_series_times_N": 6478.484414844436,
+      "singular_series_times_N_exact_C2_multiplier": "716384/73",
+      "total_energy": 26144.41306354252,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 33,
+          "measure_exact": "4101800124221/11152378769350",
+          "major_grid_points": 3010,
+          "continuous": {
+            "I_major": 6337.039274676557,
+            "I_minor": -372.9973870631984,
+            "abs_I_minor": 372.9973870631984,
+            "major_energy": 19146.004961902625,
+            "minor_energy": 6998.4081016398995
+          },
+          "cyclic": {
+            "I_major": 6359.459080261529,
+            "I_minor": -395.41719264818585,
+            "abs_I_minor": 395.41719264818585,
+            "major_energy": 19139.612528801048,
+            "minor_energy": 7004.800534741563
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/9175",
+          "major_grid_points": 140,
+          "continuous": {
+            "I_major": 6160.708357342835,
+            "I_minor": -196.66646972947638,
+            "abs_I_minor": 196.66646972947638,
+            "major_energy": 11892.943885535858,
+            "minor_energy": 14251.469178006664
+          },
+          "cyclic": {
+            "I_major": 6147.405975070094,
+            "I_minor": -183.3640874567345,
+            "abs_I_minor": 183.3640874567345,
+            "major_energy": 11870.136545431542,
+            "minor_energy": 14274.276518110973
+          }
+        }
+      }
+    },
+    {
+      "N": 3730,
+      "M": 8192,
+      "R": 6058.846132983975,
+      "R_exact": {
+        "left_prime_powers": [3, 9, 11, 29, 53, 59, 71, 107, 113, 137, 149, 173, 191, 197, 239, 263, 269, 281, 317, 359, 383, 401, 431, 479, 509, 521, 563, 593, 641, 647, 719, 729, 761, 773, 821, 827, 887, 911, 929, 941, 953, 977, 1019, 1031, 1097, 1109, 1151, 1181, 1187, 1283, 1289, 1307, 1319, 1331, 1373, 1433, 1487, 1493, 1523, 1543, 1601, 1619, 1667, 1733, 1823]
+      },
+      "ordered_prime_prime_count": 122,
+      "singular_series_times_N": 6584.108745347582,
+      "singular_series_times_N_exact_C2_multiplier": "3700160/371",
+      "total_energy": 26768.69206649575,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 33,
+          "measure_exact": "4101800124221/11334706487650",
+          "major_grid_points": 2976,
+          "continuous": {
+            "I_major": 6379.459654951607,
+            "I_minor": -320.61352196763164,
+            "abs_I_minor": 320.61352196763164,
+            "major_energy": 19551.892654041658,
+            "minor_energy": 7216.799412454102
+          },
+          "cyclic": {
+            "I_major": 6376.092633792803,
+            "I_minor": -317.2465008088456,
+            "abs_I_minor": 317.2465008088456,
+            "major_energy": 19555.793769954507,
+            "minor_energy": 7212.898296541212
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/9325",
+          "major_grid_points": 140,
+          "continuous": {
+            "I_major": 6314.960026954845,
+            "I_minor": -256.11389397086805,
+            "abs_I_minor": 256.11389397086805,
+            "major_energy": 12168.312550234645,
+            "minor_energy": 14600.379516261115
+          },
+          "cyclic": {
+            "I_major": 6306.787676420774,
+            "I_minor": -247.9415434368023,
+            "abs_I_minor": 247.9415434368023,
+            "major_energy": 12153.88030890093,
+            "minor_energy": 14614.81175759486
+          }
+        }
+      }
+    },
+    {
+      "N": 4096,
+      "M": 16384,
+      "R": 5296.3486478296845,
+      "R_exact": {
+        "left_prime_powers": [3, 5, 17, 23, 47, 83, 89, 107, 149, 167, 173, 179, 233, 243, 263, 293, 317, 419, 479, 503, 557, 563, 569, 647, 683, 773, 797, 839, 887, 929, 971, 977, 1013, 1097, 1187, 1193, 1217, 1259, 1277, 1307, 1319, 1367, 1409, 1433, 1439, 1487, 1553, 1619, 1637, 1697, 1787, 1823, 1889, 1997, 2027, 2048]
+      },
+      "ordered_prime_prime_count": 106,
+      "singular_series_times_N": 5408.045595417556,
+      "singular_series_times_N_exact_C2_multiplier": "8192",
+      "total_energy": 29780.465518310393,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 34,
+          "measure_exact": "4196181531341/12080820111360",
+          "major_grid_points": 5740,
+          "continuous": {
+            "I_major": 5562.293547271319,
+            "I_minor": -265.94489944163297,
+            "abs_I_minor": 265.94489944163297,
+            "major_energy": 21615.57701319715,
+            "minor_energy": 8164.888505113246
+          },
+          "cyclic": {
+            "I_major": 5565.541001697707,
+            "I_minor": -269.1923538680144,
+            "abs_I_minor": 269.1923538680144,
+            "major_energy": 21645.81568234025,
+            "minor_energy": 8134.649835970155
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/10240",
+          "major_grid_points": 268,
+          "continuous": {
+            "I_major": 5795.836240046419,
+            "I_minor": -499.4875922167339,
+            "abs_I_minor": 499.4875922167339,
+            "major_energy": 13375.95516198951,
+            "minor_energy": 16404.51035632089
+          },
+          "cyclic": {
+            "I_major": 5794.096496914378,
+            "I_minor": -497.7478490846965,
+            "abs_I_minor": 497.7478490846965,
+            "major_energy": 13405.585144360692,
+            "minor_energy": 16374.880373949693
+          }
+        }
+      }
+    },
+    {
+      "N": 4338,
+      "M": 16384,
+      "R": 12100.418892631895,
+      "R_exact": {
+        "left_prime_powers": [11, 41, 49, 67, 79, 97, 107, 109, 121, 127, 137, 179, 181, 199, 211, 227, 239, 281, 289, 311, 317, 331, 337, 349, 409, 419, 421, 431, 449, 457, 461, 487, 491, 541, 569, 571, 577, 599, 617, 619, 641, 647, 661, 701, 757, 797, 809, 811, 821, 827, 839, 857, 877, 881, 947, 967, 977, 991, 1009, 1019, 1031, 1039, 1087, 1109, 1117, 1129, 1151, 1171, 1201, 1213, 1217, 1229, 1249, 1259, 1277, 1289, 1297, 1301, 1319, 1327, 1367, 1369, 1381, 1399, 1429, 1451, 1459, 1481, 1487, 1549, 1571, 1597, 1607, 1609, 1619, 1627, 1667, 1681, 1721, 1747, 1759, 1787, 1789, 1861, 1871, 1879, 1901, 1949, 1987, 1997, 1999, 2027, 2029, 2069, 2087, 2099, 2129, 2131, 2141]
+      },
+      "ordered_prime_prime_count": 218,
+      "singular_series_times_N": 11503.057233715363,
+      "singular_series_times_N_exact_C2_multiplier": "4164480/239",
+      "total_energy": 31730.988032070203,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 35,
+          "measure_exact": "4333708724573/12429020088342",
+          "major_grid_points": 5744,
+          "continuous": {
+            "I_major": 12089.486788115333,
+            "I_minor": 10.932104516564323,
+            "abs_I_minor": 10.932104516564323,
+            "major_energy": 23151.724980894825,
+            "minor_energy": 8579.263051175381
+          },
+          "cyclic": {
+            "I_major": 12085.682731585097,
+            "I_minor": 14.736161046819602,
+            "abs_I_minor": 14.736161046819602,
+            "major_energy": 23179.517799450005,
+            "minor_energy": 8551.470232620197
+          }
+        },
+        "grh": {
+          "Q": 7,
+          "measure_exact": "163/10845",
+          "major_grid_points": 248,
+          "continuous": {
+            "I_major": 12213.19662089343,
+            "I_minor": -112.77772826153341,
+            "abs_I_minor": 112.77772826153341,
+            "major_energy": 14148.214945711587,
+            "minor_energy": 17582.773086358622
+          },
+          "cyclic": {
+            "I_major": 12219.989728840916,
+            "I_minor": -119.57083620900926,
+            "abs_I_minor": 119.57083620900926,
+            "major_energy": 14156.09435512156,
+            "minor_energy": 17574.893676948668
+          }
+        }
+      }
+    },
+    {
+      "N": 4632,
+      "M": 16384,
+      "R": 12122.370080108269,
+      "R_exact": {
+        "left_prime_powers": [11, 29, 41, 49, 71, 83, 109, 113, 125, 139, 149, 151, 169, 181, 191, 211, 223, 241, 269, 283, 293, 343, 349, 359, 361, 373, 379, 389, 401, 421, 431, 479, 499, 503, 521, 541, 613, 619, 625, 631, 643, 701, 709, 743, 751, 769, 809, 811, 829, 839, 853, 863, 911, 941, 961, 1009, 1019, 1039, 1049, 1051, 1061, 1091, 1093, 1103, 1151, 1163, 1171, 1259, 1289, 1301, 1303, 1319, 1331, 1361, 1373, 1381, 1423, 1429, 1451, 1511, 1523, 1543, 1549, 1553, 1571, 1583, 1609, 1613, 1621, 1663, 1669, 1693, 1723, 1753, 1789, 1823, 1831, 1879, 1901, 1913, 1933, 1949, 1973, 1999, 2011, 2039, 2053, 2081, 2083, 2089, 2111, 2129, 2209, 2221, 2239, 2243, 2251, 2281, 2293]
+      },
+      "ordered_prime_prime_count": 214,
+      "singular_series_times_N": 12295.517276492532,
+      "singular_series_times_N_exact_C2_multiplier": "3557376/191",
+      "total_energy": 34010.388175376786,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 35,
+          "measure_exact": "4333708724573/13271374146888",
+          "major_grid_points": 5306,
+          "continuous": {
+            "I_major": 12066.5550253644,
+            "I_minor": 55.81505474386904,
+            "abs_I_minor": 55.81505474386904,
+            "major_energy": 24377.85864072611,
+            "minor_energy": 9632.52953465068
+          },
+          "cyclic": {
+            "I_major": 12079.273649978013,
+            "I_minor": 43.096430130286834,
+            "abs_I_minor": 43.096430130286834,
+            "major_energy": 24339.38667772647,
+            "minor_energy": 9671.00149765037
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "361/20265",
+          "major_grid_points": 296,
+          "continuous": {
+            "I_major": 12926.40007356533,
+            "I_minor": -804.0299934570594,
+            "abs_I_minor": 804.0299934570594,
+            "major_energy": 15108.827019117633,
+            "minor_energy": 18901.56115625916
+          },
+          "cyclic": {
+            "I_major": 12949.006398515083,
+            "I_minor": -826.6363184068092,
+            "abs_I_minor": 826.6363184068092,
+            "major_energy": 15131.976155200648,
+            "minor_energy": 18878.412020176293
+          }
+        }
+      }
+    },
+    {
+      "N": 5004,
+      "M": 16384,
+      "R": 13405.687097933502,
+      "R_exact": {
+        "left_prime_powers": [5, 11, 17, 31, 37, 47, 53, 61, 67, 71, 73, 101, 127, 173, 191, 211, 271, 281, 283, 313, 331, 347, 353, 361, 367, 383, 401, 421, 443, 457, 487, 491, 521, 523, 541, 547, 557, 563, 607, 613, 631, 641, 647, 677, 733, 743, 751, 761, 773, 787, 827, 877, 911, 947, 953, 977, 983, 991, 997, 1061, 1087, 1093, 1097, 1123, 1151, 1153, 1171, 1181, 1201, 1237, 1277, 1283, 1303, 1307, 1327, 1331, 1361, 1367, 1373, 1381, 1423, 1433, 1447, 1471, 1487, 1493, 1523, 1543, 1571, 1597, 1613, 1657, 1681, 1697, 1733, 1747, 1753, 1783, 1787, 1801, 1823, 1867, 1879, 1993, 2003, 2087, 2143, 2153, 2161, 2203, 2207, 2213, 2237, 2251, 2273, 2293, 2297, 2311, 2333, 2341, 2347, 2357, 2371, 2383, 2411, 2447, 2473]
+      },
+      "ordered_prime_prime_count": 242,
+      "singular_series_times_N": 13310.249992895984,
+      "singular_series_times_N_exact_C2_multiplier": "2762208/137",
+      "total_energy": 37326.37918370814,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 36,
+          "measure_exact": "1466854073761/4646318021345",
+          "major_grid_points": 5150,
+          "continuous": {
+            "I_major": 13431.994944190104,
+            "I_minor": -26.307846256600897,
+            "abs_I_minor": 26.307846256600897,
+            "major_energy": 26387.38364941206,
+            "minor_energy": 10938.995534296082
+          },
+          "cyclic": {
+            "I_major": 13427.902470426296,
+            "I_minor": -22.215372492818343,
+            "abs_I_minor": 22.215372492818343,
+            "major_energy": 26355.611961402778,
+            "minor_energy": 10970.767222305374
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "722/43785",
+          "major_grid_points": 276,
+          "continuous": {
+            "I_major": 13998.534792061708,
+            "I_minor": -592.8476941282042,
+            "abs_I_minor": 592.8476941282042,
+            "major_energy": 16377.052225095185,
+            "minor_energy": 20949.326958612954
+          },
+          "cyclic": {
+            "I_major": 14014.173672737314,
+            "I_minor": -608.4865748038039,
+            "abs_I_minor": 608.4865748038039,
+            "major_energy": 16392.764375535364,
+            "minor_energy": 20933.614808172835
+          }
+        }
+      }
+    },
+    {
+      "N": 5460,
+      "M": 16384,
+      "R": 25158.862732877486,
+      "R_exact": {
+        "left_prime_powers": [11, 17, 19, 23, 29, 41, 43, 47, 53, 61, 67, 73, 79, 109, 113, 127, 131, 137, 151, 157, 163, 179, 181, 199, 223, 227, 229, 233, 251, 263, 271, 281, 289, 293, 307, 313, 347, 353, 359, 361, 373, 379, 383, 401, 409, 419, 421, 439, 449, 457, 461, 467, 487, 491, 503, 509, 523, 529, 541, 547, 557, 571, 599, 643, 647, 659, 661, 673, 677, 701, 709, 727, 739, 757, 769, 787, 797, 809, 811, 821, 823, 839, 857, 863, 877, 911, 937, 941, 947, 953, 967, 971, 977, 997, 1009, 1013, 1019, 1039, 1051, 1063, 1069, 1087, 1097, 1103, 1123, 1163, 1171, 1187, 1201, 1217, 1229, 1231, 1249, 1259, 1283, 1301, 1303, 1307, 1321, 1327, 1331, 1361, 1367, 1369, 1381, 1409, 1433, 1439, 1447, 1453, 1459, 1471, 1493, 1531, 1543, 1549, 1553, 1571, 1579, 1583, 1597, 1607, 1609, 1613, 1627, 1637, 1657, 1663, 1667, 1681, 1693, 1699, 1721, 1733, 1741, 1759, 1783, 1787, 1789, 1801, 1823, 1847, 1867, 1877, 1879, 1889, 1901, 1913, 1931, 1933, 1949, 1979, 1993, 1997, 1999, 2003, 2011, 2027, 2053, 2069, 2087, 2089, 2099, 2113, 2129, 2131, 2137, 2141, 2153, 2161, 2203, 2207, 2209, 2239, 2243, 2251, 2269, 2273, 2293, 2297, 2339, 2341, 2351, 2371, 2377, 2381, 2393, 2399, 2411, 2423, 2437, 2441, 2459, 2503, 2521, 2543, 2551, 2557, 2609, 2617, 2657, 2659, 2663, 2671, 2683, 2693, 2707, 2711, 2719, 2729]
+      },
+      "ordered_prime_prime_count": 436,
+      "singular_series_times_N": 25165.84853776692,
+      "singular_series_times_N_exact_C2_multiplier": "419328/11",
+      "total_energy": 41102.78044459258,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 37,
+          "measure_exact": "56680326610717/182510046018300",
+          "major_grid_points": 5082,
+          "continuous": {
+            "I_major": 23192.706410810133,
+            "I_minor": 1966.156322067356,
+            "abs_I_minor": 1966.156322067356,
+            "major_energy": 28717.379418169705,
+            "minor_energy": 12385.401026422878
+          },
+          "cyclic": {
+            "I_major": 23193.149568497603,
+            "I_minor": 1965.7131643798627,
+            "abs_I_minor": 1965.7131643798627,
+            "major_energy": 28703.3023575984,
+            "minor_energy": 12399.4780869942
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "722/47775",
+          "major_grid_points": 258,
+          "continuous": {
+            "I_major": 17790.058070364383,
+            "I_minor": 7368.804662513106,
+            "abs_I_minor": 7368.804662513106,
+            "major_energy": 17821.628130784353,
+            "minor_energy": 23281.152313808234
+          },
+          "cyclic": {
+            "I_major": 17794.691002103977,
+            "I_minor": 7364.171730773518,
+            "abs_I_minor": 7364.171730773518,
+            "major_energy": 17831.500636496978,
+            "minor_energy": 23271.279808095536
+          }
+        }
+      }
+    },
+    {
+      "N": 5488,
+      "M": 16384,
+      "R": 9006.790157245368,
+      "R_exact": {
+        "left_prime_powers": [5, 9, 11, 17, 47, 71, 81, 89, 101, 107, 137, 179, 191, 227, 251, 257, 317, 389, 401, 449, 467, 479, 521, 557, 569, 599, 617, 701, 729, 797, 809, 839, 941, 971, 1031, 1091, 1097, 1151, 1217, 1229, 1259, 1277, 1331, 1361, 1409, 1439, 1481, 1487, 1499, 1559, 1571, 1607, 1637, 1667, 1709, 1721, 1787, 1811, 1871, 1907, 1931, 1949, 1997, 2027, 2039, 2081, 2099, 2129, 2141, 2187, 2237, 2267, 2297, 2351, 2399, 2447, 2477, 2531, 2549, 2579, 2591, 2609, 2687, 2699, 2711]
+      },
+      "ordered_prime_prime_count": 160,
+      "singular_series_times_N": 8695.12330888229,
+      "singular_series_times_N_exact_C2_multiplier": "65856/5",
+      "total_energy": 41399.198908201215,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 37,
+          "measure_exact": "56680326610717/183445994972240",
+          "major_grid_points": 5058,
+          "continuous": {
+            "I_major": 9309.100673945855,
+            "I_minor": -302.3105167004878,
+            "abs_I_minor": 302.3105167004878,
+            "major_energy": 28946.908715676007,
+            "minor_energy": 12452.290192525215
+          },
+          "cyclic": {
+            "I_major": 9310.685085901296,
+            "I_minor": -303.89492865592484,
+            "abs_I_minor": 303.89492865592484,
+            "major_energy": 28945.000951482074,
+            "minor_energy": 12454.1979567192
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "361/24010",
+          "major_grid_points": 238,
+          "continuous": {
+            "I_major": 8670.109733026986,
+            "I_minor": 336.6804242183807,
+            "abs_I_minor": 336.6804242183807,
+            "major_energy": 17937.626594667352,
+            "minor_energy": 23461.57231353387
+          },
+          "cyclic": {
+            "I_major": 8674.614882081338,
+            "I_minor": 332.17527516402833,
+            "abs_I_minor": 332.17527516402833,
+            "major_energy": 17930.469042554585,
+            "minor_energy": 23468.72986564663
+          }
+        }
+      }
+    },
+    {
+      "N": 6006,
+      "M": 16384,
+      "R": 23257.016963036072,
+      "R_exact": {
+        "left_prime_powers": [19, 25, 53, 67, 79, 83, 103, 109, 125, 127, 137, 139, 149, 157, 163, 167, 179, 193, 199, 223, 227, 257, 263, 269, 289, 313, 317, 337, 347, 349, 353, 359, 367, 383, 433, 443, 449, 479, 487, 499, 503, 523, 529, 557, 563, 569, 587, 593, 599, 607, 613, 619, 625, 659, 673, 677, 683, 709, 727, 733, 769, 773, 797, 809, 827, 839, 853, 859, 887, 907, 919, 929, 947, 967, 983, 997, 1013, 1019, 1033, 1039, 1049, 1063, 1069, 1087, 1093, 1097, 1103, 1117, 1129, 1193, 1213, 1217, 1223, 1277, 1283, 1303, 1327, 1367, 1369, 1409, 1423, 1439, 1459, 1483, 1487, 1489, 1493, 1499, 1523, 1543, 1549, 1559, 1583, 1597, 1609, 1657, 1667, 1669, 1709, 1723, 1733, 1747, 1753, 1777, 1787, 1789, 1847, 1849, 1867, 1873, 1877, 1879, 1907, 1913, 1933, 1949, 1979, 1987, 1993, 1999, 2003, 2017, 2039, 2063, 2083, 2087, 2089, 2099, 2129, 2143, 2153, 2203, 2209, 2213, 2237, 2239, 2267, 2273, 2287, 2297, 2309, 2333, 2347, 2383, 2389, 2393, 2399, 2423, 2447, 2459, 2467, 2473, 2477, 2539, 2543, 2549, 2557, 2593, 2617, 2633, 2647, 2659, 2663, 2677, 2683, 2687, 2693, 2699, 2707, 2749, 2753, 2777, 2789, 2797, 2803, 2819, 2837, 2843, 2887, 2897, 2917, 2927, 2939, 2957, 2969]
+      },
+      "ordered_prime_prime_count": 390,
+      "singular_series_times_N": 23068.69449295301,
+      "singular_series_times_N_exact_C2_multiplier": "34944",
+      "total_energy": 45742.834918102366,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 37,
+          "measure_exact": "56680326610717/200761050620130",
+          "major_grid_points": 4622,
+          "continuous": {
+            "I_major": 21440.184662559055,
+            "I_minor": 1816.832300477019,
+            "abs_I_minor": 1816.832300477019,
+            "major_energy": 31361.38557061574,
+            "minor_energy": 14381.449347486625
+          },
+          "cyclic": {
+            "I_major": 21433.197026527276,
+            "I_minor": 1823.819936508777,
+            "abs_I_minor": 1823.819936508777,
+            "major_energy": 31363.690254274992,
+            "minor_energy": 14379.144663827332
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "1444/105105",
+          "major_grid_points": 218,
+          "continuous": {
+            "I_major": 17871.61903051431,
+            "I_minor": 5385.397932521766,
+            "abs_I_minor": 5385.397932521766,
+            "major_energy": 19650.196047506834,
+            "minor_energy": 26092.638870595525
+          },
+          "cyclic": {
+            "I_major": 17865.817792235906,
+            "I_minor": 5391.199170800198,
+            "abs_I_minor": 5391.199170800198,
+            "major_energy": 19630.515422622106,
+            "minor_energy": 26112.31949548027
+          }
+        }
+      }
+    },
+    {
+      "N": 6016,
+      "M": 16384,
+      "R": 8066.458374681078,
+      "R_exact": {
+        "left_prime_powers": [5, 9, 29, 89, 113, 137, 149, 167, 173, 233, 347, 359, 443, 509, 599, 617, 683, 719, 743, 827, 863, 929, 977, 1013, 1049, 1097, 1103, 1217, 1223, 1229, 1283, 1367, 1373, 1433, 1493, 1499, 1523, 1553, 1559, 1607, 1619, 1667, 1733, 1787, 1877, 1889, 1997, 2003, 2027, 2069, 2087, 2099, 2153, 2213, 2237, 2297, 2339, 2357, 2393, 2399, 2423, 2459, 2477, 2549, 2609, 2657, 2687, 2693, 2879, 2897, 2927]
+      },
+      "ordered_prime_prime_count": 138,
+      "singular_series_times_N": 8119.579567564414,
+      "singular_series_times_N_exact_C2_multiplier": "553472/45",
+      "total_energy": 45894.25019257784,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 37,
+          "measure_exact": "56680326610717/201095318103680",
+          "major_grid_points": 4622,
+          "continuous": {
+            "I_major": 7897.353753294104,
+            "I_minor": 169.10462138697494,
+            "abs_I_minor": 169.10462138697494,
+            "major_energy": 31442.194555752743,
+            "minor_energy": 14452.05563682511
+          },
+          "cyclic": {
+            "I_major": 7894.595332799387,
+            "I_minor": 171.86304188168302,
+            "abs_I_minor": 171.86304188168302,
+            "major_energy": 31453.693678872907,
+            "minor_energy": 14440.556513704902
+          }
+        },
+        "grh": {
+          "Q": 8,
+          "measure_exact": "361/26320",
+          "major_grid_points": 218,
+          "continuous": {
+            "I_major": 8457.50040039951,
+            "I_minor": -391.04202571843234,
+            "abs_I_minor": 391.04202571843234,
+            "major_energy": 19708.247131244716,
+            "minor_energy": 26186.003061333133
+          },
+          "cyclic": {
+            "I_major": 8474.869266328918,
+            "I_minor": -408.41089164784177,
+            "abs_I_minor": 408.41089164784177,
+            "major_energy": 19690.57539202739,
+            "minor_energy": 26203.674800550398
+          }
+        }
+      }
+    },
+    {
+      "N": 6672,
+      "M": 16384,
+      "R": 18213.665833448005,
+      "R_exact": {
+        "left_prime_powers": [11, 13, 19, 53, 73, 101, 103, 109, 121, 125, 151, 181, 191, 199, 223, 251, 283, 293, 311, 313, 343, 349, 361, 373, 401, 409, 431, 443, 461, 499, 509, 521, 529, 541, 571, 593, 599, 619, 625, 643, 661, 691, 719, 733, 769, 811, 821, 823, 829, 859, 881, 929, 961, 971, 983, 1013, 1019, 1021, 1031, 1033, 1049, 1091, 1103, 1109, 1151, 1153, 1171, 1193, 1201, 1223, 1229, 1231, 1259, 1279, 1291, 1321, 1369, 1399, 1439, 1483, 1493, 1553, 1559, 1571, 1613, 1621, 1663, 1669, 1699, 1721, 1741, 1753, 1759, 1783, 1801, 1811, 1871, 1873, 1879, 1889, 1913, 1949, 1951, 1993, 1999, 2029, 2069, 2081, 2089, 2111, 2153, 2179, 2209, 2221, 2251, 2281, 2309, 2333, 2383, 2389, 2399, 2401, 2411, 2441, 2539, 2543, 2579, 2593, 2621, 2659, 2671, 2683, 2729, 2741, 2749, 2753, 2791, 2809, 2819, 2851, 2879, 2903, 2939, 2953, 2963, 2971, 2999, 3001, 3041, 3049, 3079, 3089, 3125, 3181, 3191, 3203, 3209, 3259, 3299, 3301, 3313, 3329]
+      },
+      "ordered_prime_prime_count": 294,
+      "singular_series_times_N": 17746.99999052798,
+      "singular_series_times_N_exact_C2_multiplier": "3682944/137",
+      "total_energy": 51583.54050504199,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 38,
+          "measure_exact": "57852022105687/217154231734440",
+          "major_grid_points": 4350,
+          "continuous": {
+            "I_major": 17753.075998343367,
+            "I_minor": 460.58983510463804,
+            "abs_I_minor": 460.58983510463804,
+            "major_energy": 35099.011142250405,
+            "minor_energy": 16484.52936279159
+          },
+          "cyclic": {
+            "I_major": 17746.521541391867,
+            "I_minor": 467.14429205614,
+            "abs_I_minor": 467.14429205614,
+            "major_energy": 35088.69424668562,
+            "minor_energy": 16494.846258356327
+          }
+        },
+        "grh": {
+          "Q": 9,
+          "measure_exact": "1223/77840",
+          "major_grid_points": 260,
+          "continuous": {
+            "I_major": 18824.542446293108,
+            "I_minor": -610.8766128450989,
+            "abs_I_minor": 610.8766128450989,
+            "major_energy": 21972.025439093795,
+            "minor_energy": 29611.515065948202
+          },
+          "cyclic": {
+            "I_major": 18866.98867671,
+            "I_minor": -653.3228432619894,
+            "abs_I_minor": 653.3228432619894,
+            "major_energy": 22023.8947899244,
+            "minor_energy": 29559.645715117684
+          }
+        }
+      }
+    },
+    {
+      "N": 7318,
+      "M": 16384,
+      "R": 9735.30810236622,
+      "R_exact": {
+        "left_prime_powers": [9, 11, 71, 81, 89, 107, 125, 131, 167, 191, 197, 239, 317, 347, 359, 401, 419, 449, 461, 491, 557, 599, 617, 659, 719, 757, 797, 827, 929, 1019, 1031, 1049, 1061, 1097, 1187, 1217, 1229, 1289, 1307, 1331, 1439, 1451, 1511, 1601, 1607, 1667, 1787, 1811, 1847, 1877, 1901, 1931, 2039, 2081, 2087, 2129, 2237, 2267, 2297, 2309, 2351, 2381, 2399, 2441, 2447, 2531, 2801, 2837, 2861, 2897, 2909, 2927, 2969, 3089, 3191, 3299, 3329, 3371, 3389, 3407, 3467, 3539, 3557, 3617, 3659]
+      },
+      "ordered_prime_prime_count": 159,
+      "singular_series_times_N": 9664.770428158556,
+      "singular_series_times_N_exact_C2_multiplier": "53538488/3657",
+      "total_energy": 57329.54251449601,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 39,
+          "measure_exact": "178122674400021/696217457314610",
+          "major_grid_points": 4170,
+          "continuous": {
+            "I_major": 9614.099380419459,
+            "I_minor": 121.20872194676576,
+            "abs_I_minor": 121.20872194676576,
+            "major_energy": 38774.231096610834,
+            "minor_energy": 18555.31141788518
+          },
+          "cyclic": {
+            "I_major": 9607.567736725825,
+            "I_minor": 127.74036564040048,
+            "abs_I_minor": 127.74036564040048,
+            "major_energy": 38744.169225103105,
+            "minor_energy": 18585.37328939304
+          }
+        },
+        "grh": {
+          "Q": 9,
+          "measure_exact": "3669/256130",
+          "major_grid_points": 242,
+          "continuous": {
+            "I_major": 10281.89199791776,
+            "I_minor": -546.5838955515355,
+            "abs_I_minor": 546.5838955515355,
+            "major_energy": 24139.161689644046,
+            "minor_energy": 33190.38082485198
+          },
+          "cyclic": {
+            "I_major": 10292.269838614664,
+            "I_minor": -556.9617362484335,
+            "abs_I_minor": 556.9617362484335,
+            "major_energy": 24184.38551268127,
+            "minor_energy": 33145.15700181465
+          }
+        }
+      }
+    },
+    {
+      "N": 7418,
+      "M": 16384,
+      "R": 10151.568167145033,
+      "R_exact": {
+        "left_prime_powers": [7, 25, 49, 67, 97, 109, 121, 181, 199, 211, 241, 289, 349, 361, 379, 421, 457, 529, 547, 577, 625, 709, 727, 729, 739, 757, 811, 841, 857, 937, 967, 991, 997, 1021, 1039, 1051, 1117, 1171, 1201, 1297, 1327, 1381, 1549, 1567, 1579, 1597, 1627, 1669, 1681, 1759, 1777, 1849, 1861, 1987, 1999, 2011, 2089, 2137, 2187, 2209, 2221, 2239, 2251, 2311, 2341, 2377, 2467, 2557, 2617, 2659, 2689, 2767, 2797, 2851, 2857, 2971, 3061, 3079, 3121, 3187, 3217, 3259, 3307, 3319, 3361, 3391, 3499, 3511, 3529, 3541, 3571, 3691, 3697, 3709]
+      },
+      "ordered_prime_prime_count": 153,
+      "singular_series_times_N": 9796.802771849101,
+      "singular_series_times_N_exact_C2_multiplier": "55011888/3707",
+      "total_energy": 58043.12702374232,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 39,
+          "measure_exact": "178122674400021/705731224154110",
+          "major_grid_points": 4146,
+          "continuous": {
+            "I_major": 9754.031942550724,
+            "I_minor": 397.5362245943088,
+            "abs_I_minor": 397.5362245943088,
+            "major_energy": 39150.68728542567,
+            "minor_energy": 18892.439738316672
+          },
+          "cyclic": {
+            "I_major": 9765.806472695644,
+            "I_minor": 385.76169444936824,
+            "abs_I_minor": 385.76169444936824,
+            "major_energy": 39168.99364472568,
+            "minor_energy": 18874.133379016494
+          }
+        },
+        "grh": {
+          "Q": 9,
+          "measure_exact": "3669/259630",
+          "major_grid_points": 226,
+          "continuous": {
+            "I_major": 10453.626345727438,
+            "I_minor": -302.05817858240516,
+            "abs_I_minor": 302.05817858240516,
+            "major_energy": 24382.671009763362,
+            "minor_energy": 33660.45601397898
+          },
+          "cyclic": {
+            "I_major": 10469.344131650478,
+            "I_minor": -317.7759645054484,
+            "abs_I_minor": 317.7759645054484,
+            "major_energy": 24315.20859396824,
+            "minor_energy": 33727.91842977419
+          }
+        }
+      }
+    },
+    {
+      "N": 8192,
+      "M": 32768,
+      "R": 9977.286055191855,
+      "R_exact": {
+        "left_prime_powers": [13, 25, 31, 81, 103, 139, 181, 199, 229, 241, 243, 271, 313, 433, 439, 523, 571, 601, 619, 631, 643, 733, 823, 841, 859, 883, 1033, 1063, 1123, 1153, 1201, 1231, 1303, 1321, 1369, 1399, 1429, 1459, 1483, 1489, 1531, 1621, 1663, 1723, 1741, 1831, 1849, 1951, 1993, 2029, 2113, 2239, 2269, 2311, 2341, 2371, 2401, 2503, 2539, 2551, 2671, 2689, 2713, 2749, 3079, 3169, 3181, 3259, 3331, 3361, 3391, 3433, 3463, 3469, 3529, 3541, 3571, 3631, 3643, 3673, 3709, 3769, 3853, 3919, 3931, 4093, 4096]
+      },
+      "ordered_prime_prime_count": 152,
+      "singular_series_times_N": 10816.091190835112,
+      "singular_series_times_N_exact_C2_multiplier": "16384",
+      "total_energy": 65048.85732247172,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 40,
+          "measure_exact": "4643358196255/19484194487296",
+          "major_grid_points": 7872,
+          "continuous": {
+            "I_major": 10203.647051314802,
+            "I_minor": -226.36099612294856,
+            "abs_I_minor": 226.36099612294856,
+            "major_energy": 43193.4844886154,
+            "minor_energy": 21855.372833856323
+          },
+          "cyclic": {
+            "I_major": 10217.041077395346,
+            "I_minor": -239.75502220349762,
+            "abs_I_minor": 239.75502220349762,
+            "major_energy": 43240.21929206588,
+            "minor_energy": 21808.638030405855
+          }
+        },
+        "grh": {
+          "Q": 10,
+          "measure_exact": "1307/86016",
+          "major_grid_points": 510,
+          "continuous": {
+            "I_major": 10887.581326207417,
+            "I_minor": -910.2952710155641,
+            "abs_I_minor": 910.2952710155641,
+            "major_energy": 28882.600860207665,
+            "minor_energy": 36166.25646226406
+          },
+          "cyclic": {
+            "I_major": 10874.06931718097,
+            "I_minor": -896.7832619891154,
+            "abs_I_minor": 896.7832619891154,
+            "major_energy": 28909.971792812896,
+            "minor_energy": 36138.88552965894
+          }
+        }
+      }
+    },
+    {
+      "N": 8242,
+      "M": 32768,
+      "R": 12282.112666489389,
+      "R_exact": {
+        "left_prime_powers": [5, 9, 11, 23, 71, 81, 125, 131, 149, 173, 233, 293, 359, 389, 401, 419, 449, 569, 593, 599, 653, 659, 683, 701, 719, 743, 761, 809, 911, 1013, 1031, 1049, 1091, 1163, 1223, 1229, 1259, 1283, 1331, 1373, 1409, 1439, 1451, 1481, 1523, 1553, 1583, 1681, 1721, 1889, 1913, 1931, 1973, 1979, 2039, 2069, 2099, 2111, 2129, 2141, 2153, 2213, 2339, 2381, 2393, 2399, 2441, 2459, 2531, 2549, 2591, 2711, 2741, 2801, 2843, 2861, 2909, 2939, 2963, 2969, 3011, 3089, 3191, 3203, 3221, 3299, 3323, 3329, 3371, 3449, 3491, 3539, 3593, 3659, 3719, 3761, 3779, 3821, 3833, 3851, 3989, 4001, 4013]
+      },
+      "ordered_prime_prime_count": 194,
+      "singular_series_times_N": 11909.076812760715,
+      "singular_series_times_N_exact_C2_multiplier": "20835776/1155",
+      "total_energy": 65536.47142129447,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 40,
+          "measure_exact": "18573432785020/78412466291159",
+          "major_grid_points": 7744,
+          "continuous": {
+            "I_major": 12181.845909098258,
+            "I_minor": 100.26675739113125,
+            "abs_I_minor": 100.26675739113125,
+            "major_energy": 43435.695287447525,
+            "minor_energy": 22100.776133846954
+          },
+          "cyclic": {
+            "I_major": 12160.190494722485,
+            "I_minor": 121.92217176689086,
+            "abs_I_minor": 121.92217176689086,
+            "major_energy": 43433.22430619137,
+            "minor_energy": 22103.247115103222
+          }
+        },
+        "grh": {
+          "Q": 10,
+          "measure_exact": "1307/86541",
+          "major_grid_points": 486,
+          "continuous": {
+            "I_major": 11150.34472943662,
+            "I_minor": 1131.7679370527676,
+            "abs_I_minor": 1131.7679370527676,
+            "major_energy": 29065.269827797074,
+            "minor_energy": 36471.20159349739
+          },
+          "cyclic": {
+            "I_major": 11156.830847026953,
+            "I_minor": 1125.2818194624301,
+            "abs_I_minor": 1125.2818194624301,
+            "major_energy": 29048.25135389416,
+            "minor_energy": 36488.22006740017
+          }
+        }
+      }
+    },
+    {
+      "N": 9138,
+      "M": 32768,
+      "R": 25048.56141023933,
+      "R_exact": {
+        "left_prime_powers": [5, 11, 29, 47, 71, 79, 89, 97, 109, 125, 127, 131, 137, 139, 167, 169, 197, 251, 271, 277, 289, 307, 317, 331, 359, 397, 401, 419, 431, 439, 449, 457, 461, 491, 509, 529, 541, 557, 599, 601, 617, 625, 677, 691, 709, 719, 751, 761, 769, 809, 821, 827, 841, 907, 919, 929, 947, 967, 971, 977, 991, 1021, 1049, 1051, 1069, 1129, 1187, 1201, 1217, 1231, 1237, 1259, 1297, 1321, 1381, 1439, 1447, 1451, 1489, 1499, 1531, 1549, 1579, 1597, 1601, 1609, 1621, 1657, 1681, 1721, 1787, 1789, 1831, 1901, 1931, 1951, 1979, 1987, 2011, 2017, 2029, 2069, 2081, 2099, 2111, 2137, 2141, 2161, 2179, 2221, 2239, 2267, 2269, 2281, 2297, 2309, 2311, 2347, 2357, 2377, 2401, 2437, 2447, 2459, 2477, 2531, 2539, 2557, 2591, 2609, 2617, 2647, 2657, 2687, 2689, 2711, 2741, 2749, 2777, 2801, 2809, 2837, 2851, 2861, 2897, 2909, 2917, 2927, 2939, 3037, 3049, 3109, 3257, 3259, 3271, 3299, 3331, 3347, 3359, 3389, 3449, 3469, 3481, 3491, 3499, 3547, 3557, 3581, 3607, 3617, 3631, 3637, 3659, 3697, 3701, 3719, 3721, 3739, 3877, 3907, 3911, 3929, 3967, 4019, 4051, 4057, 4079, 4099, 4127, 4129, 4139, 4201, 4219, 4229, 4261, 4337, 4339, 4349, 4409, 4447, 4481, 4489, 4517, 4547]
+      },
+      "ordered_prime_prime_count": 380,
+      "singular_series_times_N": 24146.09940992408,
+      "singular_series_times_N_exact_C2_multiplier": "18544048/507",
+      "total_energy": 73680.94446293394,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 41,
+          "measure_exact": "13199246634537/57957867586234",
+          "major_grid_points": 7468,
+          "continuous": {
+            "I_major": 24471.691034508927,
+            "I_minor": 576.8703757304065,
+            "abs_I_minor": 576.8703757304065,
+            "major_energy": 48338.64869595525,
+            "minor_energy": 25342.295766978707
+          },
+          "cyclic": {
+            "I_major": 24470.54294425453,
+            "I_minor": 578.0184659848989,
+            "abs_I_minor": 578.0184659848989,
+            "major_energy": 48365.25221789846,
+            "minor_energy": 25315.69224503541
+          }
+        },
+        "grh": {
+          "Q": 10,
+          "measure_exact": "1307/95949",
+          "major_grid_points": 440,
+          "continuous": {
+            "I_major": 25276.684387396668,
+            "I_minor": -228.1229771573344,
+            "abs_I_minor": 228.1229771573344,
+            "major_energy": 32251.43068981408,
+            "minor_energy": 41429.513773119885
+          },
+          "cyclic": {
+            "I_major": 25274.017442902314,
+            "I_minor": -225.4560326629556,
+            "abs_I_minor": 225.4560326629556,
+            "major_energy": 32243.72378958869,
+            "minor_energy": 41437.22067334501
+          }
+        }
+      }
+    },
+    {
+      "N": 10010,
+      "M": 32768,
+      "R": 25967.797801413617,
+      "R_exact": {
+        "left_prime_powers": [3, 37, 43, 61, 79, 81, 103, 109, 127, 139, 151, 181, 193, 199, 223, 229, 241, 243, 271, 277, 289, 313, 331, 349, 361, 367, 379, 397, 409, 463, 499, 547, 571, 577, 601, 607, 613, 619, 661, 673, 691, 727, 729, 733, 769, 811, 823, 829, 853, 859, 877, 883, 907, 919, 961, 967, 997, 1009, 1039, 1069, 1087, 1117, 1123, 1171, 1231, 1249, 1279, 1291, 1297, 1303, 1321, 1369, 1381, 1429, 1447, 1471, 1483, 1489, 1543, 1549, 1567, 1579, 1621, 1657, 1681, 1693, 1699, 1723, 1741, 1747, 1777, 1789, 1801, 1831, 1849, 1951, 1993, 1999, 2017, 2083, 2089, 2131, 2137, 2143, 2187, 2221, 2251, 2269, 2287, 2293, 2311, 2341, 2371, 2389, 2437, 2473, 2503, 2521, 2551, 2593, 2617, 2659, 2677, 2689, 2713, 2767, 2791, 2797, 2803, 2833, 2851, 2953, 2971, 3019, 3049, 3061, 3121, 3169, 3181, 3187, 3217, 3229, 3301, 3307, 3319, 3331, 3373, 3391, 3433, 3449, 3457, 3463, 3481, 3529, 3541, 3559, 3583, 3613, 3631, 3637, 3643, 3673, 3709, 3733, 3739, 3769, 3793, 3847, 3877, 3889, 3919, 3931, 3943, 3967, 4003, 4057, 4129, 4153, 4159, 4219, 4231, 4261, 4273, 4327, 4357, 4363, 4441, 4447, 4483, 4489, 4507, 4561, 4567, 4591, 4597, 4603, 4663, 4729, 4783, 4801, 4813, 4831, 4903, 4909, 4933, 4951, 4969, 4987, 4999]
+      },
+      "ordered_prime_prime_count": 382,
+      "singular_series_times_N": 25631.882769947788,
+      "singular_series_times_N_exact_C2_multiplier": "116480/3",
+      "total_energy": 81935.0640782832,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 42,
+          "measure_exact": "9240814115889/42907088446145",
+          "major_grid_points": 7082,
+          "continuous": {
+            "I_major": 24716.96883569953,
+            "I_minor": 1250.8289657140958,
+            "abs_I_minor": 1250.8289657140958,
+            "major_energy": 53965.776828823175,
+            "minor_energy": 27969.28724946006
+          },
+          "cyclic": {
+            "I_major": 24728.032029311526,
+            "I_minor": 1239.765772102141,
+            "abs_I_minor": 1239.765772102141,
+            "major_energy": 53971.05448684639,
+            "minor_energy": 27964.0095914367
+          }
+        },
+        "grh": {
+          "Q": 10,
+          "measure_exact": "1307/105105",
+          "major_grid_points": 412,
+          "continuous": {
+            "I_major": 21319.979602439227,
+            "I_minor": 4647.818198974393,
+            "abs_I_minor": 4647.818198974393,
+            "major_energy": 35558.83244439925,
+            "minor_energy": 46376.231633883974
+          },
+          "cyclic": {
+            "I_major": 21315.051425542228,
+            "I_minor": 4652.7463758713975,
+            "abs_I_minor": 4652.7463758713975,
+            "major_energy": 35567.99880000359,
+            "minor_energy": 46367.06527827966
+          }
+        }
+      }
+    },
+    {
+      "N": 10040,
+      "M": 32768,
+      "R": 17908.98516713563,
+      "R_exact": {
+        "left_prime_powers": [3, 31, 67, 73, 109, 139, 157, 169, 181, 211, 223, 229, 271, 307, 343, 361, 379, 397, 409, 421, 439, 529, 577, 601, 607, 619, 631, 643, 691, 729, 757, 841, 853, 859, 883, 907, 937, 991, 997, 1033, 1039, 1069, 1117, 1153, 1201, 1237, 1279, 1303, 1321, 1327, 1399, 1459, 1579, 1597, 1609, 1621, 1663, 1723, 1747, 1753, 1777, 1831, 1849, 1861, 1873, 1879, 1951, 1987, 2029, 2089, 2113, 2161, 2187, 2251, 2281, 2287, 2341, 2371, 2401, 2437, 2467, 2503, 2551, 2647, 2671, 2689, 2707, 2719, 2731, 2797, 2803, 2833, 2971, 3001, 3049, 3079, 3169, 3181, 3217, 3259, 3307, 3331, 3361, 3433, 3463, 3469, 3511, 3559, 3571, 3613, 3643, 3673, 3697, 3739, 3769, 3793, 3823, 3877, 3889, 3907, 3919, 3967, 4003, 4159, 4201, 4219, 4261, 4297, 4339, 4357, 4483, 4513, 4519, 4561, 4591, 4597, 4603, 4621, 4759, 4813, 4831, 4861, 4933, 4999]
+      },
+      "ordered_prime_prime_count": 264,
+      "singular_series_times_N": 17745.715210448652,
+      "singular_series_times_N_exact_C2_multiplier": "20080000/747",
+      "total_energy": 82104.86457827708,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 42,
+          "measure_exact": "120130583506557/559463854544540",
+          "major_grid_points": 7082,
+          "continuous": {
+            "I_major": 17922.579545733453,
+            "I_minor": -13.594378597825198,
+            "abs_I_minor": 13.594378597825198,
+            "major_energy": 54039.87808845767,
+            "minor_energy": 28064.986489819414
+          },
+          "cyclic": {
+            "I_major": 17914.27824279304,
+            "I_minor": -5.29307565743468,
+            "abs_I_minor": 5.29307565743468,
+            "major_energy": 54064.26090705031,
+            "minor_energy": 28040.603671227014
+          }
+        },
+        "grh": {
+          "Q": 10,
+          "measure_exact": "1307/105420",
+          "major_grid_points": 412,
+          "continuous": {
+            "I_major": 19562.11985140078,
+            "I_minor": -1653.134684265151,
+            "abs_I_minor": 1653.134684265151,
+            "major_energy": 35622.84298070945,
+            "minor_energy": 46482.02159756764
+          },
+          "cyclic": {
+            "I_major": 19558.022840730406,
+            "I_minor": -1649.0376735947884,
+            "abs_I_minor": 1649.0376735947884,
+            "major_energy": 35635.40563646333,
+            "minor_energy": 46469.45894181358
+          }
+        }
+      }
+    },
+    {
+      "N": 10460,
+      "M": 32768,
+      "R": 17924.787092531496,
+      "R_exact": {
+        "left_prime_powers": [3, 7, 27, 31, 61, 103, 127, 139, 157, 193, 283, 349, 361, 367, 421, 487, 529, 577, 601, 631, 643, 673, 691, 727, 739, 811, 829, 841, 859, 997, 1021, 1039, 1051, 1063, 1069, 1117, 1123, 1279, 1303, 1327, 1369, 1447, 1453, 1459, 1489, 1531, 1567, 1597, 1621, 1657, 1681, 1699, 1723, 1741, 1747, 1753, 1783, 1831, 1861, 1879, 1933, 1993, 1999, 2017, 2029, 2083, 2131, 2143, 2187, 2197, 2239, 2251, 2269, 2281, 2293, 2371, 2401, 2467, 2539, 2593, 2671, 2707, 2719, 2791, 2857, 2887, 2953, 2971, 3001, 3049, 3067, 3109, 3163, 3217, 3253, 3301, 3331, 3391, 3433, 3463, 3469, 3499, 3511, 3571, 3631, 3637, 3697, 3727, 3769, 3823, 3853, 3889, 3907, 3931, 4093, 4099, 4159, 4219, 4231, 4243, 4261, 4297, 4327, 4339, 4423, 4507, 4591, 4603, 4621, 4639, 4723, 4759, 4801, 4813, 4903, 4933, 4957, 5011, 5023, 5041, 5113, 5179, 5227]
+      },
+      "ordered_prime_prime_count": 258,
+      "singular_series_times_N": 18449.45737142321,
+      "singular_series_times_N_exact_C2_multiplier": "14560320/521",
+      "total_energy": 86134.40329203439,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 42,
+          "measure_exact": "120130583506557/582867720969710",
+          "major_grid_points": 6766,
+          "continuous": {
+            "I_major": 18560.06815347646,
+            "I_minor": -635.2810609449589,
+            "abs_I_minor": 635.2810609449589,
+            "major_energy": 56326.79254213472,
+            "minor_energy": 29807.610749899686
+          },
+          "cyclic": {
+            "I_major": 18549.07848569112,
+            "I_minor": -624.2913931596735,
+            "abs_I_minor": 624.2913931596735,
+            "major_energy": 56316.6233615815,
+            "minor_energy": 29817.779930453096
+          }
+        },
+        "grh": {
+          "Q": 11,
+          "measure_exact": "16477/1098300",
+          "major_grid_points": 496,
+          "continuous": {
+            "I_major": 20198.100834061082,
+            "I_minor": -2273.3137415295823,
+            "abs_I_minor": 2273.3137415295823,
+            "major_energy": 38255.10511362172,
+            "minor_energy": 47879.298178412675
+          },
+          "cyclic": {
+            "I_major": 20212.357092362407,
+            "I_minor": -2287.56999983089,
+            "abs_I_minor": 2287.56999983089,
+            "major_energy": 38265.05007289757,
+            "minor_energy": 47869.35321913725
+          }
+        }
+      }
+    },
+    {
+      "N": 10916,
+      "M": 32768,
+      "R": 14731.795660556778,
+      "R_exact": {
+        "left_prime_powers": [7, 13, 25, 27, 49, 79, 127, 163, 193, 229, 277, 289, 307, 349, 439, 457, 463, 487, 547, 613, 643, 673, 739, 757, 823, 877, 907, 967, 1009, 1033, 1087, 1129, 1237, 1297, 1303, 1369, 1453, 1483, 1567, 1579, 1597, 1759, 1783, 1789, 1849, 1867, 1873, 1987, 1993, 2029, 2053, 2113, 2137, 2179, 2197, 2203, 2209, 2239, 2269, 2287, 2293, 2377, 2389, 2473, 2539, 2647, 2683, 2707, 2749, 2857, 2953, 3037, 3049, 3163, 3217, 3229, 3313, 3343, 3457, 3499, 3547, 3583, 3607, 3673, 3697, 3709, 3739, 3847, 3877, 3889, 3919, 3967, 4027, 4057, 4093, 4153, 4243, 4297, 4339, 4363, 4447, 4489, 4519, 4549, 4639, 4783, 4909, 4993, 5059, 5077, 5167, 5179, 5227, 5233, 5347, 5413, 5437]
+      },
+      "ordered_prime_prime_count": 210,
+      "singular_series_times_N": 14417.937931432285,
+      "singular_series_times_N_exact_C2_multiplier": "59557696/2727",
+      "total_energy": 90201.31997609937,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 43,
+          "measure_exact": "1787402522917793/8515886863238524",
+          "major_grid_points": 6930,
+          "continuous": {
+            "I_major": 14429.772769294337,
+            "I_minor": 302.0228912624443,
+            "abs_I_minor": 302.0228912624443,
+            "major_energy": 58994.4673647882,
+            "minor_energy": 31206.852611311188
+          },
+          "cyclic": {
+            "I_major": 14444.257635373044,
+            "I_minor": 287.5380251837634,
+            "abs_I_minor": 287.5380251837634,
+            "major_energy": 59023.64549390268,
+            "minor_energy": 31177.674482196962
+          }
+        },
+        "grh": {
+          "Q": 11,
+          "measure_exact": "16477/1146180",
+          "major_grid_points": 478,
+          "continuous": {
+            "I_major": 14642.759607126589,
+            "I_minor": 89.03605343019262,
+            "abs_I_minor": 89.03605343019262,
+            "major_energy": 39846.40793632477,
+            "minor_energy": 50354.91203977462
+          },
+          "cyclic": {
+            "I_major": 14641.429993912285,
+            "I_minor": 90.36566664450608,
+            "abs_I_minor": 90.36566664450608,
+            "major_energy": 39856.58066252791,
+            "minor_energy": 50344.73931357182
+          }
+        }
+      }
+    },
+    {
+      "N": 11742,
+      "M": 32768,
+      "R": 33312.469790147756,
+      "R_exact": {
+        "left_prime_powers": [11, 23, 25, 41, 43, 53, 61, 109, 121, 125, 149, 163, 191, 193, 223, 239, 251, 271, 293, 331, 343, 349, 359, 373, 389, 421, 431, 443, 463, 491, 499, 503, 529, 569, 571, 593, 625, 659, 673, 683, 739, 769, 839, 853, 859, 881, 883, 911, 953, 961, 971, 1009, 1013, 1019, 1031, 1033, 1051, 1091, 1103, 1129, 1153, 1213, 1229, 1279, 1283, 1289, 1373, 1399, 1409, 1429, 1439, 1453, 1471, 1483, 1489, 1499, 1531, 1549, 1579, 1583, 1601, 1609, 1663, 1681, 1733, 1801, 1811, 1871, 1913, 1931, 1951, 1973, 1993, 1999, 2003, 2053, 2063, 2081, 2099, 2111, 2113, 2129, 2141, 2203, 2209, 2221, 2251, 2269, 2281, 2309, 2311, 2333, 2339, 2351, 2371, 2393, 2399, 2401, 2423, 2459, 2503, 2521, 2539, 2543, 2591, 2609, 2633, 2683, 2693, 2699, 2713, 2729, 2731, 2741, 2791, 2801, 2809, 2819, 2879, 2903, 2939, 2963, 3001, 3011, 3023, 3049, 3061, 3079, 3119, 3169, 3203, 3221, 3229, 3299, 3313, 3319, 3323, 3373, 3389, 3413, 3449, 3469, 3499, 3511, 3533, 3571, 3581, 3631, 3673, 3733, 3779, 3793, 3821, 3823, 3863, 3889, 3919, 3989, 4001, 4019, 4051, 4073, 4093, 4099, 4139, 4153, 4159, 4201, 4219, 4243, 4253, 4261, 4283, 4349, 4373, 4391, 4409, 4421, 4489, 4513, 4523, 4549, 4583, 4591, 4621, 4639, 4663, 4673, 4703, 4723, 4729, 4751, 4759, 4783, 4793, 4831, 4871, 4909, 4913, 4919, 4951, 5009, 5023, 5039, 5041, 5051, 5081, 5171, 5179, 5189, 5261, 5273, 5381, 5399, 5413, 5419, 5431, 5441, 5443, 5471, 5479, 5501, 5521, 5531, 5569, 5591, 5641, 5651, 5653, 5669, 5689, 5839, 5861]
+      },
+      "ordered_prime_prime_count": 470,
+      "singular_series_times_N": 33155.44413864498,
+      "singular_series_times_N_exact_C2_multiplier": "5072544/101",
+      "total_energy": 97281.0173424084,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 43,
+          "measure_exact": "1787402522917793/9160273318811538",
+          "major_grid_points": 6356,
+          "continuous": {
+            "I_major": 32176.288679357007,
+            "I_minor": 1136.181110790756,
+            "abs_I_minor": 1136.181110790756,
+            "major_energy": 62703.72046778409,
+            "minor_energy": 34577.29687462433
+          },
+          "cyclic": {
+            "I_major": 32164.286679306584,
+            "I_minor": 1148.183110841135,
+            "abs_I_minor": 1148.183110841135,
+            "major_energy": 62697.60417541859,
+            "minor_energy": 34583.41316698978
+          }
+        },
+        "grh": {
+          "Q": 11,
+          "measure_exact": "16477/1232910",
+          "major_grid_points": 430,
+          "continuous": {
+            "I_major": 32521.961193145165,
+            "I_minor": 790.5085970025975,
+            "abs_I_minor": 790.5085970025975,
+            "major_energy": 42498.395385034404,
+            "minor_energy": 54782.621957374016
+          },
+          "cyclic": {
+            "I_major": 32524.863835385102,
+            "I_minor": 787.6059547626534,
+            "abs_I_minor": 787.6059547626534,
+            "major_energy": 42483.5941150615,
+            "minor_energy": 54797.42322734683
+          }
+        }
+      }
+    },
+    {
+      "N": 12012,
+      "M": 32768,
+      "R": 46273.26905190021,
+      "R_exact": {
+        "left_prime_powers": [5, 25, 31, 41, 43, 53, 59, 71, 73, 79, 89, 103, 109, 125, 131, 149, 173, 179, 181, 191, 199, 211, 223, 229, 233, 269, 281, 293, 311, 313, 331, 379, 419, 433, 461, 463, 509, 521, 523, 529, 541, 563, 569, 601, 613, 619, 643, 659, 661, 683, 691, 701, 733, 739, 751, 761, 769, 773, 839, 841, 853, 863, 881, 919, 929, 941, 953, 1009, 1019, 1033, 1039, 1063, 1103, 1109, 1123, 1129, 1151, 1153, 1181, 1213, 1223, 1231, 1259, 1279, 1283, 1289, 1301, 1303, 1321, 1361, 1373, 1381, 1399, 1423, 1453, 1481, 1483, 1499, 1511, 1549, 1553, 1559, 1579, 1583, 1613, 1621, 1669, 1681, 1699, 1709, 1723, 1741, 1753, 1759, 1789, 1801, 1811, 1831, 1849, 1861, 1871, 1873, 1879, 1901, 1913, 1933, 1951, 1973, 2003, 2039, 2063, 2081, 2083, 2089, 2111, 2129, 2141, 2153, 2161, 2179, 2209, 2221, 2243, 2269, 2273, 2293, 2333, 2351, 2381, 2383, 2389, 2393, 2399, 2411, 2473, 2521, 2539, 2549, 2551, 2579, 2591, 2593, 2609, 2621, 2663, 2671, 2689, 2693, 2719, 2729, 2731, 2791, 2803, 2809, 2851, 2861, 2879, 2903, 2909, 2953, 2963, 2969, 2971, 2999, 3001, 3011, 3041, 3049, 3061, 3079, 3083, 3089, 3119, 3125, 3163, 3181, 3191, 3209, 3229, 3251, 3259, 3271, 3299, 3313, 3319, 3323, 3331, 3343, 3371, 3389, 3413, 3449, 3469, 3491, 3499, 3511, 3581, 3583, 3593, 3623, 3643, 3659, 3701, 3719, 3721, 3739, 3769, 3779, 3793, 3803, 3821, 3833, 3851, 3889, 3911, 3919, 3923, 3931, 3943, 4001, 4003, 4019, 4049, 4079, 4091, 4093, 4111, 4129, 4133, 4139, 4159, 4219, 4253, 4259, 4271, 4289, 4339, 4363, 4373, 4391, 4409, 4421, 4423, 4451, 4463, 4483, 4489, 4513, 4523, 4561, 4643, 4663, 4679, 4691, 4703, 4729, 4759, 4783, 4793, 4799, 4801, 4861, 4903, 4909, 4933, 4943, 4969, 4973, 4993, 4999, 5011, 5021, 5041, 5051, 5101, 5113, 5153, 5171, 5179, 5189, 5209, 5231, 5233, 5279, 5303, 5309, 5323, 5333, 5351, 5393, 5413, 5431, 5441, 5443, 5449, 5483, 5521, 5531, 5563, 5591, 5623, 5639, 5651, 5653, 5659, 5669, 5683, 5689, 5701, 5711, 5741, 5743, 5749, 5783, 5791, 5801, 5813, 5839, 5849, 5861, 5869, 5879, 5881, 5923, 5939]
+      },
+      "ordered_prime_prime_count": 656,
+      "singular_series_times_N": 46137.38898590602,
+      "singular_series_times_N_exact_C2_multiplier": "69888",
+      "total_energy": 100120.25767406137,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 44,
+          "measure_exact": "605966156692621/3052644310723007",
+          "major_grid_points": 6520,
+          "continuous": {
+            "I_major": 43931.0335536256,
+            "I_minor": 2342.2354982746256,
+            "abs_I_minor": 2342.2354982746256,
+            "major_energy": 64472.8140216444,
+            "minor_energy": 35647.44365241697
+          },
+          "cyclic": {
+            "I_major": 43911.13192314444,
+            "I_minor": 2362.1371287559696,
+            "abs_I_minor": 2362.1371287559696,
+            "major_energy": 64511.95013498871,
+            "minor_energy": 35608.307539072615
+          }
+        },
+        "grh": {
+          "Q": 11,
+          "measure_exact": "16477/1261260",
+          "major_grid_points": 430,
+          "continuous": {
+            "I_major": 36634.84117912026,
+            "I_minor": 9638.427872779954,
+            "abs_I_minor": 9638.427872779954,
+            "major_energy": 43569.96581052907,
+            "minor_energy": 56550.29186353229
+          },
+          "cyclic": {
+            "I_major": 36655.785869281724,
+            "I_minor": 9617.483182618505,
+            "abs_I_minor": 9617.483182618505,
+            "major_energy": 43583.3593928096,
+            "minor_energy": 56536.89828125165
+          }
+        }
+      }
+    },
+    {
+      "N": 13228,
+      "M": 32768,
+      "R": 17292.205583301005,
+      "R_exact": {
+        "left_prime_powers": [9, 11, 41, 81, 101, 107, 125, 179, 191, 227, 269, 311, 317, 419, 557, 569, 587, 617, 659, 701, 827, 881, 947, 977, 1031, 1061, 1109, 1187, 1217, 1259, 1289, 1301, 1319, 1331, 1361, 1427, 1439, 1451, 1511, 1571, 1607, 1709, 1877, 1907, 1949, 2069, 2111, 2141, 2339, 2381, 2447, 2621, 2699, 2729, 2741, 2801, 2837, 2897, 2927, 2939, 2957, 2969, 3089, 3125, 3137, 3167, 3191, 3221, 3299, 3371, 3389, 3461, 3539, 3677, 3761, 3767, 3797, 3851, 3917, 3947, 3989, 4001, 4007, 4019, 4091, 4217, 4229, 4259, 4391, 4397, 4409, 4421, 4481, 4547, 4691, 4799, 4931, 4937, 5009, 5081, 5147, 5189, 5279, 5309, 5351, 5387, 5399, 5471, 5501, 5639, 5651, 5669, 5711, 5741, 5879, 5897, 5981, 6101, 6257, 6269, 6311, 6317, 6329, 6359, 6449, 6491, 6569]
+      },
+      "ordered_prime_prime_count": 242,
+      "singular_series_times_N": 17470.525490513784,
+      "singular_series_times_N_exact_C2_multiplier": "87463536/3305",
+      "total_energy": 111923.03438419328,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 45,
+          "measure_exact": "83415617163555531/443740427936746556",
+          "major_grid_points": 6130,
+          "continuous": {
+            "I_major": 17017.49953977052,
+            "I_minor": 274.70604353048657,
+            "abs_I_minor": 274.70604353048657,
+            "major_energy": 71349.52899549437,
+            "minor_energy": 40573.50538869892
+          },
+          "cyclic": {
+            "I_major": 17022.456745738786,
+            "I_minor": 269.7488375621613,
+            "abs_I_minor": 269.7488375621613,
+            "major_energy": 71299.70823133399,
+            "minor_energy": 40623.326152859045
+          }
+        },
+        "grh": {
+          "Q": 12,
+          "measure_exact": "17247/1273195",
+          "major_grid_points": 442,
+          "continuous": {
+            "I_major": 17690.191625393723,
+            "I_minor": -397.98604209271434,
+            "abs_I_minor": 397.98604209271434,
+            "major_energy": 48393.86033374425,
+            "minor_energy": 63529.17405044906
+          },
+          "cyclic": {
+            "I_major": 17694.964430757074,
+            "I_minor": -402.7588474560698,
+            "abs_I_minor": 402.7588474560698,
+            "major_energy": 48385.15221261612,
+            "minor_energy": 63537.88217157696
+          }
+        }
+      }
+    },
+    {
+      "N": 14548,
+      "M": 32768,
+      "R": 17986.62682437226,
+      "R_exact": {
+        "left_prime_powers": [5, 11, 29, 59, 101, 125, 137, 179, 227, 389, 461, 467, 491, 617, 641, 647, 719, 797, 827, 839, 857, 929, 971, 1049, 1061, 1091, 1097, 1151, 1181, 1217, 1289, 1307, 1319, 1331, 1361, 1427, 1439, 1499, 1511, 1607, 1637, 1877, 1889, 1901, 1907, 1979, 2069, 2111, 2267, 2297, 2309, 2351, 2381, 2399, 2441, 2447, 2477, 2579, 2609, 2621, 2741, 2927, 2969, 2999, 3125, 3137, 3371, 3389, 3461, 3491, 3659, 3701, 3767, 3881, 3917, 3947, 3989, 4019, 4049, 4091, 4157, 4211, 4217, 4259, 4289, 4337, 4397, 4409, 4457, 4481, 4691, 4799, 4871, 4919, 5009, 5051, 5081, 5087, 5171, 5237, 5309, 5387, 5507, 5519, 5711, 5717, 5741, 5801, 5807, 5849, 5867, 5879, 5939, 6011, 6047, 6101, 6257, 6311, 6317, 6329, 6599, 6719, 6791, 6857, 6899, 6959, 6971, 7001, 7019]
+      },
+      "ordered_prime_prime_count": 250,
+      "singular_series_times_N": 19213.35239420896,
+      "singular_series_times_N_exact_C2_multiplier": "105793056/3635",
+      "total_energy": 123840.17330906744,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 45,
+          "measure_exact": "83415617163555531/488020543213168196",
+          "major_grid_points": 5616,
+          "continuous": {
+            "I_major": 18598.15326336714,
+            "I_minor": -611.5264389948861,
+            "abs_I_minor": 611.5264389948861,
+            "major_energy": 77318.49363686395,
+            "minor_energy": 46521.67967220352
+          },
+          "cyclic": {
+            "I_major": 18580.13912821915,
+            "I_minor": -593.5123038468216,
+            "abs_I_minor": 593.5123038468216,
+            "major_energy": 77317.28901357536,
+            "minor_energy": 46522.88429549227
+          }
+        },
+        "grh": {
+          "Q": 12,
+          "measure_exact": "17247/1400245",
+          "major_grid_points": 406,
+          "continuous": {
+            "I_major": 19340.51599515204,
+            "I_minor": -1353.8891707797848,
+            "abs_I_minor": 1353.8891707797848,
+            "major_energy": 52843.875880810054,
+            "minor_energy": 70996.2974282574
+          },
+          "cyclic": {
+            "I_major": 19327.763102457135,
+            "I_minor": -1341.1362780848613,
+            "abs_I_minor": 1341.1362780848613,
+            "major_energy": 52864.44593974038,
+            "minor_energy": 70975.72736932684
+          }
+        }
+      }
+    },
+    {
+      "N": 15764,
+      "M": 32768,
+      "R": 24742.100529470452,
+      "R_exact": {
+        "left_prime_powers": [3, 25, 27, 31, 37, 81, 97, 103, 121, 139, 157, 163, 181, 223, 271, 313, 337, 373, 433, 457, 487, 523, 547, 571, 577, 625, 643, 673, 691, 733, 751, 841, 877, 937, 967, 997, 1033, 1051, 1123, 1171, 1201, 1213, 1231, 1303, 1327, 1423, 1471, 1483, 1543, 1567, 1621, 1657, 1681, 1693, 1753, 1801, 1831, 1861, 1933, 2053, 2083, 2131, 2137, 2187, 2197, 2251, 2287, 2347, 2383, 2437, 2467, 2473, 2593, 2617, 2671, 2731, 2791, 2797, 2857, 3001, 3061, 3067, 3163, 3181, 3187, 3217, 3253, 3307, 3313, 3331, 3343, 3373, 3391, 3463, 3511, 3607, 3691, 3721, 3727, 3793, 3823, 3877, 3931, 3943, 4021, 4177, 4261, 4273, 4297, 4327, 4447, 4507, 4513, 4567, 4591, 4603, 4651, 4861, 4903, 4933, 4993, 5011, 5041, 5077, 5101, 5107, 5113, 5167, 5197, 5233, 5407, 5431, 5443, 5521, 5563, 5623, 5653, 5791, 5857, 5881, 5953, 6043, 6067, 6121, 6133, 6151, 6163, 6217, 6301, 6343, 6361, 6367, 6373, 6421, 6427, 6481, 6561, 6577, 6607, 6637, 6661, 6673, 6763, 6793, 6823, 6841, 6871, 6961, 7027, 7057, 7237, 7243, 7297, 7321, 7333, 7411, 7477, 7573, 7603, 7753]
+      },
+      "ordered_prime_prime_count": 330,
+      "singular_series_times_N": 25020.819106462674,
+      "singular_series_times_N_exact_C2_multiplier": "35437472/935",
+      "total_energy": 136356.56933010288,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 46,
+          "measure_exact": "28286511322015847/172438670261242770",
+          "major_grid_points": 5330,
+          "continuous": {
+            "I_major": 25224.23314690081,
+            "I_minor": -482.13261743035764,
+            "abs_I_minor": 482.13261743035764,
+            "major_energy": 85073.15543297656,
+            "minor_energy": 51283.41389712633
+          },
+          "cyclic": {
+            "I_major": 25194.038358305334,
+            "I_minor": -451.93782883487944,
+            "abs_I_minor": 451.93782883487944,
+            "major_energy": 85020.05516172321,
+            "minor_energy": 51336.514168379596
+          }
+        },
+        "grh": {
+          "Q": 12,
+          "measure_exact": "17247/1517285",
+          "major_grid_points": 370,
+          "continuous": {
+            "I_major": 23939.879541652826,
+            "I_minor": 802.2209878176254,
+            "abs_I_minor": 802.2209878176254,
+            "major_energy": 57713.662939838374,
+            "minor_energy": 78642.90639026448
+          },
+          "cyclic": {
+            "I_major": 23937.100867658704,
+            "I_minor": 804.9996618117626,
+            "abs_I_minor": 804.9996618117626,
+            "major_energy": 57731.37248430064,
+            "minor_energy": 78625.19684580238
+          }
+        }
+      }
+    },
+    {
+      "N": 15906,
+      "M": 32768,
+      "R": 45448.72245604375,
+      "R_exact": {
+        "left_prime_powers": [5, 17, 19, 25, 29, 47, 83, 89, 97, 103, 109, 139, 157, 167, 169, 173, 179, 223, 227, 239, 257, 263, 277, 281, 337, 347, 379, 409, 433, 439, 463, 467, 479, 523, 529, 547, 557, 577, 587, 593, 599, 607, 617, 619, 643, 647, 673, 719, 733, 757, 769, 823, 829, 853, 937, 967, 977, 983, 1009, 1019, 1039, 1063, 1093, 1109, 1123, 1153, 1193, 1223, 1237, 1249, 1277, 1279, 1369, 1373, 1427, 1459, 1483, 1487, 1499, 1559, 1579, 1583, 1613, 1657, 1663, 1699, 1709, 1733, 1747, 1753, 1823, 1849, 1873, 1877, 1907, 1973, 1993, 1999, 2003, 2027, 2029, 2099, 2143, 2197, 2209, 2213, 2237, 2273, 2287, 2293, 2309, 2339, 2383, 2393, 2437, 2539, 2579, 2593, 2609, 2647, 2657, 2677, 2687, 2689, 2719, 2729, 2797, 2803, 2843, 2857, 2897, 2903, 2927, 2939, 2953, 2999, 3083, 3125, 3137, 3163, 3167, 3203, 3209, 3217, 3253, 3259, 3323, 3329, 3359, 3389, 3433, 3449, 3469, 3527, 3529, 3533, 3559, 3583, 3617, 3637, 3643, 3709, 3739, 3793, 3797, 3833, 3863, 3919, 3947, 3967, 4003, 4019, 4073, 4079, 4093, 4099, 4127, 4129, 4217, 4229, 4273, 4289, 4327, 4357, 4409, 4423, 4457, 4463, 4483, 4507, 4513, 4523, 4649, 4663, 4729, 4733, 4787, 4789, 4793, 4813, 4903, 4913, 4919, 4933, 4957, 4967, 4969, 5003, 5023, 5039, 5059, 5107, 5153, 5167, 5197, 5279, 5297, 5309, 5347, 5393, 5407, 5419, 5443, 5449, 5477, 5479, 5507, 5563, 5569, 5573, 5639, 5647, 5653, 5659, 5683, 5737, 5743, 5807, 5813, 5827, 5839, 5867, 5869, 5897, 5939, 6047, 6067, 6073, 6089, 6163, 6173, 6217, 6229, 6257, 6263, 6277, 6287, 6359, 6367, 6373, 6427, 6469, 6473, 6529, 6563, 6569, 6679, 6703, 6719, 6733, 6779, 6803, 6857, 6863, 6899, 6907, 6977, 6983, 7013, 7019, 7039, 7043, 7057, 7069, 7103, 7127, 7159, 7187, 7193, 7207, 7213, 7229, 7237, 7243, 7283, 7297, 7307, 7309, 7333, 7369, 7393, 7459, 7477, 7487, 7517, 7529, 7537, 7577, 7589, 7643, 7669, 7673, 7687, 7727, 7759, 7789, 7817, 7853, 7867]
+      },
+      "ordered_prime_prime_count": 610,
+      "singular_series_times_N": 46864.307248469995,
+      "singular_series_times_N_exact_C2_multiplier": "16966400/239",
+      "total_energy": 137759.11720667014,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 46,
+          "measure_exact": "28286511322015847/173991974700287205",
+          "major_grid_points": 5296,
+          "continuous": {
+            "I_major": 46305.20017359162,
+            "I_minor": -856.4777175478375,
+            "abs_I_minor": 856.4777175478375,
+            "major_energy": 85869.43318963832,
+            "minor_energy": 51889.68401703185
+          },
+          "cyclic": {
+            "I_major": 46366.83091036081,
+            "I_minor": -918.1084543169173,
+            "abs_I_minor": 918.1084543169173,
+            "major_energy": 85838.04264244562,
+            "minor_energy": 51921.074564224684
+          }
+        },
+        "grh": {
+          "Q": 13,
+          "measure_exact": "83977/6123810",
+          "major_grid_points": 446,
+          "continuous": {
+            "I_major": 45987.058695727275,
+            "I_minor": -538.3362396835,
+            "abs_I_minor": 538.3362396835,
+            "major_energy": 59610.834346910306,
+            "minor_energy": 78148.28285975987
+          },
+          "cyclic": {
+            "I_major": 46016.75434436017,
+            "I_minor": -568.0318883163951,
+            "abs_I_minor": 568.0318883163951,
+            "major_energy": 59632.24746714504,
+            "minor_energy": 78126.86973952521
+          }
+        }
+      }
+    },
+    {
+      "N": 16384,
+      "M": 65536,
+      "R": 22378.482555409926,
+      "R_exact": {
+        "left_prime_powers": [3, 23, 83, 131, 167, 191, 197, 243, 257, 281, 293, 311, 317, 383, 461, 503, 587, 593, 617, 647, 653, 701, 743, 857, 887, 911, 941, 971, 983, 1097, 1151, 1223, 1277, 1283, 1301, 1307, 1331, 1367, 1427, 1433, 1487, 1493, 1553, 1571, 1601, 1613, 1637, 1667, 1823, 1847, 1973, 1997, 2063, 2081, 2141, 2187, 2207, 2297, 2333, 2351, 2417, 2477, 2543, 2621, 2633, 2663, 2687, 2693, 2861, 2897, 2927, 2963, 3125, 3167, 3221, 3257, 3347, 3461, 3467, 3491, 3593, 3671, 3881, 3911, 3947, 4007, 4133, 4157, 4217, 4241, 4271, 4283, 4373, 4397, 4451, 4457, 4481, 4517, 4583, 4703, 4751, 4787, 4913, 4937, 4973, 5171, 5297, 5381, 5501, 5531, 5651, 5693, 5717, 5783, 5897, 5927, 6047, 6053, 6113, 6131, 6173, 6203, 6221, 6317, 6323, 6551, 6581, 6761, 6833, 6863, 6911, 6917, 6947, 6971, 7013, 7043, 7103, 7127, 7211, 7247, 7433, 7451, 7517, 7523, 7547, 7577, 7643, 7691, 7703, 7757, 7841, 7883, 7937, 8087, 8093, 8111, 8147, 8192]
+      },
+      "ordered_prime_prime_count": 302,
+      "singular_series_times_N": 21632.182381670224,
+      "singular_series_times_N_exact_C2_multiplier": "32768",
+      "total_energy": 142195.3484493712,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 47,
+          "measure_exact": "1375758879923731069/8244152371464683520",
+          "major_grid_points": 10972,
+          "continuous": {
+            "I_major": 22069.69313715125,
+            "I_minor": 308.7894182586788,
+            "abs_I_minor": 308.7894182586788,
+            "major_energy": 88919.05468801092,
+            "minor_energy": 53276.29376136031
+          },
+          "cyclic": {
+            "I_major": 22043.116898589302,
+            "I_minor": 335.365656820607,
+            "abs_I_minor": 335.365656820607,
+            "major_energy": 88941.72661998181,
+            "minor_energy": 53253.62182938897
+          }
+        },
+        "grh": {
+          "Q": 13,
+          "measure_exact": "83977/6307840",
+          "major_grid_points": 884,
+          "continuous": {
+            "I_major": 22123.94690308178,
+            "I_minor": 254.535652328148,
+            "abs_I_minor": 254.535652328148,
+            "major_energy": 61368.38837877324,
+            "minor_energy": 80826.96007059798
+          },
+          "cyclic": {
+            "I_major": 22136.433528733,
+            "I_minor": 242.04902667693693,
+            "abs_I_minor": 242.04902667693693,
+            "major_energy": 61406.53236351329,
+            "minor_energy": 80788.81608585756
+          }
+        }
+      }
+    },
+    {
+      "N": 18176,
+      "M": 65536,
+      "R": 24519.91452487835,
+      "R_exact": {
+        "left_prime_powers": [7, 27, 43, 49, 79, 127, 163, 199, 313, 337, 349, 439, 463, 577, 607, 625, 709, 727, 733, 757, 787, 859, 877, 883, 919, 937, 967, 1009, 1039, 1069, 1123, 1129, 1213, 1249, 1297, 1369, 1429, 1447, 1483, 1543, 1609, 1657, 1699, 1723, 1759, 1987, 1993, 2089, 2113, 2143, 2203, 2239, 2269, 2287, 2389, 2437, 2551, 2557, 2593, 2617, 2683, 2749, 2803, 2857, 2887, 2917, 3037, 3163, 3229, 3253, 3307, 3463, 3547, 3583, 3613, 3643, 3673, 3697, 3727, 3739, 3769, 3853, 4003, 4027, 4093, 4177, 4243, 4273, 4297, 4447, 4483, 4489, 4507, 4549, 4639, 4663, 4759, 4909, 4957, 4993, 4999, 5077, 5113, 5167, 5197, 5209, 5323, 5347, 5407, 5413, 5419, 5437, 5479, 5557, 5563, 5623, 5659, 5689, 5743, 5923, 6067, 6079, 6133, 6217, 6337, 6343, 6397, 6673, 6679, 6709, 6733, 6793, 6823, 6859, 6889, 7027, 7057, 7129, 7219, 7237, 7309, 7489, 7537, 7549, 7699, 7717, 7723, 7873, 7933, 8017, 8167, 8209, 8269, 8293, 8317, 8389, 8443, 8527, 8563, 8629, 8713, 8737, 8779, 8839, 8893, 9043, 9049, 9067]
+      },
+      "ordered_prime_prime_count": 318,
+      "singular_series_times_N": 24346.00236342867,
+      "singular_series_times_N_exact_C2_multiplier": "2544640/69",
+      "total_energy": 159552.64077692167,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 48,
+          "measure_exact": "1391525284605487259/8955317859237515920",
+          "major_grid_points": 10204,
+          "continuous": {
+            "I_major": 23656.77787255888,
+            "I_minor": 863.1366523194738,
+            "abs_I_minor": 863.1366523194738,
+            "major_energy": 98153.7208335753,
+            "minor_energy": 61398.919943346395
+          },
+          "cyclic": {
+            "I_major": 23650.198571397905,
+            "I_minor": 869.7159534805365,
+            "abs_I_minor": 869.7159534805365,
+            "major_energy": 98167.68178221607,
+            "minor_energy": 61384.95899470575
+          }
+        },
+        "grh": {
+          "Q": 13,
+          "measure_exact": "83977/6997760",
+          "major_grid_points": 780,
+          "continuous": {
+            "I_major": 24332.60720095467,
+            "I_minor": 187.3073239236801,
+            "abs_I_minor": 187.3073239236801,
+            "major_energy": 67922.29239879618,
+            "minor_energy": 91630.34837812552
+          },
+          "cyclic": {
+            "I_major": 24333.65734401424,
+            "I_minor": 186.2571808641573,
+            "abs_I_minor": 186.2571808641573,
+            "major_energy": 67924.92328635065,
+            "minor_energy": 91627.717490571
+          }
+        }
+      }
+    },
+    {
+      "N": 19868,
+      "M": 65536,
+      "R": 25849.290141377634,
+      "R_exact": {
+        "left_prime_powers": [7, 25, 27, 49, 67, 109, 151, 169, 181, 271, 337, 361, 367, 379, 397, 421, 439, 487, 547, 601, 619, 631, 661, 727, 729, 787, 859, 1009, 1231, 1327, 1429, 1471, 1489, 1567, 1579, 1657, 1669, 1699, 1741, 1747, 1879, 1987, 2017, 2029, 2131, 2161, 2187, 2209, 2269, 2287, 2371, 2377, 2401, 2437, 2467, 2551, 2659, 2677, 2707, 2731, 2791, 2857, 2887, 3037, 3061, 3109, 3121, 3169, 3217, 3301, 3307, 3391, 3457, 3499, 3529, 3637, 3727, 3739, 3877, 3931, 3967, 4051, 4129, 4201, 4219, 4243, 4261, 4327, 4357, 4441, 4507, 4519, 4549, 4561, 4591, 4597, 4651, 4729, 4999, 5041, 5101, 5227, 5407, 5419, 5431, 5437, 5449, 5479, 5521, 5527, 5647, 5839, 5857, 5869, 6037, 6079, 6199, 6241, 6271, 6277, 6301, 6427, 6451, 6469, 6529, 6571, 6577, 6619, 6691, 6709, 6859, 6889, 6949, 6961, 7027, 7039, 7069, 7129, 7321, 7351, 7411, 7417, 7459, 7477, 7489, 7591, 7759, 7927, 8089, 8167, 8179, 8191, 8317, 8377, 8419, 8431, 8539, 8581, 8629, 8707, 8719, 8737, 8821, 8929, 9001, 9007, 9157, 9181, 9241, 9337, 9391, 9409, 9439, 9511, 9547, 9601, 9769, 9829, 9859, 9901]
+      },
+      "ordered_prime_prime_count": 318,
+      "singular_series_times_N": 26237.473336427665,
+      "singular_series_times_N_exact_C2_multiplier": "197328976/4965",
+      "total_energy": 175719.3513624223,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 48,
+          "measure_exact": "5566101138421949036/39155866027141497865",
+          "major_grid_points": 9300,
+          "continuous": {
+            "I_major": 26074.708069939763,
+            "I_minor": -225.41792856212487,
+            "abs_I_minor": 225.41792856212487,
+            "major_energy": 106426.99363794916,
+            "minor_energy": 69292.35772447319
+          },
+          "cyclic": {
+            "I_major": 26105.241873674735,
+            "I_minor": -255.95173229707856,
+            "abs_I_minor": 255.95173229707856,
+            "major_energy": 106427.94870518034,
+            "minor_energy": 69291.40265724224
+          }
+        },
+        "grh": {
+          "Q": 14,
+          "measure_exact": "88267/7102810",
+          "major_grid_points": 820,
+          "continuous": {
+            "I_major": 26352.978132533703,
+            "I_minor": -503.68799115606816,
+            "abs_I_minor": 503.68799115606816,
+            "major_energy": 77120.1649670299,
+            "minor_energy": 98599.18639539245
+          },
+          "cyclic": {
+            "I_major": 26358.696462621963,
+            "I_minor": -509.4063212443088,
+            "abs_I_minor": 509.4063212443088,
+            "major_energy": 77171.08180162245,
+            "minor_energy": 98548.26956079967
+          }
+        }
+      }
+    },
+    {
+      "N": 19994,
+      "M": 65536,
+      "R": 29955.121363878177,
+      "R_exact": {
+        "left_prime_powers": [3, 31, 67, 81, 103, 127, 151, 181, 193, 241, 243, 277, 307, 311, 313, 397, 463, 487, 523, 547, 571, 577, 607, 613, 661, 673, 727, 757, 787, 811, 853, 907, 1021, 1201, 1237, 1303, 1453, 1471, 1543, 1567, 1597, 1627, 1681, 1693, 1741, 1777, 1783, 1861, 1867, 1873, 1933, 1951, 2017, 2083, 2113, 2131, 2143, 2187, 2203, 2281, 2287, 2311, 2371, 2503, 2551, 2593, 2617, 2677, 2791, 2803, 2833, 2857, 2887, 2917, 2953, 3001, 3067, 3163, 3187, 3253, 3301, 3343, 3361, 3391, 3433, 3517, 3541, 3547, 3583, 3613, 3631, 3721, 3727, 3853, 3907, 3931, 4003, 4021, 4057, 4093, 4177, 4261, 4327, 4483, 4567, 4603, 4621, 4663, 4723, 4801, 4903, 4933, 5011, 5107, 5167, 5197, 5227, 5281, 5431, 5437, 5443, 5557, 5563, 5647, 5653, 5701, 5743, 5821, 5851, 5923, 6073, 6091, 6121, 6163, 6271, 6301, 6361, 6367, 6397, 6427, 6481, 6553, 6577, 6703, 6823, 6961, 6991, 7027, 7213, 7237, 7297, 7393, 7411, 7417, 7477, 7507, 7537, 7561, 7573, 7603, 7621, 7717, 7741, 7753, 7921, 7951, 8053, 8161, 8167, 8263, 8293, 8317, 8377, 8443, 8467, 8527, 8641, 8677, 8707, 8737, 8821, 8863, 8923, 9001, 9007, 9091, 9103, 9127, 9133, 9157, 9241, 9283, 9337, 9343, 9397, 9463, 9661, 9721, 9817, 9883, 9901]
+      },
+      "ordered_prime_prime_count": 382,
+      "singular_series_times_N": 28835.96576724569,
+      "singular_series_times_N_exact_C2_multiplier": "28348416/649",
+      "total_energy": 176993.66990251487,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 49,
+          "measure_exact": "10024472276510022233/67550034687221413470",
+          "major_grid_points": 9766,
+          "continuous": {
+            "I_major": 29895.985271799407,
+            "I_minor": 59.1360920787738,
+            "abs_I_minor": 59.1360920787738,
+            "major_energy": 107459.91969949327,
+            "minor_energy": 69533.75020302163
+          },
+          "cyclic": {
+            "I_major": 29900.523249032845,
+            "I_minor": 54.59811484536284,
+            "abs_I_minor": 54.59811484536284,
+            "major_energy": 107532.73565195336,
+            "minor_energy": 69460.934250561
+          }
+        },
+        "grh": {
+          "Q": 14,
+          "measure_exact": "88267/7147855",
+          "major_grid_points": 798,
+          "continuous": {
+            "I_major": 28030.693952191195,
+            "I_minor": 1924.4274116869856,
+            "abs_I_minor": 1924.4274116869856,
+            "major_energy": 77612.98285796345,
+            "minor_energy": 99380.68704455145
+          },
+          "cyclic": {
+            "I_major": 28047.177853834502,
+            "I_minor": 1907.9435100436888,
+            "abs_I_minor": 1907.9435100436888,
+            "major_energy": 77576.91878130863,
+            "minor_energy": 99416.75112120564
+          }
+        }
+      }
+    },
+    {
+      "N": 20000,
+      "M": 65536,
+      "R": 36539.86513779163,
+      "R_exact": {
+        "left_prime_powers": [3, 7, 9, 27, 37, 73, 81, 109, 139, 157, 181, 199, 223, 241, 283, 313, 317, 397, 457, 499, 523, 529, 571, 577, 613, 619, 691, 727, 733, 751, 769, 787, 859, 919, 991, 1021, 1087, 1213, 1231, 1321, 1447, 1459, 1483, 1543, 1549, 1567, 1621, 1693, 1699, 1747, 1777, 1783, 1789, 1801, 1831, 1867, 1873, 1879, 1951, 1987, 2011, 2029, 2089, 2137, 2161, 2209, 2239, 2251, 2287, 2293, 2341, 2377, 2401, 2503, 2551, 2557, 2617, 2659, 2683, 2707, 2791, 2797, 2809, 2833, 2953, 2971, 3019, 3037, 3079, 3121, 3169, 3253, 3259, 3271, 3301, 3307, 3343, 3433, 3481, 3547, 3583, 3631, 3637, 3727, 3733, 3769, 3889, 3931, 3943, 3967, 4027, 4093, 4099, 4111, 4177, 4261, 4273, 4339, 4357, 4441, 4489, 4507, 4549, 4561, 4639, 4651, 4723, 4729, 4759, 4783, 4801, 4813, 4861, 4909, 4969, 4987, 5077, 5113, 5179, 5233, 5347, 5407, 5437, 5443, 5449, 5521, 5563, 5569, 5581, 5653, 5659, 5749, 5779, 5827, 5851, 5857, 6037, 6067, 6079, 6121, 6211, 6241, 6271, 6277, 6367, 6373, 6619, 6661, 6673, 6691, 6703, 6709, 6733, 6781, 6823, 6829, 6841, 6907, 6967, 6991, 6997, 7027, 7159, 7177, 7219, 7237, 7243, 7297, 7411, 7417, 7459, 7489, 7549, 7591, 7621, 7699, 7723, 7759, 7789, 7927, 7951, 7963, 7993, 8059, 8161, 8167, 8179, 8221, 8269, 8311, 8563, 8647, 8689, 8713, 8761, 8803, 8839, 8887, 8929, 8941, 9007, 9013, 9043, 9091, 9109, 9133, 9277, 9337, 9343, 9349, 9391, 9403, 9433, 9547, 9601, 9631, 9643, 9679, 9697, 9733, 9859, 9901, 9907, 9931]
+      },
+      "ordered_prime_prime_count": 462,
+      "singular_series_times_N": 35208.63017849971,
+      "singular_series_times_N_exact_C2_multiplier": "160000/3",
+      "total_energy": 177091.7459969715,
+      "arcs": {
+        "siegel_walfisz": {
+          "Q": 49,
+          "measure_exact": "10024472276510022233/67570305778955100000",
+          "major_grid_points": 9766,
+          "continuous": {
+            "I_major": 35388.87027527251,
+            "I_minor": 1150.9948625191355,
+            "abs_I_minor": 1150.9948625191355,
+            "major_energy": 107509.15433638873,
+            "minor_energy": 69582.59166058284
+          },
+          "cyclic": {
+            "I_major": 35344.073531026166,
+            "I_minor": 1195.7916067653293,
+            "abs_I_minor": 1195.7916067653293,
+            "major_energy": 107586.06629151266,
+            "minor_energy": 69505.6797054589
+          }
+        },
+        "grh": {
+          "Q": 14,
+          "measure_exact": "88267/7150000",
+          "major_grid_points": 798,
+          "continuous": {
+            "I_major": 37986.040596547326,
+            "I_minor": -1446.1754587556861,
+            "abs_I_minor": 1446.1754587556861,
+            "major_energy": 77651.22052950086,
+            "minor_energy": 99440.5254674707
+          },
+          "cyclic": {
+            "I_major": 37984.00871710613,
+            "I_minor": -1444.1435793145508,
+            "abs_I_minor": 1444.1435793145508,
+            "major_energy": 77616.83209012961,
+            "minor_energy": 99474.91390684062
+          }
+        }
+      }
+    }
+  ]
+}

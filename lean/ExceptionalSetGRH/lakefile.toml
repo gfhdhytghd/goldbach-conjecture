@@ -1,0 +1,6 @@
+name = "ExceptionalSetGRH"
+version = "0.1.0"
+defaultTargets = ["ExceptionalSetGRH"]
+
+[[lean_lib]]
+name = "ExceptionalSetGRH"

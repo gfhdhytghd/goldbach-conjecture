@@ -1,0 +1,464 @@
+{
+  "arithmetic": "42-digit Decimal closed intervals; NumPy float search excluded from certificates",
+  "H1": {
+    "C0": 2183995,
+    "C0_rounded": 2200000,
+    "X_min": 4,
+    "analytic_block_min": 4000000000000000000,
+    "weight_norms": {
+      "L1_w_prime": 2,
+      "max_w_prime_upper": "90",
+      "L1_w_double_prime_upper": 360
+    },
+    "dyadic_factor": [
+      "3.414213562373",
+      "3.414213562374"
+    ],
+    "elementary_baseline_block": 236748800,
+    "absolute_divisor_tail_coefficient": 13,
+    "tau_quarter_power_constant_upper": "923304.000751",
+    "elementary_baseline_global": [
+      "808310963.835555405089",
+      "808310963.835555405090"
+    ],
+    "parameter_search": {
+      "trials": 175,
+      "width_denominators": [
+        64,
+        96,
+        128,
+        160,
+        180,
+        192,
+        224
+      ],
+      "T_over_sqrt_Y": [
+        "1/8",
+        "3/20",
+        "1/6",
+        "9/50",
+        "1/5"
+      ],
+      "sigma": [
+        "3/2",
+        "8/5",
+        "13/8",
+        "7/4",
+        "2"
+      ]
+    },
+    "best": {
+      "r": "1/180",
+      "T_over_sqrt_Y": "1/6",
+      "sigma": "13/8",
+      "Euler_log_derivative_upper": [
+        "2.004347442422",
+        "2.004347442423"
+      ],
+      "zero_count_intercept": [
+        "6.261377830710",
+        "6.261377830711"
+      ],
+      "zero_count_log_slope": [
+        "0.673611111111",
+        "0.673611111112"
+      ],
+      "zero_bin_base": [
+        "0.541626338292",
+        "0.541626338293"
+      ],
+      "zero_bin_step": [
+        "0.010900790017",
+        "0.010900790018"
+      ],
+      "Mellin_sampling": [
+        "35.173823700705",
+        "35.173823700706"
+      ],
+      "zero_density_weighted": [
+        "2.786209312579",
+        "2.786209312580"
+      ],
+      "Mellin_zero_coefficient": [
+        "9.899577524012",
+        "9.899577524013"
+      ],
+      "qB_coefficient": [
+        "40.790476277847",
+        "40.790476277848"
+      ],
+      "arc_sup_coefficient": [
+        "63.226149804937",
+        "63.226149804938"
+      ],
+      "singular_tail_fraction": [
+        "0.231658437405",
+        "0.231658437406"
+      ],
+      "exception_gap": [
+        "0.158273723726",
+        "0.158273723727"
+      ],
+      "L2_sum_coefficient": [
+        "4.008529207686",
+        "4.008529207687"
+      ],
+      "block": [
+        "639677.218485387037",
+        "639677.218485387038"
+      ],
+      "global": [
+        "2183994.634893905926",
+        "2183994.634893905927"
+      ]
+    },
+    "checks": {
+      "smooth_weight": true,
+      "log_support": true,
+      "Plancherel": true,
+      "Sobolev": true,
+      "zero_count_log": true,
+      "weighted_zero_bins": true,
+      "zero_sum": true,
+      "qB_and_zero_count": true,
+      "floor_T": true,
+      "supremum": true,
+      "singular_local": true,
+      "singular_product": true,
+      "singular_tail": true,
+      "absolute_divisor_tail": true,
+      "divisor_bound": true,
+      "prime_power_count": true,
+      "prime_power_weight": true,
+      "imprimitive": true,
+      "dyadic_total": true,
+      "optimized_arc_residual": true,
+      "optimized_psi_norm": true
+    }
+  },
+  "H2_published_audit": {
+    "publication_loglog_threshold": 14,
+    "parameters": {
+      "u": 1000,
+      "level_loss": "0.001",
+      "A": 10,
+      "epsilon_majorant": "1/5235",
+      "C1": 113,
+      "C2": 114,
+      "partition_step": "1e-20",
+      "switch_integral_majorant": "0.363084"
+    },
+    "log_N_at_14": [
+      "1202604.284164776777",
+      "1202604.284164776778"
+    ],
+    "log10_N_at_14": [
+      "522284.404525972766",
+      "522284.404525972767"
+    ],
+    "normalized_signed_terms_using_majorants": {
+      "T5_main": [
+        "7.82345557",
+        "7.82345562"
+      ],
+      "T5_sieve": [
+        "-0.01786053",
+        "-0.01786052"
+      ],
+      "T6_main": [
+        "-6.40756711",
+        "-6.40756706"
+      ],
+      "T6_sieve": [
+        "-0.08469093",
+        "-0.08469092"
+      ],
+      "T7_main": [
+        "-1.29594970",
+        "-1.29594968"
+      ],
+      "T7_sieve": [
+        "-0.01175602",
+        "-0.01175601"
+      ]
+    },
+    "six_term_sum": [
+      "0.00563131",
+      "0.00563139"
+    ],
+    "range_condition_slack_at_14": [
+      "48.604284164776",
+      "48.604284164777"
+    ],
+    "range_condition_root_loglog": [
+      "13.958347614070",
+      "13.958347614071"
+    ],
+    "normalization": "common U_N * N/(log N)^2; signed costs already include Chen weights",
+    "finite_budget": {
+      "epsilon1000": [
+        "0.000190993272",
+        "0.000191004495"
+      ],
+      "prime_tail_cutoff": 20000000,
+      "integer_scale": "100000000000000000000000",
+      "Mertens_constant_upper": "0.268628",
+      "switch_integral": [
+        "0.3630837002",
+        "0.3630837565"
+      ],
+      "bilinear_prefactor_upper": "11.54156033",
+      "qG_at_N_w_2w": [
+        [
+          "0.16501054",
+          "0.16501055"
+        ],
+        [
+          "0.16508438",
+          "0.16508439"
+        ],
+        [
+          "0.16508438",
+          "0.16508439"
+        ]
+      ],
+      "cG_at_N": [
+        "0.11248641",
+        "0.11248642"
+      ],
+      "T5": [
+        "7.805595045",
+        "7.805595085"
+      ],
+      "minus_half_T6": [
+        "-6.492258026",
+        "-6.492257993"
+      ],
+      "minus_half_T7_main": [
+        "-1.307757950",
+        "-1.307757903"
+      ],
+      "half_bilinear_remainder_upper": "1.4017E-16",
+      "li_factor": [
+        "1.000039917332",
+        "1.000039947610"
+      ],
+      "unit_squares_and_Lemma9_cost_upper": "1e-100",
+      "normalized_lower_bound_expression_at_majorants": [
+        "0.005579069",
+        "0.005579187"
+      ]
+    }
+  },
+  "H2": {
+    "hypothesis": "Dirichlet GRH including RH",
+    "minimum_scope": "certificate (20), a in [0.09,0.125], b in [1/3,0.36], continuous rho with fixed half switch, explicit auxiliary lists",
+    "global_minimum_over_other_switching_identities": null,
+    "loglog_threshold": [
+      "11.177134684097",
+      "11.177134684098"
+    ],
+    "log_threshold": [
+      "71477.263427",
+      "71477.263428"
+    ],
+    "log10_threshold": [
+      "31042.181088",
+      "31042.181089"
+    ],
+    "safe_rounded_loglog_threshold": "11.177135",
+    "small_prime_parameters": {
+      "log_u": 24,
+      "kappa": "7/2",
+      "K": 9,
+      "S_ell": [
+        "3.448921885903",
+        "3.448921885904"
+      ],
+      "epsilon_ell": [
+        "0.000026113356",
+        "0.000026113357"
+      ],
+      "linear_sieve_penalty": [
+        "0.000820705496",
+        "0.000820705497"
+      ]
+    },
+    "range_checks": {
+      "gamma_normalization": true,
+      "penalty_less_than_one_percent": true,
+      "beta_derivative": true,
+      "weight_transport": true,
+      "switch_integral_less_than_one": true,
+      "switch_second_derivative": true,
+      "uniform_prime_measure": true,
+      "rectangle_count": true,
+      "upper_prime_count": true,
+      "enlarged_volume_factor": true,
+      "endpoint_volume_error": true,
+      "truncation_and_modulus_costs": true,
+      "flat_beta_upper": true,
+      "base_domain": true
+    },
+    "flat_witness": {
+      "a": "401/4000",
+      "b": "1/3",
+      "slope": 0,
+      "B": [
+        "97.294481667854",
+        "97.294481667855"
+      ],
+      "theta": [
+        "0.484785742018",
+        "0.484785742019"
+      ],
+      "truncation_power": [
+        "5.000000000000",
+        "5.000000000000"
+      ],
+      "lower_sieve": [
+        "0.277571065280",
+        "0.277571065281"
+      ],
+      "medium_prime_cost": [
+        "0.226554787741",
+        "0.226554787742"
+      ],
+      "switching_cost": [
+        "0.050734142516",
+        "0.050737851061"
+      ],
+      "total_error": [
+        "0.000002777542",
+        "0.000002777543"
+      ],
+      "margin": [
+        "0.000275648935",
+        "0.000279357480"
+      ]
+    },
+    "nonconstant_witness": {
+      "a": "1/10",
+      "b": "167/500",
+      "slope": "1/1000",
+      "B": [
+        "97.294481667854",
+        "97.294481667855"
+      ],
+      "theta": [
+        "0.484785742018",
+        "0.484785742019"
+      ],
+      "truncation_power": [
+        "5.000000000000",
+        "5.000000000000"
+      ],
+      "lower_sieve": [
+        "0.277571065280",
+        "0.277571065281"
+      ],
+      "medium_prime_cost": [
+        "0.227247867646",
+        "0.227247867647"
+      ],
+      "switching_cost": [
+        "0.050223068981",
+        "0.050226716927"
+      ],
+      "total_error": [
+        "0.000002777542",
+        "0.000002777543"
+      ],
+      "margin": [
+        "0.000093703164",
+        "0.000097351110"
+      ]
+    },
+    "optimistic_exclusion_cover_at_left_limit": [
+      {
+        "log_u": 19,
+        "optimistic_kappa": "7/2",
+        "optimistic_K": 9,
+        "cover_intervals": 8,
+        "margin_upper": "-0.000335152994"
+      },
+      {
+        "log_u": 20,
+        "optimistic_kappa": "7/2",
+        "optimistic_K": 9,
+        "cover_intervals": 14,
+        "margin_upper": "-0.000423356840"
+      },
+      {
+        "log_u": 21,
+        "optimistic_kappa": "7/2",
+        "optimistic_K": 9,
+        "cover_intervals": 24,
+        "margin_upper": "-0.000027549081"
+      },
+      {
+        "log_u": 22,
+        "optimistic_kappa": "7/2",
+        "optimistic_K": 9,
+        "cover_intervals": 55,
+        "margin_upper": "-0.000036207805"
+      },
+      {
+        "log_u": 23,
+        "optimistic_kappa": "7/2",
+        "optimistic_K": 9,
+        "cover_intervals": 265,
+        "margin_upper": "-3.20688E-7"
+      },
+      {
+        "log_u": 24,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 78,
+        "margin_upper": "-0.000012384817"
+      },
+      {
+        "log_u": 25,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 80,
+        "margin_upper": "-0.000002184592"
+      },
+      {
+        "log_u": 26,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 59,
+        "margin_upper": "-0.000014668708"
+      },
+      {
+        "log_u": 27,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 51,
+        "margin_upper": "-4.53887E-7"
+      },
+      {
+        "log_u": 28,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 36,
+        "margin_upper": "-0.000038593600"
+      },
+      {
+        "log_u": 29,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 33,
+        "margin_upper": "-0.000166887703"
+      },
+      {
+        "log_u": 30,
+        "optimistic_kappa": "15/4",
+        "optimistic_K": 9,
+        "cover_intervals": 28,
+        "margin_upper": "-0.000053353644"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+name = "GaussKloostermanDuality"
+version = "0.1.0"
+defaultTargets = ["GaussKloostermanDuality"]
+
+[[lean_lib]]
+name = "GaussKloostermanDuality"

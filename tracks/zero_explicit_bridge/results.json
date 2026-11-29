@@ -1,0 +1,1114 @@
+{
+  "method": "Riemann-Siegel with C0 brackets for zeta; Hardy Z via Hurwitz Euler-Maclaurin and bisection; float64, no external table inputs to root search",
+  "zeros": {
+    "1": {
+      "positive_ordinates": [
+        14.134725141734691,
+        21.022039638771552,
+        25.01085758014569,
+        30.42487612585952,
+        32.9350615877392,
+        37.58617815882566,
+        40.918719012147506,
+        43.32707328091499,
+        48.005150881167154,
+        49.773832477672286,
+        52.970321477714464,
+        56.4462476970634,
+        59.347044002602345,
+        60.83177852460983,
+        65.11254404808162,
+        67.07981052949418,
+        69.54640171117398,
+        72.0671576744819,
+        75.70469069908393,
+        77.1448400688748,
+        79.33737502024937,
+        82.91038085408604,
+        84.73549298051705,
+        87.42527461312523,
+        88.80911120763446,
+        92.49189927055849,
+        94.65134404051986,
+        95.87063422824531,
+        98.83119421819367,
+        101.3178510057314,
+        103.72553804047837,
+        105.44662305232609,
+        107.16861118427639,
+        111.02953554316969,
+        111.87465917699265,
+        114.32022091545275,
+        116.22668032085755,
+        118.79078286597621,
+        121.37012500242062,
+        122.94682929355261,
+        124.25681855434578,
+        127.51668387959648,
+        129.578704199956,
+        131.08768853093272,
+        133.4977372029976,
+        134.75650975337385,
+        138.11604205453347,
+        139.73620895212133,
+        141.1237074040211,
+        143.11184580762063,
+        146.00098248676557,
+        147.42276534255961,
+        150.05352042078493,
+        150.92525761224147,
+        153.02469381119886,
+        156.11290929423785,
+        157.5975918175941,
+        158.84998817142048,
+        161.18896413759603,
+        163.03070968718197,
+        165.53706918790044,
+        167.1844399781745,
+        169.09451541556888,
+        169.9119764794117
+      ],
+      "count": 64,
+      "max_abs_L_with_doubled_EM_terms": 1.8636782176385202e-13,
+      "all_64_reference_sha256_at_6_decimals": "3302f9ceebe9de5e1accaa98450909acbf73d6286fde9861fadc290fe0c74732",
+      "index_checks": [
+        1,
+        10,
+        32,
+        50,
+        64
+      ],
+      "max_index_check_error": 4.1168846109940205e-10,
+      "max_leading_RS_root_shift": 0.007543820447203586,
+      "reference": "https://www-users.cse.umn.edu/~odlyzko/zeta_tables/zeros1"
+    },
+    "3": {
+      "positive_ordinates": [
+        8.039737155681468,
+        11.24920620777294,
+        15.704619176721625,
+        18.26199749569313,
+        20.455770807742496,
+        24.059414856493447,
+        26.577868735774587,
+        28.218164506233386,
+        30.7450402613825,
+        33.89738892725943,
+        35.60841265393863,
+        37.55179655636462,
+        39.48520726092936,
+        42.61637922615756,
+        44.120572912072205,
+        46.27411802351314,
+        47.51410451011732,
+        50.37513865063626,
+        52.49674959906076,
+        54.193843101551906,
+        55.64255870021623,
+        57.58405636044918,
+        60.0268574567159,
+        62.206078122282136
+      ],
+      "count": 24,
+      "max_abs_L_with_doubled_EM_terms": 5.265513851588162e-14
+    },
+    "4": {
+      "positive_ordinates": [
+        6.0209489046975975,
+        10.243770304166556,
+        12.988098012312427,
+        16.342607104587223,
+        18.291993196123535,
+        21.45061134398346,
+        23.27837652045953,
+        25.728756425088726,
+        28.359634343025327,
+        29.65638401459315,
+        32.59218652711715,
+        34.199957509213135,
+        36.14288045830314,
+        38.5119231417187,
+        40.32267406669055,
+        41.80708462000456,
+        44.61789105866231,
+        45.59958439679157,
+        47.74156228093915,
+        49.72312932378259,
+        51.68609345287054,
+        52.768820767804726,
+        55.267543584699226,
+        56.9343740552023
+      ],
+      "count": 24,
+      "max_abs_L_with_doubled_EM_terms": 2.7583847973720234e-14
+    },
+    "12": {
+      "positive_ordinates": [
+        3.804627633050865,
+        6.692223320500132,
+        8.890592958726742,
+        11.18839274507491,
+        12.966178808028843,
+        15.181480875888216,
+        16.632633274523762,
+        18.884369457120656,
+        20.10392819124582,
+        22.28583910722689,
+        23.56131971313784,
+        25.4116338923927,
+        27.013943985850673,
+        28.44220325774561,
+        30.204006556438884,
+        31.648077614940682,
+        33.0371328795065,
+        35.027378485012704,
+        35.77804457652351,
+        37.92681682137521,
+        38.973998822274936,
+        40.484154750804024,
+        42.235143017914524,
+        43.19284710261722
+      ],
+      "count": 24,
+      "max_abs_L_with_doubled_EM_terms": 2.842546774944633e-14
+    }
+  },
+  "arithmetic": {
+    "N_min": 32768,
+    "N_max": 65536,
+    "step": 2,
+    "sample_size": 16385,
+    "goldbach_weight": "ordered von Mangoldt sum including prime powers; w=1",
+    "psi_sample": "x=N+1/2; cumulative Goldbach sums over every integer n<=N",
+    "HL_twin_prime_constant": 0.6601618158468696,
+    "finite_Euler_product_upper_bound": 0.6601626535664542,
+    "direct_convolution_checks": [
+      4,
+      127,
+      256,
+      1022,
+      32768,
+      65534,
+      65536
+    ],
+    "max_direct_convolution_error": 4.3655745685100555e-11,
+    "truncations": {
+      "8": {
+        "psi_half_integer": {
+          "observed_sd": 51.865103997872524,
+          "predictor_sd": 41.7173864414055,
+          "covariance": 1793.676935706718,
+          "correlation": 0.828994937164598,
+          "squared_correlation": 0.6872326058445358,
+          "rmse": 29.04546537945915,
+          "one_minus_centered_residual_variance_ratio": 0.6866249383119329
+        },
+        "summatory_R_vs_two_pole_zero_terms": {
+          "observed_sd": 251619.7677946399,
+          "predictor_sd": 258536.19611621663,
+          "covariance": 63779446177.320435,
+          "correlation": 0.9804255756740649,
+          "squared_correlation": 0.9612343094358214,
+          "rmse": 143668.20532133523,
+          "one_minus_centered_residual_variance_ratio": 0.9590194735094778
+        },
+        "point_HL_residual_vs_discrete_difference_diagnostic": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 83.43308000700438,
+          "covariance": 14152.299825451408,
+          "correlation": 0.09436325608048672,
+          "squared_correlation": 0.008904424098111515,
+          "rmse": 1791.8743907443459,
+          "one_minus_centered_residual_variance_ratio": 0.006605328317904613
+        },
+        "point_HL_residual_vs_requested_one_pole_term_wrong_scale": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 129268.09805810831,
+          "covariance": 1206128.1738476786,
+          "correlation": 0.005190584635005097,
+          "squared_correlation": 2.6942168853150995e-05,
+          "rmse": 129617.57289108758,
+          "one_minus_centered_residual_variance_ratio": -5170.688400743715
+        },
+        "example_last_even": {
+          "N": 65536,
+          "psi_minus_x_at_N_plus_half": -70.0995350324738,
+          "psi_prediction": -44.46568191363862,
+          "R": 87237.34726882445,
+          "R_minus_HL": 708.6177421435568,
+          "single_orientation_H": 229337.65533317786,
+          "summatory_R_minus_half_N_squared": 208358.58320236206,
+          "discrete_difference_of_two_H": -85.2347328318865
+        }
+      },
+      "32": {
+        "psi_half_integer": {
+          "observed_sd": 51.865103997872524,
+          "predictor_sd": 46.15863446143015,
+          "covariance": 2158.4150119353662,
+          "correlation": 0.9015851451116573,
+          "squared_correlation": 0.8128557738860082,
+          "rmse": 22.46235788309353,
+          "one_minus_centered_residual_variance_ratio": 0.8127209732816806
+        },
+        "summatory_R_vs_two_pole_zero_terms": {
+          "observed_sd": 251619.7677946399,
+          "predictor_sd": 256171.46457844184,
+          "covariance": 63663720382.97619,
+          "correlation": 0.9876805600679165,
+          "squared_correlation": 0.9755128887360732,
+          "rmse": 137882.24683730304,
+          "one_minus_centered_residual_variance_ratio": 0.9745881800338465
+        },
+        "point_HL_residual_vs_discrete_difference_diagnostic": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 92.31636726447715,
+          "covariance": 16853.429577469356,
+          "correlation": 0.10156024924162509,
+          "squared_correlation": 0.01031448422602101,
+          "rmse": 1790.8045484474778,
+          "one_minus_centered_residual_variance_ratio": 0.0077940376463230265
+        },
+        "point_HL_residual_vs_requested_one_pole_term_wrong_scale": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 128085.73228922092,
+          "covariance": 1873084.7112975756,
+          "correlation": 0.00813524875473788,
+          "squared_correlation": 6.618227230146421e-05,
+          "rmse": 128349.81748963233,
+          "one_minus_centered_residual_variance_ratio": -5076.105962412023
+        },
+        "example_last_even": {
+          "N": 65536,
+          "psi_minus_x_at_N_plus_half": -70.0995350324738,
+          "psi_prediction": -38.086117013605325,
+          "R": 87237.34726882445,
+          "R_minus_HL": 708.6177421435568,
+          "single_orientation_H": 217625.33982565903,
+          "summatory_R_minus_half_N_squared": 208358.58320236206,
+          "discrete_difference_of_two_H": -72.48025117715588
+        }
+      },
+      "64": {
+        "psi_half_integer": {
+          "observed_sd": 51.865103997872524,
+          "predictor_sd": 47.26374176247427,
+          "covariance": 2254.50391089896,
+          "correlation": 0.9197030763887353,
+          "squared_correlation": 0.8458537487189038,
+          "rmse": 20.390389099135916,
+          "one_minus_centered_residual_variance_ratio": 0.8457828361595731
+        },
+        "summatory_R_vs_two_pole_zero_terms": {
+          "observed_sd": 251619.7677946399,
+          "predictor_sd": 256350.84198945886,
+          "covariance": 63749554187.555466,
+          "correlation": 0.9883201423755963,
+          "squared_correlation": 0.9767767038253189,
+          "rmse": 137651.57952853586,
+          "one_minus_centered_residual_variance_ratio": 0.9758475312712181
+        },
+        "point_HL_residual_vs_discrete_difference_diagnostic": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 94.52624182002688,
+          "covariance": 17859.25393149496,
+          "correlation": 0.10510541574204765,
+          "squared_correlation": 0.011047148418308679,
+          "rmse": 1790.3608055763684,
+          "one_minus_centered_residual_variance_ratio": 0.008288813958614694
+        },
+        "point_HL_residual_vs_requested_one_pole_term_wrong_scale": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 128175.42099472943,
+          "covariance": 1820237.1182021755,
+          "correlation": 0.007900187290527749,
+          "squared_correlation": 6.241295922541618e-05,
+          "rmse": 128441.70799406363,
+          "one_minus_centered_residual_variance_ratio": -5083.251608283046
+        },
+        "example_last_even": {
+          "N": 65536,
+          "psi_minus_x_at_N_plus_half": -70.0995350324738,
+          "psi_prediction": -39.6519004758036,
+          "R": 87237.34726882445,
+          "R_minus_HL": 708.6177421435568,
+          "single_orientation_H": 220303.45503964342,
+          "summatory_R_minus_half_N_squared": 208358.58320236206,
+          "discrete_difference_of_two_H": -75.60168992722174
+        }
+      }
+    },
+    "W1": {
+      "full_symmetric_sums_from_prime_bins": {
+        "components": [
+          "elementary_squared_minus_HL",
+          "one_zeta",
+          "one_nonprincipal",
+          "two_zeta",
+          "zeta_nonprincipal",
+          "two_same_nonprincipal",
+          "two_distinct_nonprincipal"
+        ],
+        "component_sd": [
+          39962.88903467517,
+          103.70621762348742,
+          0.0,
+          39955.633973210235,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "covariance_matrix": [
+          [
+            1597032499.9977562,
+            -47788.28452059535,
+            0.0,
+            -1595142576.156227,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -47788.28452059535,
+            10754.979573770148,
+            0.0,
+            58022.915215003355,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1595142576.156227,
+            58022.915215003355,
+            0.0,
+            1596452686.201145,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "variance_of_target": 3231258.127411018,
+        "cov_component_target_over_var_target": [
+          0.570098545016111,
+          0.006495801152536108,
+          0.0,
+          0.42340565383088935,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_abs_one_body_remainder": 3.6362024502523127e-12,
+        "max_abs_ledger_closure_error": 3.346940502524376e-09,
+        "joint_zero_modes_fit": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 39957.22071179571,
+          "covariance": 1389122.5704016418,
+          "correlation": 0.019340133554742088,
+          "squared_correlation": 0.0003740407659152608,
+          "rmse": 63347.21078412068,
+          "one_minus_centered_residual_variance_ratio": -493.24479166489687
+        }
+      },
+      "direct_low_zeros": {
+        "components": [
+          "elementary_squared_minus_HL",
+          "one_zeta",
+          "one_nonprincipal",
+          "two_zeta",
+          "zeta_nonprincipal",
+          "two_same_nonprincipal",
+          "two_distinct_nonprincipal",
+          "at_least_one_unretained_mode"
+        ],
+        "component_sd": [
+          39962.88903467517,
+          94.52448742150806,
+          0.0,
+          27.803835068483593,
+          0.0,
+          0.0,
+          0.0,
+          39953.87993174353
+        ],
+        "covariance_matrix": [
+          [
+            1597032499.9977562,
+            -113530.24823612795,
+            0.0,
+            -5599.905355867213,
+            0.0,
+            0.0,
+            0.0,
+            -1595071234.2871616
+          ],
+          [
+            -113530.24823612795,
+            8934.8787222988,
+            0.0,
+            -91.89771238588958,
+            0.0,
+            0.0,
+            0.0,
+            122546.03063773175
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -5599.905355867213,
+            -91.89771238588958,
+            0.0,
+            773.0532445154383,
+            0.0,
+            0.0,
+            0.0,
+            6174.606578481469
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1595071234.2871616,
+            122546.03063773175,
+            0.0,
+            6174.606578481469,
+            0.0,
+            0.0,
+            0.0,
+            1596312521.6001801
+          ]
+        ],
+        "variance_of_target": 3231258.127411018,
+        "cov_component_target_over_var_target": [
+          0.5700985450142664,
+          0.00552687612915211,
+          0.0,
+          0.00038865875309999936,
+          0.0,
+          0.0,
+          0.0,
+          0.42398592010121516
+        ],
+        "max_abs_one_body_remainder": 10.11400893888378,
+        "max_abs_ledger_closure_error": 1.4551915228366852e-10,
+        "joint_zero_modes_fit": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 97.59168275033737,
+          "covariance": 19114.620166260986,
+          "correlation": 0.10895998618671913,
+          "squared_correlation": 0.011872278589810025,
+          "rmse": 1789.831228759519,
+          "one_minus_centered_residual_variance_ratio": 0.008883568770619688
+        }
+      }
+    },
+    "W12": {
+      "full_symmetric_sums_from_prime_bins": {
+        "components": [
+          "elementary_squared_minus_HL",
+          "one_zeta",
+          "one_nonprincipal",
+          "two_zeta",
+          "zeta_nonprincipal",
+          "two_same_nonprincipal",
+          "two_distinct_nonprincipal"
+        ],
+        "component_sd": [
+          15969.55501806695,
+          219.08806462726838,
+          116.23748335997281,
+          2670.8026638773476,
+          8191.066753966293,
+          9860.278140069337,
+          9894.398060225634
+        ],
+        "covariance_matrix": [
+          [
+            255026687.47506815,
+            -22325.167212853252,
+            -88017.56377360022,
+            -3738643.0641486663,
+            -36939185.5231583,
+            -122115195.83500223,
+            -91544347.81626457
+          ],
+          [
+            -22325.167212853252,
+            47999.58006212219,
+            -8.468291202894248,
+            4883.192840405789,
+            3867.935253128248,
+            10228.766292130093,
+            1819.3329027852228
+          ],
+          [
+            -88017.56377360022,
+            -8.468291202894248,
+            13511.152537859949,
+            -8649.96192042549,
+            56222.095957109785,
+            -133.92335923298353,
+            39063.977957143456
+          ],
+          [
+            -3738643.0641486663,
+            4883.192840405789,
+            -8649.96192042549,
+            7133186.869374305,
+            71810.61247991279,
+            467495.0633033114,
+            -3578399.6688440624
+          ],
+          [
+            -36939185.5231583,
+            3867.935253128248,
+            56222.095957109785,
+            71810.61247991279,
+            67093574.56793176,
+            -1646561.6547256173,
+            -28164804.153754406
+          ],
+          [
+            -122115195.83500223,
+            10228.766292130093,
+            -133.92335923298353,
+            467495.0633033114,
+            -1646561.6547256173,
+            97225084.99952923,
+            26586932.077825096
+          ],
+          [
+            -91544347.81626457,
+            1819.3329027852228,
+            39063.977957143456,
+            -3578399.6688440624,
+            -28164804.153754406,
+            26586932.077825096,
+            97899112.9741966
+          ]
+        ],
+        "variance_of_target": 3231258.127411018,
+        "cov_component_target_over_var_target": [
+          0.17917866127638996,
+          0.014379900959427438,
+          0.003709796195470213,
+          0.10883780534319608,
+          0.1469780070972247,
+          0.16335726613262364,
+          0.3835585629958987
+        ],
+        "max_abs_one_body_remainder": 2.348343741687131e-12,
+        "max_abs_ledger_closure_error": 1.597072696313262e-09,
+        "joint_zero_modes_fit": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 16034.338171295509,
+          "covariance": 2652285.621904311,
+          "correlation": 0.09202025358888198,
+          "squared_correlation": 0.008467727070562148,
+          "rmse": 15969.622994417787,
+          "one_minus_centered_residual_variance_ratio": -77.9248885168458
+        }
+      },
+      "direct_low_zeros": {
+        "components": [
+          "elementary_squared_minus_HL",
+          "one_zeta",
+          "one_nonprincipal",
+          "two_zeta",
+          "zeta_nonprincipal",
+          "two_same_nonprincipal",
+          "two_distinct_nonprincipal",
+          "at_least_one_unretained_mode"
+        ],
+        "component_sd": [
+          15969.55501806695,
+          200.570857066462,
+          97.99246113338613,
+          58.96556694076677,
+          31.460742842651563,
+          62.65385944558188,
+          28.248722405509078,
+          16032.49889841244
+        ],
+        "covariance_matrix": [
+          [
+            255026687.47506815,
+            -826.8090799231569,
+            -380.7535412225435,
+            8.431408566571553,
+            40.932824284427646,
+            -619.5069240028087,
+            -26.617065551274596,
+            -254445910.64718202
+          ],
+          [
+            -826.8090799231569,
+            40228.668704375115,
+            -12.440005574563967,
+            -410.6273590424904,
+            3.1406286591266395,
+            13.059904482978748,
+            0.25489010292130554,
+            546.010650581062
+          ],
+          [
+            -380.7535412225435,
+            -12.440005574563967,
+            9602.522438978202,
+            -1.1188538713155018,
+            128.0589679762917,
+            3.933865173852981,
+            -4.803488407201139,
+            -604.1047666072242
+          ],
+          [
+            8.431408566571553,
+            -410.6273590424904,
+            -1.1188538713155018,
+            3476.9380846460613,
+            0.11708236978195781,
+            -31.067942977232775,
+            -0.07671526725966814,
+            -364.14401888831486
+          ],
+          [
+            40.932824284427646,
+            3.1406286591266395,
+            128.0589679762917,
+            0.11708236978195781,
+            989.7783402114494,
+            -0.17878689098771222,
+            -0.006390110042469237,
+            125.9872124290107
+          ],
+          [
+            -619.5069240028087,
+            13.059904482978748,
+            3.933865173852981,
+            -31.067942977232775,
+            -0.17878689098771222,
+            3925.5061034267296,
+            0.08150329975292775,
+            541.64210606712
+          ],
+          [
+            -26.617065551274596,
+            0.25489010292130554,
+            -4.803488407201139,
+            -0.07671526725966814,
+            -0.006390110042469237,
+            0.08150329975292775,
+            797.990317543513,
+            45.41145635436095
+          ],
+          [
+            -254445910.64718202,
+            546.010650581062,
+            -604.1047666072242,
+            -364.14401888831486,
+            125.9872124290107,
+            541.64210606712,
+            45.41145635436095,
+            257041020.9275963
+          ]
+        ],
+        "variance_of_target": 3231258.127411018,
+        "cov_component_target_over_var_target": [
+          0.179178661276496,
+          0.012237109130412507,
+          0.0027021346708197766,
+          0.0008289191330195147,
+          0.00039855369894602205,
+          0.001186370657317587,
+          0.00025136788084941924,
+          0.8032168835529486
+        ],
+        "max_abs_one_body_remainder": 8.428809526940967,
+        "max_abs_ledger_closure_error": 1.2369127944111824e-10,
+        "joint_zero_modes_fit": {
+          "observed_sd": 1797.5700618921694,
+          "predictor_sd": 241.65690263062692,
+          "covariance": 56884.53885111561,
+          "correlation": 0.13095111800029202,
+          "squared_correlation": 0.017148195305526404,
+          "rmse": 1782.8040007683885,
+          "one_minus_centered_residual_variance_ratio": 0.017136055656924
+        }
+      }
+    },
+    "ledger_definition": "Cov(component,target)/Var(target) on this sample; signed, representation-dependent. Full zero sums inferred from exact primitive-character prime bins. Low sums computed from individual ordinates."
+  },
+  "deletion": [
+    {
+      "N": 2048,
+      "removed_prime_endpoints": 50,
+      "removed_fraction_of_primes": 0.16181229773462782,
+      "weighted_goldbach_over_N_before": 1.0328531521199882,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.16025800960172062,
+      "fourier_linf": 0.16025800960172065,
+      "fourier_linf_nonzero": 0.16025800960172065,
+      "gowers_U2": 0.2567933402686535,
+      "U2_times_log_N": 1.9579513777316664,
+      "L1_times_log_N": 1.2219062626933943,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        328.2084036643239,
+        0.0
+      ]
+    },
+    {
+      "N": 4096,
+      "removed_prime_endpoints": 106,
+      "removed_fraction_of_primes": 0.1879432624113475,
+      "weighted_goldbach_over_N_before": 1.2831020740840837,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.18427221120788162,
+      "fourier_linf": 0.18427221120788162,
+      "fourier_linf_nonzero": 0.18427221120788162,
+      "gowers_U2": 0.27335142245714383,
+      "U2_times_log_N": 2.273673213338637,
+      "L1_times_log_N": 1.5327331638514787,
+      "deleted_mass_by_residue_mod3": [
+        1.0986122886681098,
+        8.317033476492403,
+        745.3633313423227
+      ]
+    },
+    {
+      "N": 8192,
+      "removed_prime_endpoints": 152,
+      "removed_fraction_of_primes": 0.14785992217898833,
+      "weighted_goldbach_over_N_before": 1.1602936870894114,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.1476292042842744,
+      "fourier_linf": 0.1476292042842744,
+      "fourier_linf_nonzero": 0.1476292042842744,
+      "gowers_U2": 0.22802603105204586,
+      "U2_times_log_N": 2.0547228067340013,
+      "L1_times_log_N": 1.3302739673333888,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        1209.3784414967758,
+        0.0
+      ]
+    },
+    {
+      "N": 16384,
+      "removed_prime_endpoints": 302,
+      "removed_fraction_of_primes": 0.15894736842105264,
+      "weighted_goldbach_over_N_before": 1.3521550251249719,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.1587906328691609,
+      "fourier_linf": 0.1587906328691609,
+      "fourier_linf_nonzero": 0.1587906328691609,
+      "gowers_U2": 0.23889548936208405,
+      "U2_times_log_N": 2.3182562885974374,
+      "L1_times_log_N": 1.5409139126162354,
+      "deleted_mass_by_residue_mod3": [
+        1.0986122886681098,
+        9.703877405604631,
+        2590.823239234059
+      ]
+    },
+    {
+      "N": 32768,
+      "removed_prime_endpoints": 488,
+      "removed_fraction_of_primes": 0.13895216400911162,
+      "weighted_goldbach_over_N_before": 1.295706230766313,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.13948236178949802,
+      "fourier_linf": 0.13948236178949802,
+      "fourier_linf_nonzero": 0.13948236178949802,
+      "gowers_U2": 0.2110161132322793,
+      "U2_times_log_N": 2.1939783590950883,
+      "L1_times_log_N": 1.450227087183492,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        4570.558031118271,
+        0.0
+      ]
+    },
+    {
+      "N": 65536,
+      "removed_prime_endpoints": 870,
+      "removed_fraction_of_primes": 0.13298685417303577,
+      "weighted_goldbach_over_N_before": 1.3294452302648323,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.13334494298317112,
+      "fourier_linf": 0.13334494298317112,
+      "fourier_linf_nonzero": 0.13334494298317112,
+      "gowers_U2": 0.1999450871471285,
+      "U2_times_log_N": 2.2174619747655147,
+      "L1_times_log_N": 1.4788427403313875,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        0.0,
+        8738.894183345103
+      ]
+    },
+    {
+      "N": 131072,
+      "removed_prime_endpoints": 1498,
+      "removed_fraction_of_primes": 0.12227573259325769,
+      "weighted_goldbach_over_N_before": 1.307666413830543,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.12265729056096968,
+      "fourier_linf": 0.12265729056096966,
+      "fourier_linf_nonzero": 0.12265729056096966,
+      "gowers_U2": 0.18269127847255112,
+      "U2_times_log_N": 2.1527430579643907,
+      "L1_times_log_N": 1.4453324371667882,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        16076.936388407417,
+        0.0
+      ]
+    },
+    {
+      "N": 262144,
+      "removed_prime_endpoints": 2628,
+      "removed_fraction_of_primes": 0.11426086956521739,
+      "weighted_goldbach_over_N_before": 1.3017308547406803,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.11456765703531802,
+      "fourier_linf": 0.11456765703531802,
+      "fourier_linf_nonzero": 0.11456765703531802,
+      "gowers_U2": 0.17142264627414522,
+      "U2_times_log_N": 2.1387802310828743,
+      "L1_times_log_N": 1.4294204722330104,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        0.0,
+        30033.223885866406
+      ]
+    },
+    {
+      "N": 524288,
+      "removed_prime_endpoints": 4734,
+      "removed_fraction_of_primes": 0.109103480064531,
+      "weighted_goldbach_over_N_before": 1.320197234625948,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.10946223783034467,
+      "fourier_linf": 0.10946223783034467,
+      "fourier_linf_nonzero": 0.10946223783034467,
+      "gowers_U2": 0.16311868635596663,
+      "U2_times_log_N": 2.1482398933413256,
+      "L1_times_log_N": 1.4415953890678264,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        57389.73774759575,
+        0.0
+      ]
+    },
+    {
+      "N": 1048576,
+      "removed_prime_endpoints": 8478,
+      "removed_fraction_of_primes": 0.10335873209387382,
+      "weighted_goldbach_over_N_before": 1.3235679354572198,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.10367965560997305,
+      "fourier_linf": 0.10367965560997305,
+      "fourier_linf_nonzero": 0.10367965560997305,
+      "gowers_U2": 0.15448790201718304,
+      "U2_times_log_N": 2.14165707427663,
+      "L1_times_log_N": 1.4373052193495788,
+      "deleted_mass_by_residue_mod3": [
+        1.0986122886681098,
+        13.862940750171864,
+        108701.03700784425
+      ]
+    },
+    {
+      "N": 2097152,
+      "removed_prime_endpoints": 14942,
+      "removed_fraction_of_primes": 0.09602148948339127,
+      "weighted_goldbach_over_N_before": 1.297823826130485,
+      "weighted_goldbach_over_N_after": 0.0,
+      "normalized_L1": 0.09635052554808386,
+      "fourier_linf": 0.09635052554808385,
+      "fourier_linf_nonzero": 0.09635052554808385,
+      "gowers_U2": 0.14366071404674083,
+      "U2_times_log_N": 2.0911383968732657,
+      "L1_times_log_N": 1.4024869977115895,
+      "deleted_mass_by_residue_mod3": [
+        0.0,
+        202061.69735421517,
+        0.0
+      ]
+    }
+  ],
+  "compensation": [
+    {
+      "N": 514,
+      "seed": 20261129,
+      "distinct_pairs": 13,
+      "prime_fixed_point_deleted": true,
+      "prime_convolution_over_N_after_compensation": 0.0,
+      "perturbations": {
+        "delete_all_endpoints": {
+          "L1": 0.2685287095505928,
+          "U2": 0.39962591301642025,
+          "absolute_total_change": 138.02375670900472,
+          "signed_change_by_class_mod3": [
+            0.0,
+            0.0,
+            -138.02375670900474
+          ],
+          "BV_sum_of_max_abs_prefix_changes_through_floor_sqrt_N": 1268.5385650338308,
+          "mod3_max_abs_prefix_change": 138.02375670900474
+        },
+        "compensate_retained_endpoint": {
+          "L1": 0.2685287095505928,
+          "U2": 0.320338425974239,
+          "absolute_total_change": 3.107678306959464,
+          "signed_change_by_class_mod3": [
+            0.0,
+            0.0,
+            -3.107678306959464
+          ],
+          "BV_sum_of_max_abs_prefix_changes_through_floor_sqrt_N": 385.1671260194933,
+          "mod3_max_abs_prefix_change": 21.338781493528593
+        }
+      }
+    },
+    {
+      "N": 65536,
+      "seed": 20261129,
+      "distinct_pairs": 435,
+      "prime_fixed_point_deleted": false,
+      "prime_convolution_over_N_after_compensation": 0.0,
+      "perturbations": {
+        "delete_all_endpoints": {
+          "L1": 0.13334494298317112,
+          "U2": 0.19994508714712853,
+          "absolute_total_change": 8738.894183345103,
+          "signed_change_by_class_mod3": [
+            0.0,
+            0.0,
+            -8738.894183345103
+          ],
+          "BV_sum_of_max_abs_prefix_changes_through_floor_sqrt_N": 155117.53413424434,
+          "mod3_max_abs_prefix_change": 8738.894183345115
+        },
+        "compensate_retained_endpoint": {
+          "L1": 0.13334494298317112,
+          "U2": 0.09544343767938049,
+          "absolute_total_change": 37.16467572359329,
+          "signed_change_by_class_mod3": [
+            0.0,
+            0.0,
+            37.16467572359325
+          ],
+          "BV_sum_of_max_abs_prefix_changes_through_floor_sqrt_N": 30197.724577938858,
+          "mod3_max_abs_prefix_change": 235.1869155718413
+        }
+      },
+      "tent_arcs": {
+        "Q": 2,
+        "half_width": 3.0517578125e-05,
+        "N": 65536,
+        "I_w": 0.25,
+        "Mangoldt": {
+          "R_w": 21886.757683935604,
+          "signed_major": 32571.772402518774,
+          "signed_minor": -10685.014718583341,
+          "full_energy": 168244.79774060383,
+          "absolute_major": 32571.807670506187,
+          "absolute_minor": 135672.99007009683,
+          "minor_energy_fraction": 0.8064022893550296
+        },
+        "primes": {
+          "R_w": 21874.666183046727,
+          "signed_major": 32353.22379521552,
+          "signed_minor": -10478.55761216861,
+          "full_energy": 167982.40607724155,
+          "absolute_major": 32353.384141693114,
+          "absolute_minor": 135629.0219355463,
+          "minor_energy_fraction": 0.8074001623311757
+        },
+        "compensated_primes": {
+          "R_w": 0.0,
+          "signed_major": 32364.012559634408,
+          "signed_minor": -32364.012559634415,
+          "full_energy": 190108.57367561292,
+          "absolute_major": 32367.25557819361,
+          "absolute_minor": 157741.31809741913,
+          "minor_energy_fraction": 0.829743314820599
+        },
+        "prime_power_weight_B_w": 12.091500888876908
+      }
+    }
+  ],
+  "deletion_convention": "M=N, theta(n)=log(n) on primes, zero elsewhere. Normalized DFT and convolution. All reflected prime endpoints removed, 0 mapped to 0."
+}

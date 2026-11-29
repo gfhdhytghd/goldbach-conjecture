@@ -1,0 +1,168 @@
+"""Generate integer Gram features and rational bidiagonal LDL witnesses for degree 12.
+
+Only the Lean kernel decides whether the emitted data certify the two bounds.
+Run from this package directory. Python's standard library suffices.
+"""
+from fractions import Fraction as Q
+from functools import cache, reduce
+from math import factorial as fac, gcd, lcm
+from pathlib import Path
+
+DEGREE = 12
+MONOMIALS = [(a, degree-a) for degree in range(DEGREE+1) for a in range(degree+1)]
+SIZE = len(MONOMIALS)
+LO = Q(785386182008103349201439, 566683977944357425643520)
+HI = Q(1570772364016206698402879, 1133367955888714851287040)
+
+
+@cache
+def mass(a, b):
+    return Q(fac(a)*fac(b), fac(a+b+2))
+
+
+@cache
+def marginal(a, b, c, d):
+    return Q(fac(b+d)*fac(a+c+2), (a+1)*(c+1)*fac(a+b+c+d+3))
+
+
+def energy(a, b, c, d):
+    return marginal(a, b, c, d) + marginal(b, a, d, c)
+
+
+def dot(a, b):
+    return sum(x*y for x,y in zip(a,b) if x and y)
+
+
+def primitive(row):
+    """Return primitive integer row c and scale s with row = s*c."""
+    denom = lcm(*(t.denominator for t in row))
+    ints = [int(x*denom) for x in row]
+    factor = reduce(gcd, ints)
+    return [v//factor for v in ints], Q(factor,denom)
+
+
+def orthogonal_features():
+    B = [[mass(a+c,b+d) for c,d in MONOMIALS] for a,b in MONOMIALS]
+    A = [[energy(a,b,c,d) for c,d in MONOMIALS] for a,b in MONOMIALS]
+    rows = []
+    polys = []
+    norms = []
+    labels = []
+    for degree in range(DEGREE+1):
+        # Symmetric and antisymmetric one-variable modes first in each grade.
+        seeds = [('s', [(0, 1)])] if degree == 0 else [
+            ('s', [(MONOMIALS.index((degree,0)),1), (MONOMIALS.index((0,degree)),1)]),
+            ('a', [(MONOMIALS.index((degree,0)),1), (MONOMIALS.index((0,degree)),-1)])]
+        seeds += [('c', [(MONOMIALS.index((a,degree-a)),1)]) for a in range(1,degree)]
+        for kind, seed in seeds:
+            p = [Q(0)]*SIZE
+            bm = [Q(0)]*SIZE
+            for i,sign in seed:
+                p[i] = Q(sign)
+                bm = [x+sign*y for x,y in zip(bm,B[i])]
+            for basis, row, norm in zip(polys,rows,norms):
+                coef = sum(row[i]*sign for i,sign in seed)
+                if coef:
+                    p = [x-coef*y for x,y in zip(p,basis)]
+                    bm = [x-coef*norm*y for x,y in zip(bm,row)]
+            norm = sum(bm[i]*sign for i,sign in seed)
+            assert norm > 0
+            row, scale = primitive([v/norm for v in bm])
+            rows.append(row)
+            norms.append(norm*scale**2)
+            polys.append([x*scale for x in p])
+            labels.append((kind,degree))
+    # With this order only adjacent modes in the same exchange sector interact.
+    perm = sorted(range(SIZE),key=lambda k: 'sac'.index(labels[k][0]))
+    C = [rows[k] for k in perm]
+    P = [polys[k] for k in perm]
+    Bdiag = [norms[k] for k in perm]
+    PA = [[dot(p,row) for row in A] for p in P]
+    E = [[dot(q,row) for q in P] for row in PA]
+    assert all(E[i][j] == 0 for i in range(SIZE) for j in range(SIZE)
+               if max(i,j)>=25 or abs(i-j)>1 or {i,j}=={12,13})
+    return C,P,Bdiag,[E[i][i] for i in range(25)], [E[i][i+1] for i in range(24)]
+
+
+def ldl(t, beta, diag, off):
+    """H = tB - A = L diag(pivots) L^t; L is unit lower bidiagonal."""
+    pivots, below = [], []
+    for i in range(25):
+        h = t*beta[i]-diag[i]
+        if i:
+            below.append(-off[i-1]/pivots[-1])
+            h -= pivots[-1]*below[-1]**2
+        pivots.append(h)
+    return pivots, below
+
+
+def test_polynomial(P, beta, diag, off):
+    pivots, below = ldl(LO,beta,diag,off)
+    assert pivots[12] < 0 and all(d>0 for d in pivots[:12])
+    # L^t x = e_12 makes the lower-endpoint quadratic form negative.
+    x = [Q(0)]*13
+    x[12] = Q(1)
+    for i in reversed(range(12)):
+        x[i] = -below[i]*x[i+1]
+    coeffs = [dot(x,col) for col in zip(*P[:13])]
+    largest = max(map(abs,coeffs))
+    # Compact integer witness. Its Rayleigh inequality is verified again in Lean.
+    return [round(v/largest*10**25) for v in coeffs]
+
+
+def generate():
+    C,P,beta,diag,off = orthogonal_features()
+    t = HI
+    for j in range(1,128):
+        candidate = HI-(HI-LO)/2**j
+        pivots, below = ldl(candidate,beta,diag,off)
+        if min(pivots)>0:
+            t = candidate
+            break
+    assert t<HI
+    test = test_polynomial(P,beta,diag,off)
+    common = lcm(*(x.denominator for x in beta+diag+off))
+    return C,P,beta,diag,off,common,t,pivots,below,test
+
+
+def lean_list(values):
+    return '[' + ', '.join(map(str,values)) + ']'
+
+
+def rat(x):
+    return str(x.numerator) if x.denominator==1 else f'({x.numerator} / {x.denominator})'
+
+
+def write_tables():
+    C,P,beta,diag,off,common,t,pivots,below,test = generate()
+    bp = lcm(*(x.denominator for row in P for x in row))
+    out = ['import Std', '', '/-! Exact witnesses generated by generate_certificate.py. -/',
+           'namespace TrackL.Ritz.Data', '']
+    def vector(name,typ,values):
+        out.append(f'def {name} : List {typ} :=\n  '+lean_list(values)+'\n')
+    def columns(name,values):
+        names = []
+        for i,row in enumerate(values):
+            row = list(row)
+            while row and row[-1] == 0:
+                row.pop()
+            row_name = f'{name}{i}'
+            names.append(row_name)
+            out.append(f'private def {row_name} : List Int := '+lean_list(row))
+        out.append(f'def {name} : Array (List Int) := #'+lean_list(names)+'\n')
+    out += [f'def scale : Nat := {common}',f'def basisScale : Nat := {bp}',
+            f'def inner : Rat := {rat(t)}','']
+    columns('features',zip(*C))
+    columns('basis',[ [int(q*bp) for q in row] for row in P])
+    vector('massDiag','Int',[int(x*common) for x in beta])
+    vector('energyDiag','Int',[int(x*common) for x in diag])
+    vector('energyOff','Int',[int(x*common) for x in off])
+    vector('pivots','Rat',[rat(x*common) for x in pivots])
+    vector('below','Rat',[rat(x) for x in below])
+    vector('test','Int',test)
+    out.append('end TrackL.Ritz.Data\n')
+    Path('RigidityAndVariational/RitzData.lean').write_text('\n'.join(out))
+
+
+if __name__ == '__main__':
+    write_tables()

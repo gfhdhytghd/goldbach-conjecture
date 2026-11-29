@@ -1,0 +1,22 @@
+# Lean 4 / Lake build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Compiled temporary C helpers / binaries
+*.so
+*.o
+*.out
+
+# OS & editor files
+.DS_Store
+*.swp
+*~

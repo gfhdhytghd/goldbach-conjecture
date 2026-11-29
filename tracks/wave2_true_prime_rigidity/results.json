@@ -1,0 +1,3332 @@
+{
+  "seed": 20261129,
+  "numpy_version": "2.5.5",
+  "theta_reference": "all primes 1 <= n < N",
+  "method": "one seeded orientation per interior pair, lower primes removed; nearest available P2 in wheel rounds",
+  "wheels": [
+    210,
+    30,
+    6,
+    1
+  ],
+  "character_order": "character_table(q), zero-based row",
+  "prefix_range": "all integers 2 <= y < N, all residues and characters, 1 <= q <= floor(sqrt(N))",
+  "over_GRH_denominator": "sqrt(y) * log(2*q*y)^2",
+  "near_sqrt_N": "maximum divided by sqrt(N) restricted to sqrt(N)/2 <= q <= sqrt(N)",
+  "selberg_true_Lambda_exact": {
+    "n_min": 1,
+    "n_max": 131071,
+    "integer_coefficient_mismatches": 0
+  },
+  "sieve_square_exact": {
+    "N": 24594,
+    "factor": 13,
+    "primes": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "level": 30,
+    "complete_residue_period": 1155,
+    "CRT_mean_exact": "1381061610/4963792757",
+    "independent_flags_upper_bound_exact": "172800/618233"
+  },
+  "targets": [
+    {
+      "N": 4096,
+      "ordered_true_pairs": 106,
+      "true_pair_log_weight": 5255.586095448405,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 64,
+        "delta": -53.11892265298411,
+        "over_GRH": 0.28204101508764606
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 53,
+          "1": 458,
+          "2": 53
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 279,
+          "0": 541,
+          "1": 262,
+          "3": 24
+        },
+        "square_coefficient": {
+          "-3": 3,
+          "-2": 13,
+          "1": 2
+        },
+        "distinct_P2_violations": 565,
+        "distinct_P2_tested": 1106,
+        "prime_square_tests": 18,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 2.6645352591003757e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 3961,
+          "p": 17,
+          "r": 233,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 92.66372931363543
+        }
+      },
+      "models": [
+        {
+          "floor_z": 8,
+          "floor_sqrt_N": 64,
+          "raw_P2": 356,
+          "raw_P2_by_mod3": [
+            0,
+            182,
+            174
+          ],
+          "eligible_P2": 287,
+          "eligible_P2_by_mod3": [
+            0,
+            182,
+            105
+          ],
+          "eligible_reflection_orbits": 269,
+          "lost_small_primes": 18,
+          "deleted_interior_pair_primes": 48,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            48
+          ],
+          "all_lost_by_mod3": [
+            1,
+            7,
+            58
+          ],
+          "lost_total": 66,
+          "added_P2": 66,
+          "added_by_mod3": [
+            0,
+            9,
+            57
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 31,
+            "30": 20,
+            "6": 13,
+            "1": 2
+          },
+          "median_match_distance": 576.0,
+          "max_match_distance": 3780,
+          "lost_log_mass": 402.66159853576653,
+          "added_log_mass": 468.48075975063443,
+          "endpoint_delta": 65.8191612148679,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.016069131155973637,
+          "U2_delta": 0.18440318128550054,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 64,
+            "characters": 1260,
+            "residue_classes": 2080,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 2.6280872168837357,
+                "q": 7,
+                "coordinate": 1,
+                "y": 3977,
+                "real": 168.19758188055908,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.5202420905094067,
+                "q": 42,
+                "coordinate": 29,
+                "y": 3977,
+                "real": 161.29549379260203,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 3.46467997543697,
+                "q": 35,
+                "coordinate": 1,
+                "y": 4037,
+                "real": 214.77541610777976,
+                "imag": -55.13560254859262
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 3.46467997543697,
+                "q": 35,
+                "coordinate": 1,
+                "y": 4037,
+                "real": 214.77541610777976,
+                "imag": -55.13560254859262
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 2.6645352591003757e-14,
+            "distinct": {
+              "positive_residual": 64,
+              "negative_residual": 1042,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 2,
+              "negative_residual": 16,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 16,
+          "floor_sqrt_N": 64,
+          "raw_P2": 227,
+          "raw_P2_by_mod3": [
+            0,
+            117,
+            110
+          ],
+          "eligible_P2": 182,
+          "eligible_P2_by_mod3": [
+            0,
+            117,
+            65
+          ],
+          "eligible_reflection_orbits": 176,
+          "lost_small_primes": 18,
+          "deleted_interior_pair_primes": 48,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            48
+          ],
+          "all_lost_by_mod3": [
+            1,
+            7,
+            58
+          ],
+          "lost_total": 66,
+          "added_P2": 66,
+          "added_by_mod3": [
+            0,
+            9,
+            57
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 26,
+            "30": 13,
+            "6": 25,
+            "1": 2
+          },
+          "median_match_distance": 750.0,
+          "max_match_distance": 3660,
+          "lost_log_mass": 402.66159853576653,
+          "added_log_mass": 498.018944607724,
+          "endpoint_delta": 95.35734607195747,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.023280602068349004,
+          "U2_delta": 0.19266574977285328,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 64,
+            "characters": 1260,
+            "residue_classes": 2080,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 3.3236205981820186,
+                "q": 5,
+                "coordinate": 1,
+                "y": 4061,
+                "real": 212.7117182836492,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.092630722329784,
+                "q": 42,
+                "coordinate": 29,
+                "y": 4061,
+                "real": 133.9283662291062,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 4.146156807003871,
+                "q": 55,
+                "coordinate": 20,
+                "y": 3803,
+                "real": 265.35403564824776,
+                "imag": -1.1686141191633585e-14
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 4.146156807003871,
+                "q": 55,
+                "coordinate": 20,
+                "y": 3803,
+                "real": 265.35403564824776,
+                "imag": -1.1686141191633585e-14
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 2.6645352591003757e-14,
+            "distinct": {
+              "positive_residual": 64,
+              "negative_residual": 1042,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 2,
+              "negative_residual": 16,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 42,
+          "floor_sqrt_N": 64,
+          "raw_P2": 31,
+          "raw_P2_by_mod3": [
+            0,
+            16,
+            15
+          ],
+          "eligible_P2": 24,
+          "eligible_P2_by_mod3": [
+            0,
+            16,
+            8
+          ],
+          "eligible_reflection_orbits": 24,
+          "lost_small_primes": 18,
+          "deleted_interior_pair_primes": 48,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            48
+          ],
+          "all_lost_by_mod3": [
+            1,
+            7,
+            58
+          ],
+          "lost_total": 66,
+          "added_P2": 24,
+          "added_by_mod3": [
+            0,
+            16,
+            8
+          ],
+          "unmatched_targets": 42,
+          "matches_by_wheel": {
+            "210": 6,
+            "30": 8,
+            "6": 1,
+            "1": 9
+          },
+          "median_match_distance": 2760.0,
+          "max_match_distance": 4084,
+          "lost_log_mass": 402.66159853576653,
+          "added_log_mass": 192.61967740882665,
+          "endpoint_delta": -210.04192112693988,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.051279765900131793,
+          "U2_delta": 0.16865619173811186,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 64,
+            "characters": 1260,
+            "residue_classes": 2080,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.919651800849489,
+                "q": 3,
+                "coordinate": 2,
+                "y": 4013,
+                "real": -314.8577152543673,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.3986829484874947,
+                "q": 42,
+                "coordinate": 23,
+                "y": 4013,
+                "real": -89.51570870319966,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 6.620571260150455,
+                "q": 57,
+                "coordinate": 18,
+                "y": 4087,
+                "real": 423.7165606496291,
+                "imag": -3.8558949317310964e-14
+              },
+              "over_GRH": {
+                "value": 0.32222532047695335,
+                "q": 1,
+                "coordinate": 0,
+                "y": 3,
+                "real": -1.791759469228055,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 6.620571260150455,
+                "q": 57,
+                "coordinate": 18,
+                "y": 4087,
+                "real": 423.7165606496291,
+                "imag": -3.8558949317310964e-14
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 2.6645352591003757e-14,
+            "distinct": {
+              "positive_residual": 19,
+              "negative_residual": 1087,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 5,
+              "negative_residual": 13,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 16384,
+      "ordered_true_pairs": 302,
+      "true_pair_log_weight": 22153.707931647536,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 128,
+        "delta": -111.9139915259968,
+        "over_GRH": 0.321698106499016
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 151,
+          "1": 1598,
+          "2": 151
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 328,
+          "0": 2793,
+          "1": 984,
+          "3": 56
+        },
+        "square_coefficient": {
+          "-2": 28,
+          "1": 3
+        },
+        "distinct_P2_violations": 1368,
+        "distinct_P2_tested": 4161,
+        "prime_square_tests": 31,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 4.796163466380676e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 16351,
+          "p": 83,
+          "r": 197,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 140.07381105485896
+        }
+      },
+      "models": [
+        {
+          "floor_z": 11,
+          "floor_sqrt_N": 128,
+          "raw_P2": 1408,
+          "raw_P2_by_mod3": [
+            0,
+            715,
+            693
+          ],
+          "eligible_P2": 1188,
+          "eligible_P2_by_mod3": [
+            0,
+            715,
+            473
+          ],
+          "eligible_reflection_orbits": 1115,
+          "lost_small_primes": 31,
+          "deleted_interior_pair_primes": 148,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            148
+          ],
+          "all_lost_by_mod3": [
+            1,
+            14,
+            164
+          ],
+          "lost_total": 179,
+          "added_P2": 179,
+          "added_by_mod3": [
+            0,
+            16,
+            163
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 144,
+            "30": 32,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 840.0,
+          "max_match_distance": 15960,
+          "lost_log_mass": 1391.7064694872506,
+          "added_log_mass": 1514.322902034895,
+          "endpoint_delta": 122.61643254764431,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.007483913119363047,
+          "U2_delta": 0.13176084028711285,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 128,
+            "characters": 5022,
+            "residue_classes": 8256,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 3.006790958244848,
+                "q": 11,
+                "coordinate": 5,
+                "y": 16241,
+                "real": 384.86924265534054,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.963748861864942,
+                "q": 66,
+                "coordinate": 5,
+                "y": 16241,
+                "real": 379.35985431871256,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 4.0838450312536,
+                "q": 118,
+                "coordinate": 19,
+                "y": 16283,
+                "real": -507.64266308125184,
+                "imag": 124.69098564202326
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 4.0838450312536,
+                "q": 118,
+                "coordinate": 19,
+                "y": 16283,
+                "real": -507.64266308125184,
+                "imag": 124.69098564202326
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 4.796163466380676e-14,
+            "distinct": {
+              "positive_residual": 175,
+              "negative_residual": 3986,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 4,
+              "negative_residual": 27,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 25,
+          "floor_sqrt_N": 128,
+          "raw_P2": 791,
+          "raw_P2_by_mod3": [
+            0,
+            404,
+            387
+          ],
+          "eligible_P2": 675,
+          "eligible_P2_by_mod3": [
+            0,
+            404,
+            271
+          ],
+          "eligible_reflection_orbits": 649,
+          "lost_small_primes": 31,
+          "deleted_interior_pair_primes": 148,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            148
+          ],
+          "all_lost_by_mod3": [
+            1,
+            14,
+            164
+          ],
+          "lost_total": 179,
+          "added_P2": 179,
+          "added_by_mod3": [
+            0,
+            16,
+            163
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 114,
+            "30": 46,
+            "6": 17,
+            "1": 2
+          },
+          "median_match_distance": 1680.0,
+          "max_match_distance": 15750,
+          "lost_log_mass": 1391.7064694872506,
+          "added_log_mass": 1573.662476206644,
+          "endpoint_delta": 181.95600671939337,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.011105713300744216,
+          "U2_delta": 0.13502640238129346,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 128,
+            "characters": 5022,
+            "residue_classes": 8256,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 3.6328005993547143,
+                "q": 7,
+                "coordinate": 4,
+                "y": 16013,
+                "real": 464.99847671740343,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.2607027174038077,
+                "q": 66,
+                "coordinate": 5,
+                "y": 16241,
+                "real": 289.3699478276874,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 4.869800156673498,
+                "q": 77,
+                "coordinate": 30,
+                "y": 16253,
+                "real": 623.3344200542077,
+                "imag": -2.9136013652208204e-14
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 4.869800156673498,
+                "q": 77,
+                "coordinate": 30,
+                "y": 16253,
+                "real": 623.3344200542077,
+                "imag": -2.9136013652208204e-14
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 4.796163466380676e-14,
+            "distinct": {
+              "positive_residual": 175,
+              "negative_residual": 3986,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 4,
+              "negative_residual": 27,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 78,
+          "floor_sqrt_N": 128,
+          "raw_P2": 127,
+          "raw_P2_by_mod3": [
+            0,
+            67,
+            60
+          ],
+          "eligible_P2": 106,
+          "eligible_P2_by_mod3": [
+            0,
+            67,
+            39
+          ],
+          "eligible_reflection_orbits": 106,
+          "lost_small_primes": 31,
+          "deleted_interior_pair_primes": 148,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            148
+          ],
+          "all_lost_by_mod3": [
+            1,
+            14,
+            164
+          ],
+          "lost_total": 179,
+          "added_P2": 106,
+          "added_by_mod3": [
+            0,
+            67,
+            39
+          ],
+          "unmatched_targets": 73,
+          "matches_by_wheel": {
+            "210": 34,
+            "30": 6,
+            "6": 13,
+            "1": 53
+          },
+          "median_match_distance": 6260.5,
+          "max_match_distance": 16170,
+          "lost_log_mass": 1391.7064694872506,
+          "added_log_mass": 994.7889271271666,
+          "endpoint_delta": -396.917542360084,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.024225924216313723,
+          "U2_delta": 0.14561549821936212,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 128,
+            "characters": 5022,
+            "residue_classes": 8256,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 7.5897432883589575,
+                "q": 3,
+                "coordinate": 2,
+                "y": 16253,
+                "real": -971.4871409099466,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.4899241801375833,
+                "q": 83,
+                "coordinate": 0,
+                "y": 16351,
+                "real": 190.71029505761067,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 12.115361481727508,
+                "q": 111,
+                "coordinate": 36,
+                "y": 16351,
+                "real": 1550.766269661121,
+                "imag": -1.1897286175281802e-13
+              },
+              "over_GRH": {
+                "value": 0.3428021064205402,
+                "q": 1,
+                "coordinate": 0,
+                "y": 113,
+                "real": -107.06980443953822,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 12.115361481727508,
+                "q": 111,
+                "coordinate": 36,
+                "y": 16351,
+                "real": 1550.766269661121,
+                "imag": -1.1897286175281802e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 4.796163466380676e-14,
+            "distinct": {
+              "positive_residual": 96,
+              "negative_residual": 4065,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 10,
+              "negative_residual": 21,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 32768,
+      "ordered_true_pairs": 488,
+      "true_pair_log_weight": 42457.70176975056,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 181,
+        "delta": -167.47203410109336,
+        "over_GRH": 0.3586162647706923
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 244,
+          "1": 3024,
+          "2": 244
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 748,
+          "0": 6766,
+          "1": 549,
+          "3": 5
+        },
+        "square_coefficient": {
+          "-3": 2,
+          "-2": 38,
+          "1": 2
+        },
+        "distinct_P2_violations": 1302,
+        "distinct_P2_tested": 8068,
+        "prime_square_tests": 42,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 5.1514348342607263e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 31243,
+          "p": 157,
+          "r": 199,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 160.58550189865903
+        }
+      },
+      "models": [
+        {
+          "floor_z": 13,
+          "floor_sqrt_N": 181,
+          "raw_P2": 2621,
+          "raw_P2_by_mod3": [
+            0,
+            1323,
+            1298
+          ],
+          "eligible_P2": 2243,
+          "eligible_P2_by_mod3": [
+            0,
+            945,
+            1298
+          ],
+          "eligible_reflection_orbits": 2101,
+          "lost_small_primes": 42,
+          "deleted_interior_pair_primes": 240,
+          "deleted_interior_by_mod3": [
+            0,
+            240,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            259,
+            22
+          ],
+          "lost_total": 282,
+          "added_P2": 282,
+          "added_by_mod3": [
+            0,
+            261,
+            21
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 272,
+            "30": 7,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 840.0,
+          "max_match_distance": 19740,
+          "lost_log_mass": 2418.438813592813,
+          "added_log_mass": 2576.645314667532,
+          "endpoint_delta": 158.2065010747192,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.004828079256430626,
+          "U2_delta": 0.10876312851917,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 181,
+            "characters": 10060,
+            "residue_classes": 16471,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 3.4609333369887145,
+                "q": 11,
+                "coordinate": 10,
+                "y": 32581,
+                "real": 626.4958545457425,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.7991380035348916,
+                "q": 132,
+                "coordinate": 43,
+                "y": 31987,
+                "real": 325.67876674302687,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 4.368908579455394,
+                "q": 77,
+                "coordinate": 6,
+                "y": 32671,
+                "real": 765.4118038366772,
+                "imag": 198.99611634105077
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 4.365344314523597,
+                "q": 154,
+                "coordinate": 6,
+                "y": 32671,
+                "real": 764.8510359880012,
+                "imag": 198.58869465064953
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.1514348342607263e-14,
+            "distinct": {
+              "positive_residual": 276,
+              "negative_residual": 7792,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 6,
+              "negative_residual": 36,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 32,
+          "floor_sqrt_N": 181,
+          "raw_P2": 1509,
+          "raw_P2_by_mod3": [
+            0,
+            765,
+            744
+          ],
+          "eligible_P2": 1288,
+          "eligible_P2_by_mod3": [
+            0,
+            544,
+            744
+          ],
+          "eligible_reflection_orbits": 1247,
+          "lost_small_primes": 42,
+          "deleted_interior_pair_primes": 240,
+          "deleted_interior_by_mod3": [
+            0,
+            240,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            259,
+            22
+          ],
+          "lost_total": 282,
+          "added_P2": 282,
+          "added_by_mod3": [
+            0,
+            259,
+            23
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 233,
+            "30": 46,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1440.0,
+          "max_match_distance": 27510,
+          "lost_log_mass": 2418.438813592813,
+          "added_log_mass": 2662.4514134331657,
+          "endpoint_delta": 244.01259984035278,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.007446673579112319,
+          "U2_delta": 0.10681830105938346,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 181,
+            "characters": 10060,
+            "residue_classes": 16471,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 2.793014206513735,
+                "q": 22,
+                "coordinate": 21,
+                "y": 31921,
+                "real": 505.58957705631394,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.0364065058877268,
+                "q": 102,
+                "coordinate": 43,
+                "y": 31561,
+                "real": 368.6289534887974,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 4.094086566321172,
+                "q": 51,
+                "coordinate": 24,
+                "y": 31789,
+                "real": 741.1088316954749,
+                "imag": -4.901484606609062e-14
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 4.094086566321172,
+                "q": 153,
+                "coordinate": 56,
+                "y": 31789,
+                "real": 741.1088316954749,
+                "imag": -4.901484606609062e-14
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.1514348342607263e-14,
+            "distinct": {
+              "positive_residual": 272,
+              "negative_residual": 7796,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 10,
+              "negative_residual": 32,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 107,
+          "floor_sqrt_N": 181,
+          "raw_P2": 207,
+          "raw_P2_by_mod3": [
+            0,
+            106,
+            101
+          ],
+          "eligible_P2": 164,
+          "eligible_P2_by_mod3": [
+            0,
+            63,
+            101
+          ],
+          "eligible_reflection_orbits": 164,
+          "lost_small_primes": 42,
+          "deleted_interior_pair_primes": 240,
+          "deleted_interior_by_mod3": [
+            0,
+            240,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            259,
+            22
+          ],
+          "lost_total": 282,
+          "added_P2": 164,
+          "added_by_mod3": [
+            0,
+            63,
+            101
+          ],
+          "unmatched_targets": 118,
+          "matches_by_wheel": {
+            "210": 50,
+            "30": 15,
+            "6": 19,
+            "1": 80
+          },
+          "median_match_distance": 14122.0,
+          "max_match_distance": 31030,
+          "lost_log_mass": 2418.438813592813,
+          "added_log_mass": 1657.2366241617915,
+          "endpoint_delta": -761.2021894310215,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.023230047284882267,
+          "U2_delta": 0.12166814074164481,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 181,
+            "characters": 10060,
+            "residue_classes": 16471,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 9.476073945963757,
+                "q": 3,
+                "coordinate": 1,
+                "y": 32497,
+                "real": -1715.3526134313313,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.5711940146975587,
+                "q": 109,
+                "coordinate": 0,
+                "y": 31937,
+                "real": 284.4164972422041,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 14.660786010518091,
+                "q": 177,
+                "coordinate": 58,
+                "y": 32639,
+                "real": -2653.8857486239267,
+                "imag": 1.1493715999073395e-13
+              },
+              "over_GRH": {
+                "value": 0.3586162647706923,
+                "q": 1,
+                "coordinate": 0,
+                "y": 181,
+                "real": -167.47203410109336,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 14.660786010518091,
+                "q": 177,
+                "coordinate": 58,
+                "y": 32639,
+                "real": -2653.8857486239267,
+                "imag": 1.1493715999073395e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.1514348342607263e-14,
+            "distinct": {
+              "positive_residual": 157,
+              "negative_residual": 7911,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 7,
+              "negative_residual": 35,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 65536,
+      "ordered_true_pairs": 870,
+      "true_pair_log_weight": 87126.52261063599,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 256,
+        "delta": -232.1189600755988,
+        "over_GRH": 0.37278179275048645
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 435,
+          "1": 5672,
+          "2": 435
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 1047,
+          "0": 13048,
+          "1": 1467,
+          "3": 42
+        },
+        "square_coefficient": {
+          "-3": 2,
+          "-2": 49,
+          "1": 3
+        },
+        "distinct_P2_violations": 2556,
+        "distinct_P2_tested": 15604,
+        "prime_square_tests": 54,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 5.684341886080802e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 61063,
+          "p": 227,
+          "r": 269,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 182.10617757944638
+        }
+      },
+      "models": [
+        {
+          "floor_z": 16,
+          "floor_sqrt_N": 256,
+          "raw_P2": 5538,
+          "raw_P2_by_mod3": [
+            0,
+            2781,
+            2757
+          ],
+          "eligible_P2": 4800,
+          "eligible_P2_by_mod3": [
+            0,
+            2781,
+            2019
+          ],
+          "eligible_reflection_orbits": 4490,
+          "lost_small_primes": 54,
+          "deleted_interior_pair_primes": 430,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            430
+          ],
+          "all_lost_by_mod3": [
+            1,
+            25,
+            458
+          ],
+          "lost_total": 484,
+          "added_P2": 484,
+          "added_by_mod3": [
+            0,
+            27,
+            457
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 480,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 630.0,
+          "max_match_distance": 13650,
+          "lost_log_mass": 4550.402222234032,
+          "added_log_mass": 4729.710476750597,
+          "endpoint_delta": 179.30825451656528,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.002736026832833332,
+          "U2_delta": 0.09157088798922461,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 256,
+            "characters": 19948,
+            "residue_classes": 32896,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.261213974472428,
+                "q": 66,
+                "coordinate": 53,
+                "y": 64733,
+                "real": 1090.8707774649415,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.1370582157577562,
+                "q": 132,
+                "coordinate": 53,
+                "y": 64733,
+                "real": 547.0869032339856,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 6.133960490996119,
+                "q": 121,
+                "coordinate": 77,
+                "y": 63083,
+                "real": 622.0434850235725,
+                "imag": 1441.833828910548
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 6.13126462607861,
+                "q": 176,
+                "coordinate": 3,
+                "y": 63083,
+                "real": 621.8292907651755,
+                "imag": -1441.1746067677252
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.3290705182007514e-14,
+            "distinct": {
+              "positive_residual": 480,
+              "negative_residual": 15124,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 4,
+              "negative_residual": 50,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 40,
+          "floor_sqrt_N": 256,
+          "raw_P2": 3231,
+          "raw_P2_by_mod3": [
+            0,
+            1627,
+            1604
+          ],
+          "eligible_P2": 2800,
+          "eligible_P2_by_mod3": [
+            0,
+            1627,
+            1173
+          ],
+          "eligible_reflection_orbits": 2701,
+          "lost_small_primes": 54,
+          "deleted_interior_pair_primes": 430,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            430
+          ],
+          "all_lost_by_mod3": [
+            1,
+            25,
+            458
+          ],
+          "lost_total": 484,
+          "added_P2": 484,
+          "added_by_mod3": [
+            0,
+            27,
+            457
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 471,
+            "30": 10,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1890.0,
+          "max_match_distance": 46200,
+          "lost_log_mass": 4550.402222234032,
+          "added_log_mass": 4866.405400562261,
+          "endpoint_delta": 316.0031783282293,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.004821825841190035,
+          "U2_delta": 0.09112849548620794,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 256,
+            "characters": 19948,
+            "residue_classes": 32896,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 3.5898055971685374,
+                "q": 11,
+                "coordinate": 9,
+                "y": 63083,
+                "real": 918.9902328751456,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.9769490822180125,
+                "q": 132,
+                "coordinate": 119,
+                "y": 63083,
+                "real": 506.0989650478112,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 5.523449233866685,
+                "q": 209,
+                "coordinate": 54,
+                "y": 63083,
+                "real": 539.1259625820933,
+                "imag": -1307.190763210539
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 5.523449233866685,
+                "q": 209,
+                "coordinate": 54,
+                "y": 63083,
+                "real": 539.1259625820933,
+                "imag": -1307.190763210539
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.3290705182007514e-14,
+            "distinct": {
+              "positive_residual": 480,
+              "negative_residual": 15124,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 4,
+              "negative_residual": 50,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 147,
+          "floor_sqrt_N": 256,
+          "raw_P2": 500,
+          "raw_P2_by_mod3": [
+            0,
+            254,
+            246
+          ],
+          "eligible_P2": 432,
+          "eligible_P2_by_mod3": [
+            0,
+            254,
+            178
+          ],
+          "eligible_reflection_orbits": 432,
+          "lost_small_primes": 54,
+          "deleted_interior_pair_primes": 430,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            430
+          ],
+          "all_lost_by_mod3": [
+            1,
+            25,
+            458
+          ],
+          "lost_total": 484,
+          "added_P2": 432,
+          "added_by_mod3": [
+            0,
+            254,
+            178
+          ],
+          "unmatched_targets": 52,
+          "matches_by_wheel": {
+            "210": 122,
+            "30": 26,
+            "6": 55,
+            "1": 229
+          },
+          "median_match_distance": 20516.0,
+          "max_match_distance": 59222,
+          "lost_log_mass": 4550.402222234032,
+          "added_log_mass": 4646.1031256265205,
+          "endpoint_delta": 95.70090339248873,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.0014602798979566935,
+          "U2_delta": 0.11987486455946425,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 256,
+            "characters": 19948,
+            "residue_classes": 32896,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 10.232986648600193,
+                "q": 6,
+                "coordinate": 1,
+                "y": 65473,
+                "real": 2619.6445820416493,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.764542255317625,
+                "q": 151,
+                "coordinate": 0,
+                "y": 65383,
+                "real": 451.722817361312,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 20.148223387869134,
+                "q": 237,
+                "coordinate": 78,
+                "y": 65311,
+                "real": 5157.945187294498,
+                "imag": -3.130330176182219e-13
+              },
+              "over_GRH": {
+                "value": 0.382429151019901,
+                "q": 1,
+                "coordinate": 0,
+                "y": 241,
+                "real": -226.59350713646705,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 20.148223387869134,
+                "q": 237,
+                "coordinate": 78,
+                "y": 65311,
+                "real": 5157.945187294498,
+                "imag": -3.130330176182219e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 5.3290705182007514e-14,
+            "distinct": {
+              "positive_residual": 412,
+              "negative_residual": 15192,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 20,
+              "negative_residual": 34,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 100000,
+      "ordered_true_pairs": 1620,
+      "true_pair_log_weight": 176154.3252963836,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 316,
+        "delta": -294.2378559256413,
+        "over_GRH": 0.39800190358145654
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 810,
+          "1": 7972,
+          "2": 810
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 1966,
+          "0": 17917,
+          "1": 3283,
+          "3": 147
+        },
+        "square_coefficient": {
+          "-3": 4,
+          "-2": 55,
+          "1": 6
+        },
+        "distinct_P2_violations": 5396,
+        "distinct_P2_tested": 23313,
+        "prime_square_tests": 65,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 6.039613253960852e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 97627,
+          "p": 233,
+          "r": 419,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 197.47599937297008
+        }
+      },
+      "models": [
+        {
+          "floor_z": 17,
+          "floor_sqrt_N": 316,
+          "raw_P2": 7881,
+          "raw_P2_by_mod3": [
+            0,
+            3950,
+            3931
+          ],
+          "eligible_P2": 6509,
+          "eligible_P2_by_mod3": [
+            0,
+            3950,
+            2559
+          ],
+          "eligible_reflection_orbits": 5974,
+          "lost_small_primes": 65,
+          "deleted_interior_pair_primes": 800,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            800
+          ],
+          "all_lost_by_mod3": [
+            1,
+            30,
+            834
+          ],
+          "lost_total": 865,
+          "added_P2": 865,
+          "added_by_mod3": [
+            0,
+            32,
+            833
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 861,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 630.0,
+          "max_match_distance": 16800,
+          "lost_log_mass": 8690.55092744669,
+          "added_log_mass": 8926.69778887643,
+          "endpoint_delta": 236.14686142974097,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.002361468614297411,
+          "U2_delta": 0.09543601916593747,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 316,
+            "characters": 30404,
+            "residue_classes": 50086,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 5.548331378649596,
+                "q": 11,
+                "coordinate": 10,
+                "y": 99857,
+                "real": 1754.5364369914844,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.1470773877933818,
+                "q": 204,
+                "coordinate": 23,
+                "y": 99779,
+                "real": 678.9654858071692,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 8.92134053305493,
+                "q": 66,
+                "coordinate": 15,
+                "y": 99899,
+                "real": 2821.175586643427,
+                "imag": -5.165568218919906e-13
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 8.92134053305493,
+                "q": 198,
+                "coordinate": 35,
+                "y": 99899,
+                "real": 2821.175586643427,
+                "imag": -5.165568218919906e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 6.039613253960852e-14,
+            "distinct": {
+              "positive_residual": 861,
+              "negative_residual": 22452,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 4,
+              "negative_residual": 61,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 46,
+          "floor_sqrt_N": 316,
+          "raw_P2": 4625,
+          "raw_P2_by_mod3": [
+            0,
+            2325,
+            2300
+          ],
+          "eligible_P2": 3822,
+          "eligible_P2_by_mod3": [
+            0,
+            2325,
+            1497
+          ],
+          "eligible_reflection_orbits": 3654,
+          "lost_small_primes": 65,
+          "deleted_interior_pair_primes": 800,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            800
+          ],
+          "all_lost_by_mod3": [
+            1,
+            30,
+            834
+          ],
+          "lost_total": 865,
+          "added_P2": 865,
+          "added_by_mod3": [
+            0,
+            32,
+            833
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 845,
+            "30": 17,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1680.0,
+          "max_match_distance": 91140,
+          "lost_log_mass": 8690.55092744669,
+          "added_log_mass": 9139.60893303515,
+          "endpoint_delta": 449.0580055884602,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.004490580055884602,
+          "U2_delta": 0.09451000931834594,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 316,
+            "characters": 30404,
+            "residue_classes": 50086,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 5.4770478879852424,
+                "q": 11,
+                "coordinate": 10,
+                "y": 99857,
+                "real": 1731.9946179848139,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.0767240708358994,
+                "q": 174,
+                "coordinate": 95,
+                "y": 96839,
+                "real": 656.71781355383,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 7.7602682896186215,
+                "q": 66,
+                "coordinate": 15,
+                "y": 99899,
+                "real": 2454.012304917405,
+                "imag": -4.595470242626448e-13
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 7.7602682896186215,
+                "q": 198,
+                "coordinate": 35,
+                "y": 99899,
+                "real": 2454.012304917405,
+                "imag": -4.595470242626448e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 6.039613253960852e-14,
+            "distinct": {
+              "positive_residual": 860,
+              "negative_residual": 22453,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 5,
+              "negative_residual": 60,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 177,
+          "floor_sqrt_N": 316,
+          "raw_P2": 734,
+          "raw_P2_by_mod3": [
+            0,
+            371,
+            363
+          ],
+          "eligible_P2": 599,
+          "eligible_P2_by_mod3": [
+            0,
+            371,
+            228
+          ],
+          "eligible_reflection_orbits": 598,
+          "lost_small_primes": 65,
+          "deleted_interior_pair_primes": 800,
+          "deleted_interior_by_mod3": [
+            0,
+            0,
+            800
+          ],
+          "all_lost_by_mod3": [
+            1,
+            30,
+            834
+          ],
+          "lost_total": 865,
+          "added_P2": 598,
+          "added_by_mod3": [
+            0,
+            371,
+            227
+          ],
+          "unmatched_targets": 267,
+          "matches_by_wheel": {
+            "210": 199,
+            "30": 58,
+            "6": 0,
+            "1": 341
+          },
+          "median_match_distance": 25169.0,
+          "max_match_distance": 96548,
+          "lost_log_mass": 8690.55092744669,
+          "added_log_mass": 6678.825847074801,
+          "endpoint_delta": -2011.725080371889,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.02011725080371888,
+          "U2_delta": 0.13260881744026448,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 316,
+            "characters": 30404,
+            "residue_classes": 50086,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 19.128333524009,
+                "q": 3,
+                "coordinate": 2,
+                "y": 99611,
+                "real": -6048.910177922356,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.832579045687271,
+                "q": 181,
+                "coordinate": 0,
+                "y": 99007,
+                "real": 579.5123776669545,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 31.731156746260254,
+                "q": 309,
+                "coordinate": 102,
+                "y": 99703,
+                "real": 10034.272810999997,
+                "imag": -7.393683182414224e-13
+              },
+              "over_GRH": {
+                "value": 0.4014601731119085,
+                "q": 1,
+                "coordinate": 0,
+                "y": 283,
+                "real": -271.3448394663177,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 31.731156746260254,
+                "q": 309,
+                "coordinate": 102,
+                "y": 99703,
+                "real": 10034.272810999997,
+                "imag": -7.393683182414224e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 6.039613253960852e-14,
+            "distinct": {
+              "positive_residual": 573,
+              "negative_residual": 22740,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 25,
+              "negative_residual": 40,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 131042,
+      "ordered_true_pairs": 1483,
+      "true_pair_log_weight": 170267.259742604,
+      "prime_diagonal": true,
+      "q1_at_floor_sqrt_N": {
+        "y": 361,
+        "delta": -335.0731461528189,
+        "over_GRH": 0.40706798663621624
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 742,
+          "1": 10765,
+          "2": 741
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 1507,
+          "0": 25059,
+          "1": 3495,
+          "3": 115
+        },
+        "square_coefficient": {
+          "-3": 1,
+          "-2": 65,
+          "1": 6
+        },
+        "distinct_P2_violations": 5117,
+        "distinct_P2_tested": 30176,
+        "prime_square_tests": 72,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 128017,
+          "p": 313,
+          "r": 409,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 207.33617529991693
+        }
+      },
+      "models": [
+        {
+          "floor_z": 19,
+          "floor_sqrt_N": 361,
+          "raw_P2": 9639,
+          "raw_P2_by_mod3": [
+            0,
+            4844,
+            4795
+          ],
+          "eligible_P2": 8442,
+          "eligible_P2_by_mod3": [
+            0,
+            3647,
+            4795
+          ],
+          "eligible_reflection_orbits": 7952,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 735,
+          "deleted_interior_by_mod3": [
+            0,
+            735,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            768,
+            38
+          ],
+          "lost_total": 807,
+          "added_P2": 807,
+          "added_by_mod3": [
+            0,
+            769,
+            38
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 803,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 840.0,
+          "max_match_distance": 33600,
+          "lost_log_mass": 8289.064953633879,
+          "added_log_mass": 8541.712093917751,
+          "endpoint_delta": 252.64714028387243,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.0019279859913910993,
+          "U2_delta": 0.0756884023182989,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 361,
+            "characters": 39796,
+            "residue_classes": 65341,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.456320157574914,
+                "q": 11,
+                "coordinate": 10,
+                "y": 130789,
+                "real": 1613.1755867184702,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.6684738542455224,
+                "q": 330,
+                "coordinate": 43,
+                "y": 130723,
+                "real": 603.9829261754969,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 6.090921848130964,
+                "q": 253,
+                "coordinate": 110,
+                "y": 131029,
+                "real": -2204.8968832082483,
+                "imag": 1.0503148881222976e-13
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 6.090921848130964,
+                "q": 253,
+                "coordinate": 110,
+                "y": 131029,
+                "real": -2204.8968832082483,
+                "imag": 1.0503148881222976e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 799,
+              "negative_residual": 29377,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 8,
+              "negative_residual": 64,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 50,
+          "floor_sqrt_N": 361,
+          "raw_P2": 5987,
+          "raw_P2_by_mod3": [
+            0,
+            3011,
+            2976
+          ],
+          "eligible_P2": 5231,
+          "eligible_P2_by_mod3": [
+            0,
+            2255,
+            2976
+          ],
+          "eligible_reflection_orbits": 5060,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 735,
+          "deleted_interior_by_mod3": [
+            0,
+            735,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            768,
+            38
+          ],
+          "lost_total": 807,
+          "added_P2": 807,
+          "added_by_mod3": [
+            0,
+            770,
+            37
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 802,
+            "30": 2,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1680.0,
+          "max_match_distance": 100800,
+          "lost_log_mass": 8289.064953633879,
+          "added_log_mass": 8701.819674940354,
+          "endpoint_delta": 412.7547213064754,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.003149789543096684,
+          "U2_delta": 0.07523347428823716,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 361,
+            "characters": 39796,
+            "residue_classes": 65341,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.684641546514721,
+                "q": 11,
+                "coordinate": 10,
+                "y": 130723,
+                "real": 1695.8272987902046,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.781123075712748,
+                "q": 330,
+                "coordinate": 43,
+                "y": 130723,
+                "real": 644.7616331597505,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 5.99958616026668,
+                "q": 253,
+                "coordinate": 132,
+                "y": 130723,
+                "real": 2169.013291208339,
+                "imag": -110.64628492747426
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 5.99958616026668,
+                "q": 253,
+                "coordinate": 132,
+                "y": 130723,
+                "real": 2169.013291208339,
+                "imag": -110.64628492747426
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 792,
+              "negative_residual": 29384,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 15,
+              "negative_residual": 57,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 200,
+          "floor_sqrt_N": 361,
+          "raw_P2": 815,
+          "raw_P2_by_mod3": [
+            0,
+            415,
+            400
+          ],
+          "eligible_P2": 696,
+          "eligible_P2_by_mod3": [
+            0,
+            296,
+            400
+          ],
+          "eligible_reflection_orbits": 695,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 735,
+          "deleted_interior_by_mod3": [
+            0,
+            735,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            768,
+            38
+          ],
+          "lost_total": 807,
+          "added_P2": 695,
+          "added_by_mod3": [
+            0,
+            295,
+            400
+          ],
+          "unmatched_targets": 112,
+          "matches_by_wheel": {
+            "210": 191,
+            "30": 49,
+            "6": 92,
+            "1": 363
+          },
+          "median_match_distance": 32692.0,
+          "max_match_distance": 127612,
+          "lost_log_mass": 8289.064953633879,
+          "added_log_mass": 7967.339026657432,
+          "endpoint_delta": -321.7259269764463,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.002455135963862325,
+          "U2_delta": 0.10352816341350682,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 361,
+            "characters": 39796,
+            "residue_classes": 65341,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 13.199255261932803,
+                "q": 3,
+                "coordinate": 1,
+                "y": 130633,
+                "real": -4778.093942649442,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.8625507058365351,
+                "q": 211,
+                "coordinate": 0,
+                "y": 130187,
+                "real": 674.2382103254985,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 25.298149970584557,
+                "q": 354,
+                "coordinate": 58,
+                "y": 131003,
+                "real": -9157.86040469278,
+                "imag": 5.406950697192502e-13
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 25.298149970584557,
+                "q": 354,
+                "coordinate": 58,
+                "y": 131003,
+                "real": -9157.86040469278,
+                "imag": 5.406950697192502e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 679,
+              "negative_residual": 29497,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 16,
+              "negative_residual": 56,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 131070,
+      "ordered_true_pairs": 4334,
+      "true_pair_log_weight": 496231.62313364225,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 362,
+        "delta": -335.0731461528189,
+        "over_GRH": 0.40616387729657216
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 2167,
+          "1": 7916,
+          "2": 2167
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 7372,
+          "0": 16032,
+          "1": 6241,
+          "3": 536
+        },
+        "square_coefficient": {
+          "-3": 6,
+          "-2": 54,
+          "1": 12
+        },
+        "distinct_P2_violations": 14149,
+        "distinct_P2_tested": 30181,
+        "prime_square_tests": 72,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 126043,
+          "p": 241,
+          "r": 523,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 205.99519931422938
+        }
+      },
+      "models": [
+        {
+          "floor_z": 19,
+          "floor_sqrt_N": 362,
+          "raw_P2": 9642,
+          "raw_P2_by_mod3": [
+            0,
+            4844,
+            4798
+          ],
+          "eligible_P2": 6259,
+          "eligible_P2_by_mod3": [
+            0,
+            3123,
+            3136
+          ],
+          "eligible_reflection_orbits": 4897,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 2149,
+          "deleted_interior_by_mod3": [
+            0,
+            1054,
+            1095
+          ],
+          "all_lost_by_mod3": [
+            1,
+            1087,
+            1133
+          ],
+          "lost_total": 2221,
+          "added_P2": 2221,
+          "added_by_mod3": [
+            0,
+            1089,
+            1132
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 2217,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 630.0,
+          "max_match_distance": 29400,
+          "lost_log_mass": 23486.104788713994,
+          "added_log_mass": 23866.506680998464,
+          "endpoint_delta": 380.4018922844698,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.0029022804019567692,
+          "U2_delta": 0.13891087823734521,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 14.361956908633031,
+                "q": 22,
+                "coordinate": 5,
+                "y": 130861,
+                "real": 5199.544136228558,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.7269090900192126,
+                "q": 198,
+                "coordinate": 49,
+                "y": 129343,
+                "real": 987.239013404565,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 17.22288457596989,
+                "q": 187,
+                "coordinate": 96,
+                "y": 130763,
+                "real": -5202.323128254523,
+                "imag": 3437.2712535232154
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 17.22288457596989,
+                "q": 187,
+                "coordinate": 96,
+                "y": 130763,
+                "real": -5202.323128254523,
+                "imag": 3437.2712535232154
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 2207,
+              "negative_residual": 27974,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 14,
+              "negative_residual": 58,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 50,
+          "floor_sqrt_N": 362,
+          "raw_P2": 5989,
+          "raw_P2_by_mod3": [
+            0,
+            3011,
+            2978
+          ],
+          "eligible_P2": 3911,
+          "eligible_P2_by_mod3": [
+            0,
+            1959,
+            1952
+          ],
+          "eligible_reflection_orbits": 3397,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 2149,
+          "deleted_interior_by_mod3": [
+            0,
+            1054,
+            1095
+          ],
+          "all_lost_by_mod3": [
+            1,
+            1087,
+            1133
+          ],
+          "lost_total": 2221,
+          "added_P2": 2221,
+          "added_by_mod3": [
+            0,
+            1089,
+            1132
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 2192,
+            "30": 26,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1680.0,
+          "max_match_distance": 119490,
+          "lost_log_mass": 23486.104788713994,
+          "added_log_mass": 24275.473738438955,
+          "endpoint_delta": 789.3689497249616,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.006022499044212745,
+          "U2_delta": 0.1350066435046241,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 13.718593251946894,
+                "q": 11,
+                "coordinate": 5,
+                "y": 130861,
+                "real": 4966.623389434355,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 2.5329948973845107,
+                "q": 198,
+                "coordinate": 137,
+                "y": 128243,
+                "real": 917.0351122468344,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 15.715470753595172,
+                "q": 187,
+                "coordinate": 64,
+                "y": 131069,
+                "real": -4714.615924203001,
+                "imag": -3184.8930532519876
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 15.715470753595172,
+                "q": 187,
+                "coordinate": 64,
+                "y": 131069,
+                "real": -4714.615924203001,
+                "imag": -3184.8930532519876
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 2194,
+              "negative_residual": 27987,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 27,
+              "negative_residual": 45,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 200,
+          "floor_sqrt_N": 362,
+          "raw_P2": 815,
+          "raw_P2_by_mod3": [
+            0,
+            415,
+            400
+          ],
+          "eligible_P2": 539,
+          "eligible_P2_by_mod3": [
+            0,
+            281,
+            258
+          ],
+          "eligible_reflection_orbits": 533,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 2149,
+          "deleted_interior_by_mod3": [
+            0,
+            1054,
+            1095
+          ],
+          "all_lost_by_mod3": [
+            1,
+            1087,
+            1133
+          ],
+          "lost_total": 2221,
+          "added_P2": 533,
+          "added_by_mod3": [
+            0,
+            279,
+            254
+          ],
+          "unmatched_targets": 1688,
+          "matches_by_wheel": {
+            "210": 405,
+            "30": 128,
+            "6": 0,
+            "1": 0
+          },
+          "median_match_distance": 26250.0,
+          "max_match_distance": 120210,
+          "lost_log_mass": 23486.104788713994,
+          "added_log_mass": 6108.635168204981,
+          "endpoint_delta": -17377.469620509015,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.1325815947242619,
+          "U2_delta": 0.17328597218189454,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 48.2921927382104,
+                "q": 1,
+                "coordinate": 0,
+                "y": 130681,
+                "real": -17483.50793523448,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.7734347188742186,
+                "q": 210,
+                "coordinate": 167,
+                "y": 129527,
+                "real": -642.0470519559749,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 49.69675450248774,
+                "q": 257,
+                "coordinate": 0,
+                "y": 130681,
+                "real": -17992.00973146457,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 49.69675450248774,
+                "q": 257,
+                "coordinate": 0,
+                "y": 130681,
+                "real": -17992.00973146457,
+                "imag": 0.0
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 509,
+              "negative_residual": 29672,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 24,
+              "negative_residual": 48,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "N": 131072,
+      "ordered_true_pairs": 1498,
+      "true_pair_log_weight": 171398.45219359692,
+      "prime_diagonal": false,
+      "q1_at_floor_sqrt_N": {
+        "y": 362,
+        "delta": -335.0731461528189,
+        "over_GRH": 0.40616387729657216
+      },
+      "wave1_selberg_exact": {
+        "ordered_model_pairs": 0,
+        "prime_multipliers": {
+          "0": 749,
+          "1": 10753,
+          "2": 749
+        },
+        "distinct_P2_multiplier_minus_one": {
+          "-1": 2033,
+          "0": 24595,
+          "1": 3427,
+          "3": 126
+        },
+        "square_coefficient": {
+          "-3": 1,
+          "-2": 66,
+          "1": 5
+        },
+        "distinct_P2_violations": 5586,
+        "distinct_P2_tested": 30181,
+        "prime_square_tests": 72,
+        "theta_baseline_distinct_P2_violations": 0,
+        "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+        "largest_abs_distinct_P2_witness": {
+          "m": 100531,
+          "p": 229,
+          "r": 439,
+          "c_p": 2,
+          "c_r": 2,
+          "coefficient_of_log_p_log_r": 6,
+          "residual": 198.3688700486365
+        }
+      },
+      "models": [
+        {
+          "floor_z": 19,
+          "floor_sqrt_N": 362,
+          "raw_P2": 9642,
+          "raw_P2_by_mod3": [
+            0,
+            4844,
+            4798
+          ],
+          "eligible_P2": 8440,
+          "eligible_P2_by_mod3": [
+            0,
+            3642,
+            4798
+          ],
+          "eligible_reflection_orbits": 7954,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 743,
+          "deleted_interior_by_mod3": [
+            0,
+            743,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            776,
+            38
+          ],
+          "lost_total": 815,
+          "added_P2": 815,
+          "added_by_mod3": [
+            0,
+            777,
+            38
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 811,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 630.0,
+          "max_match_distance": 12810,
+          "lost_log_mass": 8373.37206513212,
+          "added_log_mass": 8614.700744935173,
+          "endpoint_delta": 241.3286798030531,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.001841191709923183,
+          "U2_delta": 0.07648955583054824,
+          "alpha": "1/4",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.974048479416091,
+                "q": 11,
+                "coordinate": 7,
+                "y": 130159,
+                "real": 1800.7979057898258,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.8744368537492706,
+                "q": 330,
+                "coordinate": 73,
+                "y": 128773,
+                "real": 678.6186292183481,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 6.493000826985204,
+                "q": 231,
+                "coordinate": 9,
+                "y": 130723,
+                "real": -486.2668682445285,
+                "imag": 2299.8732162856472
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 6.493000826985204,
+                "q": 231,
+                "coordinate": 9,
+                "y": 130723,
+                "real": -486.2668682445285,
+                "imag": 2299.8732162856472
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 801,
+              "negative_residual": 29380,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 14,
+              "negative_residual": 58,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 50,
+          "floor_sqrt_N": 362,
+          "raw_P2": 5989,
+          "raw_P2_by_mod3": [
+            0,
+            3011,
+            2978
+          ],
+          "eligible_P2": 5242,
+          "eligible_P2_by_mod3": [
+            0,
+            2264,
+            2978
+          ],
+          "eligible_reflection_orbits": 5059,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 743,
+          "deleted_interior_by_mod3": [
+            0,
+            743,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            776,
+            38
+          ],
+          "lost_total": 815,
+          "added_P2": 815,
+          "added_by_mod3": [
+            0,
+            777,
+            38
+          ],
+          "unmatched_targets": 0,
+          "matches_by_wheel": {
+            "210": 811,
+            "30": 1,
+            "6": 1,
+            "1": 2
+          },
+          "median_match_distance": 1680.0,
+          "max_match_distance": 106470,
+          "lost_log_mass": 8373.37206513212,
+          "added_log_mass": 8768.080436930426,
+          "endpoint_delta": 394.70837179830596,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.003011385893236581,
+          "U2_delta": 0.07559511154989759,
+          "alpha": "1/3",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 4.459730189589615,
+                "q": 33,
+                "coordinate": 7,
+                "y": 129433,
+                "real": 1614.594795172446,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.7083389379976488,
+                "q": 330,
+                "coordinate": 73,
+                "y": 129433,
+                "real": 618.4847603830592,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 5.997051435673407,
+                "q": 231,
+                "coordinate": 61,
+                "y": 130723,
+                "real": -393.3152155224581,
+                "imag": -2135.2420448515077
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 5.997051435673407,
+                "q": 231,
+                "coordinate": 61,
+                "y": 130723,
+                "real": -393.3152155224581,
+                "imag": -2135.2420448515077
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 802,
+              "negative_residual": 29379,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 13,
+              "negative_residual": 59,
+              "zero_residual": 0
+            }
+          }
+        },
+        {
+          "floor_z": 200,
+          "floor_sqrt_N": 362,
+          "raw_P2": 815,
+          "raw_P2_by_mod3": [
+            0,
+            415,
+            400
+          ],
+          "eligible_P2": 707,
+          "eligible_P2_by_mod3": [
+            0,
+            307,
+            400
+          ],
+          "eligible_reflection_orbits": 707,
+          "lost_small_primes": 72,
+          "deleted_interior_pair_primes": 743,
+          "deleted_interior_by_mod3": [
+            0,
+            743,
+            0
+          ],
+          "all_lost_by_mod3": [
+            1,
+            776,
+            38
+          ],
+          "lost_total": 815,
+          "added_P2": 707,
+          "added_by_mod3": [
+            0,
+            307,
+            400
+          ],
+          "unmatched_targets": 108,
+          "matches_by_wheel": {
+            "210": 196,
+            "30": 56,
+            "6": 92,
+            "1": 363
+          },
+          "median_match_distance": 34552.0,
+          "max_match_distance": 129174,
+          "lost_log_mass": 8373.37206513212,
+          "added_log_mass": 8105.2553453583005,
+          "endpoint_delta": -268.11671977381957,
+          "ordered_model_pairs": 0,
+          "U1_delta": 0.002045568235579078,
+          "U2_delta": 0.10278262123151227,
+          "alpha": "0.45",
+          "discrepancy": {
+            "max_modulus": 362,
+            "characters": 39976,
+            "residue_classes": 65703,
+            "AP": {
+              "over_sqrt_N": {
+                "value": 13.049668726745209,
+                "q": 3,
+                "coordinate": 1,
+                "y": 130699,
+                "real": -4724.484735446813,
+                "imag": 0.0
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 1.7681421450235966,
+                "q": 211,
+                "coordinate": 0,
+                "y": 130187,
+                "real": 640.1358340341316,
+                "imag": 0.0
+              }
+            },
+            "character": {
+              "over_sqrt_N": {
+                "value": 25.1471787475431,
+                "q": 354,
+                "coordinate": 58,
+                "y": 131003,
+                "real": -9104.251197490155,
+                "imag": 5.406950697192502e-13
+              },
+              "over_GRH": {
+                "value": 0.4088902636766309,
+                "q": 1,
+                "coordinate": 0,
+                "y": 359,
+                "real": -335.07314615281894,
+                "imag": 0.0
+              },
+              "near_sqrt_N": {
+                "value": 25.1471787475431,
+                "q": 354,
+                "coordinate": 58,
+                "y": 131003,
+                "real": -9104.251197490155,
+                "imag": 5.406950697192502e-13
+              }
+            }
+          },
+          "selberg_P2_exact": {
+            "direct_divisor_crosscheck_max_abs_error": 7.105427357601002e-14,
+            "distinct": {
+              "positive_residual": 687,
+              "negative_residual": 29494,
+              "zero_residual": 0
+            },
+            "square": {
+              "positive_residual": 20,
+              "negative_residual": 52,
+              "zero_residual": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

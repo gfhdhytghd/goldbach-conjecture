@@ -1,0 +1,6 @@
+name = "RigidityAndVariational"
+version = "0.1.0"
+defaultTargets = ["RigidityAndVariational"]
+
+[[lean_lib]]
+name = "RigidityAndVariational"

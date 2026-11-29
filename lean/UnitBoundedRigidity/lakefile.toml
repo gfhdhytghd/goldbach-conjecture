@@ -1,0 +1,6 @@
+name = "UnitBoundedRigidity"
+version = "0.1.0"
+defaultTargets = ["UnitBoundedRigidity"]
+
+[[lean_lib]]
+name = "UnitBoundedRigidity"

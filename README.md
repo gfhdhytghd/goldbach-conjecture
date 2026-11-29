@@ -1,5 +1,97 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<p align="center">
+  <img src="assets/icon.svg" width="72" height="72" alt="Goldbach Conjecture Frontier">
+</p>
 
-# Math
+<h1 align="center">Goldbach's Conjecture — Frontier Analytic, Sieve & Lean 4 Formalization</h1>
 
-Created in [T3 Code](https://t3.codes).
+<p align="center">
+  <strong>双体制哥德巴赫猜想前沿研究与零 <code>sorry</code> Lean 4.36.0 形式化证明仓库</strong><br>
+  <em>Regime I: Conditional on RH + Dirichlet GRH · Regime II: Unconditional (RH-Free)</em>
+</p>
+
+---
+
+## Overview / 项目概览
+
+本仓库汇集了对**二元哥德巴赫猜想**（每个偶数 $N \ge 4$ 可表为两素数之和 $N = p_1 + p_2$）在**广义黎曼猜想（Dirichlet GRH）体制**与**完全无条件体制**下的系统性解析数论、筛法对偶、真素数刚性反例与 **Lean 4.36.0 纯内核形式化证明**。
+
+所有形式化包均在 **Lean 4.36.0（零外部依赖，仅 `Std`/`Init`）** 下构建，并满足最高可信度审计标准：
+- **`0` `sorry`、`0` `admit`、`0` 自定义 `axiom`、`0` `native_decide`**；
+- 每个包均配备自动公理审计模块 `VerifyAxioms.lean`（所有公开定理仅依赖 Lean 标准内核公理 `[propext, Classical.choice, Quot.sound]`）；
+- 全部模块均通过独立内核重放校验器 `lake env leanchecker --fresh` 复核。
+
+---
+
+## Key Mathematical Results / 核心数学成果
+
+### 1. 显式 GRH 定理与世界纪录推进（Regime I: Under Dirichlet GRH）
+
+| 问题与定理 | 先前文献基准 | 本仓库推进结果 | 论文级推导与证书 | Lean 4 形式化包 |
+|---|---|---|---|---|
+| **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
+| **中心短区间例外集上界** $E(X; H)$（$|p_i - n| \le H$） | 仅渐近 $O(X^{3/2}(\log X)^3 / H)$，无显式常数 | **$E(X; H) \le \frac{243}{10}\,\frac{X^{3/2}(\log X)^3}{H}$**（$\forall X\ge 4\times 10^{18},\;\sqrt{X}\log^3 X \le H \le X/4$，块内平均约数尾项 $(7+10\log T)\tau(2n)/T$ 零损失吸收） | [SHORT_INTERVAL_GRH.md](lean/ShortIntervalGoldbach/SHORT_INTERVAL_GRH.md) · [optimize_short.py](lean/ShortIntervalGoldbach/optimize_short.py) | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/)（30 条定理） |
+| **显式 GRH 陈氏定理**（$N = p + P_2$）充分阈值 | Bordignon–Starichkova (2024)：$\log\log N \ge 14$（约 $5.22\times 10^5$ 位十进制数） | **$\log N \ge 50{,}000$**（即 **$\log\log N \ge 10.82$**，约 $2.17\times 10^4$ 位十进制数），Bonferroni 截断预筛正余量 $> 1.47\times 10^{-4}$ | [THEOREMS.md](tracks/wave3_chen_further_push/THEOREMS.md) · [push_chen.py](tracks/wave3_chen_further_push/push_chen.py) | [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/)（28 条定理） |
+| **Linnik–Goldbach 定理**（$N = p_1 + p_2 + \sum_{i=1}^r 2^{\nu_i}$） | GRH 下 $r=7$（Pintz–Ruzsa / Platt–Trudgian）；Li–Liu (2026) $r=5$ | **Lean 4 完整证明 $r=6$ 归约定理**；给出带符号联合小弧五幂判据比值 **$< 0.983669 < 1$**；**发现并修正 Platt–Trudgian (2014, p. 55) 常数误差**（原文 $C_2 R_0 = 1.2784421041$ 严格小于正项部分和，真实区间 $[1.27851366,\,1.27884126]$） | [THEOREMS.md](tracks/wave4_linnik_goldbach_push/THEOREMS.md) · [linnik_push.py](tracks/wave4_linnik_goldbach_push/linnik_push.py) | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/)（15 条定理） |
+
+### 2. 无条件结构刚性、障碍反例与变分/谱理论（Regime II: Unconditional）
+
+1. **真素数支撑 Rademacher 对偶湮灭反例（定理 6）与 1-有界刚性相变（定理 G1c）**：
+   - 在**严格真素数支撑**上构造非负权 $0 \le F_N \le 2\vartheta_0$，使目标偶数处卷积恒为零 $(F_N * F_N)(N) = 0$，但同时在**全体模数 $q\ge 1$ 算术级数、全体 Dirichlet 特征和**上服从亚 GRH 误差界，并在**任意有限阶 Gowers $U^s$ 范数**下与素数不可区分（解释了为何单凭 GRH 平方根误差黑箱 + Green–Tao 转移原理无法直接推出二元哥德巴赫）。
+   - 反过来，**定理 G1c** 无条件证明反例中的因子 $2$ 不可压缩：一旦恢复自然素数上界 $0 \le F(n) \le \log n$ 并检验 $\le \sqrt{N}$ 的非本原特征，Selberg $\Lambda^2$ 上界筛强制 $0 \le R_{\mathbb{P}}(N) - R_{F_{\mathbb{P}}}(N) \ll \frac{\mathfrak{S}(N)N}{\log\log N}$（见 [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/)，84 条定理）。
+2. **二维耦合 Maynard–Tao 变分极限与 Selberg 乘法对称唯一性**：
+   - 严格证明二维耦合二次筛变分泛函的连续上确界 $\sup M_2(F) = \frac{1}{1 - W_L(1/e)} = 1.385933275998194\dots$（GRH 下双素数指标上限 $0.346483 < 1$），并在 Lean 4 中完成 12 次多项式 **91 维有理 $L D L^{\mathsf T}$ 核证书**、Type-II 双线性增广 Schur 补判据及 Selberg 对称唯一性的无条件证明（见 [`lean/RigidityAndVariational`](lean/RigidityAndVariational/)，104 条定理）。
+3. **无次弧平滑 $\delta$-展开、混合项 $Z_1(q)$ 无条件消去与 Gauss–Kloosterman 对偶**：
+   - 建立 $Q=\sqrt{N}$ 处无次弧平滑 $\delta$-展开与导子互反律 $1+|\gamma| \lesssim 1+\sqrt{N}/q$；利用 Ford 除数重分配**无条件证明**单零点混合项 $|\sum_{q\le\sqrt{N}} Z_1(q)| \ll N(\log N)^{-\delta}$（$\delta < \delta_0 = 0.0860713\dots$），将二元哥德巴赫精确压缩至双零点对偶项 $\sum Z_2(q)$；
+   - 在 [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/)（219 条定理）中构造特征零具体分圆相位环，无条件形式化证明 Vaughan 恒等式、Kluyver–Ramanujan 公式、三 Gauss 和坍缩 `(F4)/(F13)/(F14)`（含 $N=512,d=1,\ell=3 \implies -1/4$ 内核符号验证）以及 Kloosterman 非单位提升 `(M5)` 与完成公式；
+   - 在 [Track M](tracks/wave3_kloosterman_gl2_attack/THEOREMS.md) 中消去临界模数块 $q\sim\sqrt{N}$ 上的两项 Vaughan Type-I 贡献至 $O_A(N^{-A})$，并结合 $GL(2)$ Kuznetsov 迹公式排除小参数 Kim–Sarnak 损失。
+4. **Harman 向量筛线性规划对偶证书**：
+   - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（[THEOREMS.md](tracks/wave2_harman_lp_duality/THEOREMS.md)）。
+
+---
+
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（499 Public Theorems）
+
+每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
+
+| Lean 4 包路径 | 公开定理数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
+|---|---:|---|---|
+| [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
+| [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
+| [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
+| [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/) | **30** | 块覆盖聚合、块内约数和 `block_divisor_mass`、显式中心短区间上界 `short_goldbach_explicit`（$\frac{243}{10}X^{3/2}L^3/H$） | `0 / 0 / 0` |
+| [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/) | **28** | Bonferroni 乘积余项界与反例、预筛误差转移、有理中点求积、`chen_theorem_above_threshold`（覆盖 $\log\log N \ge 10.82$） | `0 / 0 / 0` |
+| [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
+| [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
+| **合计（Waves 1–4 已归档 7 包）** | **499** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+
+### One-Command Verification / 一键编译与独立内核复核
+
+安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
+
+```bash
+for pkg in GaussKloostermanDuality RigidityAndVariational UnitBoundedRigidity ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH LinnikGoldbach; do
+  echo "=== Verifying $pkg ==="
+  (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
+done
+```
+
+---
+
+## Repository Structure / 目录结构
+
+- [`RESEARCH_CHARTER.md`](RESEARCH_CHARTER.md) — 双体制研究宪章与科学审计准则
+- [`synthesis/MASTER_SYNTHESIS.md`](synthesis/MASTER_SYNTHESIS.md) — 跨战线总报告与核心数学判词
+- [`synthesis/frontier_charts.html`](synthesis/frontier_charts.html) — 前沿结果可视化对比图表
+- [`lean/`](lean/) — 自包含零 `sorry` Lean 4.36.0 形式化证明包
+- [`tracks/`](tracks/) — 各专题完整数学推导（`THEOREMS.md`）、可复现实验/证书生成脚本（`*.py`）与机器校验输出（`results.json`）：
+  - [`tracks/analytic_rh_circle/`](tracks/analytic_rh_circle/) — 圆法 Parseval 稀疏性障碍、扩展主弧能量与短区间 Goldbach
+  - [`tracks/sieve_parity_chen/`](tracks/sieve_parity_chen/) — 局部欧拉密度修正奇偶反例、陈氏换筛与 Linnik–Goldbach
+  - [`tracks/zero_explicit_bridge/`](tracks/zero_explicit_bridge/) — 真素数支撑 Rademacher 对偶反例（定理 6）与双零点协方差
+  - [`tracks/frontier_attack/`](tracks/frontier_attack/) — 无次弧平滑 $\delta$-展开、导子互反律与二维 Maynard–Tao 变分筛
+  - [`tracks/wave2_spectral_large_sieve/`](tracks/wave2_spectral_large_sieve/) — $Z_1(q)$ 无条件消去、大筛法 $Z_2(q)$ 压缩与精确 Kloosterman 和生成
+  - [`tracks/wave2_true_prime_rigidity/`](tracks/wave2_true_prime_rigidity/) — 1-有界粗糙度相变（定理 G1c）与 Selberg 对称唯一性
+  - [`tracks/wave2_explicit_grh_bounds/`](tracks/wave2_explicit_grh_bounds/) — 显式 GRH 例外集初版界与 Bonferroni 陈氏预筛框架
+  - [`tracks/wave2_harman_lp_duality/`](tracks/wave2_harman_lp_duality/) — Harman 筛线性规划对偶证书（$0.735778$）与窄窗口双线性临界分析
+  - [`tracks/wave3_chen_further_push/`](tracks/wave3_chen_further_push/) — 显式 GRH 陈氏定理推进至 $\log N \ge 50{,}000$（$\log\log N \ge 10.82$）
+  - [`tracks/wave3_kloosterman_gl2_attack/`](tracks/wave3_kloosterman_gl2_attack/) — $GL(2)$ Kuznetsov 谱分析与临界模数块 Type-I 消去
+  - [`tracks/wave4_linnik_goldbach_push/`](tracks/wave4_linnik_goldbach_push/) — Linnik–Goldbach 六幂/五幂证书与 $C_2 R_0$ 文献常数修正
