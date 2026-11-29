@@ -1,0 +1,9 @@
+name = "GrandKuznetsovGoldbach1Plus1"
+version = "0.1.0"
+defaultTargets = ["GrandKuznetsovGoldbach1Plus1"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "GrandKuznetsovGoldbach1Plus1"

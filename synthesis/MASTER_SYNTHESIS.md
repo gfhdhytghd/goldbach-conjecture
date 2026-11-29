@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**36 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 4,232 条源码声明**
+**当前归档规模**：**37 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 4,515 条源码声明**
 
 ---
 
@@ -22,7 +22,8 @@
    - 结合高水平无条件谱大筛与低水平先行分离，在**普通 $\zeta$-RH** 下先证明低频切片 $P \le N^{1/256}$ 达 $O_\varepsilon(N^{231/256+\varepsilon})$（[Track AB1](../tracks/wave8_1plus1_lowfreq_kuznetsov_rh/THEOREMS.md) · [`LowFreqKuznetsovRH1Plus1`](../lean/LowFreqKuznetsovRH1Plus1/)），再通过驻相后几何重求和在**仅假设普通 $\zeta$-RH** 下将 Maaß 脊逐点幂次节省一举扩展至 **$P = |s|du/D \le N^{1/8 - \eta}$**（$p < v/2$），同时证明临界顶块与高速脊在目标区间 RMS 意义下于 Dirichlet GRH 下坍缩至 $O_\varepsilon(Y^{3/4+\varepsilon})$（单位边无条件达 $O_\varepsilon(Y^{1/2+\varepsilon})$；[Track AC1](../tracks/wave9_1plus1_maass_ridge_extension/THEOREMS.md) · [`MaassRidgeExtension1Plus1`](../lean/MaassRidgeExtension1Plus1/)）。
 3. **临界边加性对偶剥离与奇异级数极点转移（消除未中心化素数模范数障碍）**：
    - 在 [Track AD2](../tracks/wave10_1plus1_topedge_duality/THEOREMS.md)（[`TopEdgeAdditiveDuality1Plus1`](../lean/TopEdgeAdditiveDuality1Plus1/)，326 条声明）中发现顶块素数模 $q\mid u$ 处未中心化左端平方范数下界 $\gg N^2/\log N$，同时无条件消去小公因子区 $s=0$ 零频至 $O(N\exp(-c\mathcal{L}(N)))$（$\zeta$-RH 下 $O_\varepsilon(N^{453/512+\varepsilon})$）及 $v'$ 的全部高次素数幂贡献至 $O_\varepsilon(N^{1+\varepsilon}V^{-1/4})$；
-   - 在 [Track AE3](../tracks/wave11_1plus1_centered_tail_cancellation/THEOREMS.md)（[`CenteredTailCancellation1Plus1`](../lean/CenteredTailCancellation1Plus1/)，347 条声明）中无条件消去临界块直接 Type-I 至 $O_A(N^{-A})$，将奇异级数极点 $M_q = \frac{\mu(q)}{\varphi(q)}NJ$ 转移至大公因子尾项 $F_q - M_q$：**在普通 $\zeta$-RH 下证明临界素数模中心尾项逐点达 $O_\varepsilon(N^{1-v/2+\varepsilon}) = O_\varepsilon(N^{113/128+\varepsilon})$**（无条件对任意 $B>2$ 达 $O_B(N/\log^B N) = o(N/\log^2 N)$）；在合数模 $q=kp$ 上证否 $k>U$ 非零主项猜想（$N=24576,q=143$ 处精确为 $0$，全支无条件 $O_\varepsilon(N^\varepsilon)$），发现 $G < k \le U$ 处 $r=1$ 异常项与 $g=k,r=p$ 补全零频 $s=0$ 主项**精确反号抵消**，并在 Dirichlet GRH 下将全部中心大公因子尾项压降至 **$O_\varepsilon(N^{1-v/4+\varepsilon}) = O_\varepsilon(N^{241/256+\varepsilon})$**。
+   - 在 [Track AE3](../tracks/wave11_1plus1_centered_tail_cancellation/THEOREMS.md)（[`CenteredTailCancellation1Plus1`](../lean/CenteredTailCancellation1Plus1/)，347 条声明）中无条件消去临界块直接 Type-I 至 $O_A(N^{-A})$，将奇异级数极点 $M_q = \frac{\mu(q)}{\varphi(q)}NJ$ 转移至大公因子尾项 $F_q - M_q$：**在普通 $\zeta$-RH 下证明临界素数模中心尾项逐点达 $O_\varepsilon(N^{1-v/2+\varepsilon}) = O_\varepsilon(N^{113/128+\varepsilon})$**（无条件对任意 $B>2$ 达 $O_B(N/\log^B N) = o(N/\log^2 N)$）；在合数模 $q=kp$ 上证否 $k>U$ 非零主项猜想（$N=24576,q=143$ 处精确为 $0$，全支无条件 $O_\varepsilon(N^\varepsilon)$），发现 $G < k \le U$ 处 $r=1$ 异常项与 $g=k,r=p$ 补全零频 $s=0$ 主项**精确反号抵消**，并在 Dirichlet GRH 下将全部中心大公因子尾项压降至 **$O_\varepsilon(N^{1-v/4+\varepsilon}) = O_\varepsilon(N^{241/256+\varepsilon})$**；
+   - 在 [Track AF2](../tracks/wave12_1plus1_grand_kuznetsov_reduction/THEOREMS.md)（[`GrandKuznetsovGoldbach1Plus1`](../lean/GrandKuznetsovGoldbach1Plus1/)，283 条声明 / 1,120 条内核审计声明）中通过精确重组 $2\psi_q m_q + (1-\psi_q)m_q = m_q + \psi_q m_q$ **闭合右端极点修正与小模数拼接**，完成十二行分解账本（幂次行联合节省锐上确界 $29/1280$，同时定出展开高层带 $177/128$ 上包络），在 Dirichlet GRH 下将全体充分大偶数的 `1+1` 强哥德巴赫猜想归约为**单一高速驻相谱和下界 $R_{\mathrm{all}}(N) \ge -(1-\kappa)\mathfrak{S}(N)I_w N$**（违反该下界的偶数至多 $O_{w,\varepsilon}((1-\kappa)^{-2}Y^{1/2+\varepsilon})$ 个）。
 
 ---
 
@@ -70,13 +71,14 @@
 
 ---
 
-## 二、 已归档 36 个零 `sorry` Lean 4.36.0 形式化包总表（4,232 Source Declarations）
+## 二、 已归档 37 个零 `sorry` Lean 4.36.0 形式化包总表（4,515 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
 | 1 | [`BuchstabCenteredShort1Plus1`](../lean/BuchstabCenteredShort1Plus1/) | **380** | Wave 10 `AD4` | 统一四步 Buchstab 下筛权、8,113 叶/9,834 弧见证、无条件中心 $\theta>17/30$ 真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 2 | [`CenteredTailCancellation1Plus1`](../lean/CenteredTailCancellation1Plus1/) | **347** | Wave 11 `AE3` | 光滑除数指示、素数模折叠分解、极点转移双恒等式与中心尾项全偶数 `1+1` 定理 | `0 / 0 / 0` |
 | 3 | [`TopEdgeAdditiveDuality1Plus1`](../lean/TopEdgeAdditiveDuality1Plus1/) | **326** | Wave 10 `AD2` | 素数模未中心化下界反例、长素因子水平约束 $gk\mid a$、零频/素数幂剥离与双路径 `1+1` 定理 | `0 / 0 / 0` |
+| 4 | [`GrandKuznetsovGoldbach1Plus1`](../lean/GrandKuznetsovGoldbach1Plus1/) | **283** | Wave 12 `AF2` | 小/临界模数非对称极点拼接闭合、十二行分解账本、线性规划锐上确界 $29/1280$ 与单一驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | 4 | [`KuznetsovKloosterman1Plus1`](../lean/KuznetsovKloosterman1Plus1/) | **265** | Wave 7 `AA1` | DFI 临界核正支纯化、保符号跨模数最小公倍数补全与单相位 `1+1` 形式化桥 | `0 / 0 / 0` |
 | 5 | [`MaassRidgeExtension1Plus1`](../lean/MaassRidgeExtension1Plus1/) | **250** | Wave 9 `AC1` | 驻相后 Maaß 脊扩展至 $P\le N^{1/8-\eta}$、有限目标 Bessel 均方根坍缩与余脊 `1+1` 桥 | `0 / 0 / 0` |
 | 6 | [`LowFreqKuznetsovRH1Plus1`](../lean/LowFreqKuznetsovRH1Plus1/) | **227** | Wave 8 `AB1` | 同时互素 Möbius 掩码、$\zeta$-RH 低频幂次节省（$\kappa=25/256$）与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
@@ -110,4 +112,4 @@
 | 34 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 35 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 36 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **36 个独立 Lake 包** | **4,232** | **Waves 1–11** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **37 个独立 Lake 包** | **4,515** | **Waves 1–12** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
