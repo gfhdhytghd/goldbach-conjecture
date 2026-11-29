@@ -54,17 +54,19 @@
    - 在 [Track Z2](tracks/wave6_1plus1_transference_obstruction/THEOREMS.md) 与 [`lean/TransferenceThreshold1Plus1`](lean/TransferenceThreshold1Plus1/)（73 条声明）中构造反射对径反例族（去中点精确半密度 $1/2$、满足一切 $p>2$ 傅里叶限制估计但二元表示恒为零；含中点且前 $W$ 阶原特征傅里叶系数归零时极小值精确为 $(1-\frac{1}{2W})^2$），并证明逐点混合卷积超半阈值定理 $(f*f)(N) \ge 2(f*\nu)(N) - (\nu*\nu)(N)$ 与真素数 `1+1` 转移充分判据。
 4. **Harman 向量筛线性规划对偶证书与窄窗口双线性临界指数**：
    - 利用线性规划对偶证书与 Runbo Li 的十条向量筛输入，无条件证明陈氏表示下界常数 $\liminf_{2\mid N} D_{1,2}(N)/K_N \ge 0.7357783007$（有理证书 $7357783/10000000$）；
-   - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）。
+   - 对 $\vartheta_I = 1/2$ 下的窄窗口 $[a, 1/2]$ Type-II 双线性判据，通过分片对偶价格 + 四因子保素数搬运将临界相变点严格夹在 **$\frac{119}{262} \le a_* \le \frac{58}{127}$**（即 $[0.45419847,\,0.45669291]$，区间宽度缩小 **92.46%**）；并在 [`lean/HarmanSieveLP`](lean/HarmanSieveLP/)（16 条定理）中完成有限弱对偶、双向联合奇偶见证 $J_{\lambda\kappa}$ 与陈氏常数证书的形式化证明（[THEOREMS.md](tracks/wave3_critical_bilinear_threshold/THEOREMS.md)）；
+   - 在 [Track Y3](tracks/wave5_1plus1_bilinear_phase_diagram/THEOREMS.md) 与 [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/)（179 条声明）中完成十格双线性相图与真素数 `1+1` 算术归约，**推翻“一维与二维双线性破奇偶阈值普遍等价”的猜想**：证明在 $\vartheta_I = 4/7$、窗口 $[29/100, 31/100]$ 处一维极小值为 $0$，而双向条件耦合二维 `1+1` 极小值严格为正 $\frac{54439}{102400} > 0$，并给出十格模型下等价成立的充要条件。
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（16 包 · 1,188 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（17 包 · 1,367 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
+| [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
 | [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
 | [`lean/ShortGap1Plus1RH`](lean/ShortGap1Plus1RH/) | **133** | 素数矩配对方差不等式、56 格对称有理网格证书、$x=2$ 最优性下界与 `every_short_interval_contains_1plus1_goldbach_of_moments`（$C_* = 2/(\ln 2)^2$） | `0 / 0 / 0` |
 | [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/) | **113** | Kloosterman 重组 `(Y1)`、有限弥散与移位相关恒等式 `(Y6)`、素数幂剥离与 `typeII_kloosterman_bound_implies_strong_goldbach_1plus1` | `0 / 0 / 0` |
@@ -80,14 +82,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 16 包）** | **1,188** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 17 包）** | **1,367** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GaussKloostermanDuality RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH TransferenceThreshold1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 RigidityAndVariational UnitBoundedRigidity MixedTermFordGRH TransferenceThreshold1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -117,6 +119,7 @@ done
   - [`tracks/wave5_z1_ford_grh_push/`](tracks/wave5_z1_ford_grh_push/) — 单零点混合项 $Z_1(q)$ 的 Ford 连续鞍点最优性与无条件上界
   - [`tracks/wave5_1plus1_dispersion_deligne/`](tracks/wave5_1plus1_dispersion_deligne/) — 1+1 Kloosterman 重组、BFI 弥散与穿孔射影直线 Weil/Deligne 界
   - [`tracks/wave5_1plus1_short_gap_rh/`](tracks/wave5_1plus1_short_gap_rh/) — RH 下全范围 1+1 短间隙最优常数 $C_* = 2/(\ln 2)^2$
+  - [`tracks/wave5_1plus1_bilinear_phase_diagram/`](tracks/wave5_1plus1_bilinear_phase_diagram/) — 十格双线性相图、一维与二维破奇偶阈值严格分离与真素数 1+1 归约
   - [`tracks/wave5_1plus1_zero_correlations/`](tracks/wave5_1plus1_zero_correlations/) — 跨特征零点对相关与显式 $(\log Y)^{10}$ 真素数 1+1 例外集
   - [`tracks/wave5_1plus1_ramanujan_circle/`](tracks/wave5_1plus1_ramanujan_circle/) — 分圆环离散圆法恒等式与 Ramanujan–Fourier 真素数 1+1 判据
   - [`tracks/wave6_1plus1_goldston_majorant/`](tracks/wave6_1plus1_goldston_majorant/) — Goldston–Pintz 截断除数逼近、一维截断抵消与真素数 1+1 逐点等价判据
