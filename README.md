@@ -15,7 +15,7 @@
 
 本仓库汇集了对**二元哥德巴赫猜想**（每个偶数 $N \ge 4$ 可表为两素数之和 $N = p_1 + p_2$）在**广义黎曼猜想（Dirichlet GRH）体制**与**完全无条件体制**下的系统性解析数论、筛法对偶、真素数刚性反例与 **Lean 4.36.0 纯内核形式化证明**。
 
-所有形式化包均在 **Lean 4.36.0（零外部依赖，仅 `Std`/`Init`）** 下构建，并满足最高可信度审计标准：
+所有形式化包均在 **Lean 4.36.0（仅依赖 `Std`/`Init`，个别包绑定同版本 `Mathlib v4.36.0`）** 下构建，并满足最高可信度审计标准：
 - **`0` `sorry`、`0` `admit`、`0` 自定义 `axiom`、`0` `native_decide`**；
 - 每个包均配备自动公理审计模块 `VerifyAxioms.lean`（所有公开定理仅依赖 Lean 标准内核公理 `[propext, Classical.choice, Quot.sound]`）；
 - 全部模块均通过独立内核重放校验器 `lake env leanchecker --fresh` 复核。
@@ -41,7 +41,7 @@
    - 在**严格真素数支撑**上构造非负权 $0 \le F_N \le 2\vartheta_0$，使目标偶数处卷积恒为零 $(F_N * F_N)(N) = 0$，但同时在**全体模数 $q\ge 1$ 算术级数、全体 Dirichlet 特征和**上服从亚 GRH 误差界，并在**任意有限阶 Gowers $U^s$ 范数**下与素数不可区分（解释了为何单凭 GRH 平方根误差黑箱 + Green–Tao 转移原理无法直接推出二元哥德巴赫）。
    - **定理 G1c** 无条件证明反例中的因子 $2$ 不可压缩：一旦恢复自然素数上界 $0 \le F(n) \le \log n$ 并检验 $\le \sqrt{N}$ 的非本原特征，Selberg $\Lambda^2$ 上界筛强制 $0 \le R_{\mathbb{P}}(N) - R_{F_{\mathbb{P}}}(N) \ll \frac{\mathfrak{S}(N)N}{\log\log N}$（见 [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/)，84 条定理）。
    - **奇 Kronecker–Jacobi 乘法对径模型（Track AA3）**：对 $N = 2D$（$D \equiv 3 \pmod 4$ 无平方因子奇数，含素数中点与 $D = 3r$ 合数中点），由真实 $GL(1)$ 特征构造真素数支撑模型 $F_D = (\chi_{0,D} + \chi_D)\Lambda$，严格证明 $(F_D * F_D)(2D) \equiv 0$、混合卷积 $(\Lambda * (\chi_D\Lambda))(2D) \equiv 0$；在 GRH 下其对全部 $q \le \sqrt{N}$ 服从完全相同的逐模上界 $|Z_2^F(q)| \ll \sqrt{N}\log^2 N$ 且 $\sum_{q\le\sqrt{N}} Z_1^F(q) = o(N)$，但纯双零点项跨模数相干累加出负主项 $-\mathfrak{S}(N)I_w N$——严格证明跨模数平方根抵消必须依赖 **1-有界性**或**低导子 $d_\chi \le \sqrt{N}$ 谱纯度**（见 [THEOREMS.md](tracks/wave7_1plus1_kronecker_antipodal/THEOREMS.md) 与 [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/)，76 条声明 / 283 条内核审计定理）。
-   - **Siegel 零点下的逐点 `1+1` 强哥德巴赫定理与精确消去同余类（Track AC2）**：完整刻画任意基本判别式 $D$（$r=|D|$）下异常平方奇异级数比 $K(N;\chi) = -1$ 的充要同余条件 $r^*\mid N,\;u\mid N,\;\delta + e_3 + N/u \equiv 1 \pmod 2$（发现偶特征在 $D=28,N=14$ 与 $D=21,N=14$ 处亦消去主项、奇特征在 $D=-20,N=10$ 处反而加倍主项的精确现象，证明偶特征覆盖全区间当且仅当 $\gcd(r,6)=1$），并结合 Matomäki–Merikoski 定理 1.4 证明 $[r^{200}, r^{300}]$ 内消去类之外**每个偶数逐点满足** $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$（见 [THEOREMS.md](tracks/wave9_1plus1_siegel_zero_goldbach/THEOREMS.md) 与 [`lean/SiegelZeroGoldbach1Plus1`](lean/SiegelZeroGoldbach1Plus1/)，80 条声明 / 510 条内核审计定理）。
+   - **Siegel 零点下的逐点 `1+1` 强哥德巴赫定理与精确消去同余类（Track AC2 & Track AD1）**：完整刻画任意基本判别式 $D$（$r=|D|$）下异常平方奇异级数比 $K(N;\chi) = -1$ 的充要同余条件 $r^*\mid N,\;u\mid N,\;\delta + e_3 + N/u \equiv 1 \pmod 2$（发现偶特征在 $D=28,N=14$ 与 $D=21,N=14$ 处亦消去主项、奇特征在 $D=-20,N=10$ 处反而加倍主项的精确现象，证明偶特征覆盖全区间当且仅当 $\gcd(r,6)=1$）；在 [Track AD1](tracks/wave10_1plus1_universal_siegel_window/THEOREMS.md) 与 [`lean/UniversalSiegelWindow1Plus1`](lean/UniversalSiegelWindow1Plus1/)（82 条声明 / 177 条内核审计定理）中将逐点下界 $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$ 从固定幂窗口扩展至**指数发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$**（固定筛参数后正性更延伸至 $r^{\varepsilon_* H}$），并在消去类 `(1)` 上证明立方根粗糙代换 $(\chi*\log)$ 的**精确分裂素因子重数公式 $= 1 + \text{合数端点数}$**（剔除平方与零权对后，重数 $=1$ 当且仅当两端皆为真素数；参见 [`lean/SiegelZeroGoldbach1Plus1`](lean/SiegelZeroGoldbach1Plus1/)，80 条声明 / 510 条内核审计定理）。
 2. **二维耦合 Maynard–Tao 变分极限与 Selberg 乘法对称唯一性**：
    - 严格证明二维耦合二次筛变分泛函的连续上确界 $\sup M_2(F) = \frac{1}{1 - W_L(1/e)} = 1.385933275998194\dots$（GRH 下双素数指标上限 $0.346483 < 1$），并在 Lean 4 中完成 12 次多项式 **91 维有理 $L D L^{\mathsf T}$ 核证书**、Type-II 双线性增广 Schur 补判据及 Selberg 对称唯一性的无条件证明（见 [`lean/RigidityAndVariational`](lean/RigidityAndVariational/)，104 条定理）。
 3. **无次弧平滑 $\delta$-展开、混合项 $Z_1(q)$ 无条件消去与 Gauss–Kloosterman 对偶**：
@@ -71,9 +71,9 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（29 包 · 2,838 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（30 包 · 2,920 Source Declarations）
 
-每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
+每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
@@ -91,6 +91,7 @@
 | [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/) | **86** | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 均匀余量、有效三分支二分与无条件幂次节省 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{45347/45348}$ | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
 | [`lean/AsymmetricHarmanShort1Plus1`](lean/AsymmetricHarmanShort1Plus1/) | **82** | 非对称筛权传递与对称平方反例、局部化非对称 Bessel–Parseval 界、Baker–Harman 六子积越界障碍证书与 $\theta > 7/55$ 无条件短区间真素数 `1+1` 定理 | `0 / 0 / 0` |
+| [`lean/UniversalSiegelWindow1Plus1`](lean/UniversalSiegelWindow1Plus1/) | **82** | 发散 Siegel 窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$ 逐点真素数 `1+1` 定理、消去类分裂素因子重数公式 `parity_lock_multiplicity` 与全窗口条件提取定理 | `0 / 0 / 0` |
 | [`lean/SiegelZeroGoldbach1Plus1`](lean/SiegelZeroGoldbach1Plus1/) | **80** | 带符号奇异级数完整消去同余判据（含 $D=28,-20$ 反例）、$\gcd(r,6)=1$ 全区间覆盖充要定理与 Siegel 零点下逐点 `1+1` 强哥德巴赫定理 | `0 / 0 / 0` |
 | [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/) | **77** | 光滑/粗糙唯一分解、除数重排 `F7` 与居中 Ramanujan 恒等式 `F5`、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $0.0860713<\delta_0<0.0860714$ | `0 / 0 / 0` |
 | [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/) | **76** | 乘法对径特征逆刚性定理与模 14 反例、奇 Jacobi 模型零二元卷积与混合项归零、低导子谱下界推 `1+1` 强哥德巴赫桥 | `0 / 0 / 0` |
@@ -106,14 +107,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 29 包）** | **2,838** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 30 包）** | **2,920** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -160,3 +161,4 @@ done
   - [`tracks/wave9_1plus1_siegel_zero_goldbach/`](tracks/wave9_1plus1_siegel_zero_goldbach/) — Siegel 零点下逐点 1+1 强哥德巴赫定理与完整消去同余判据
   - [`tracks/wave9_1plus1_character_quotient_exceptional/`](tracks/wave9_1plus1_character_quotient_exceptional/) — 无条件有效 1+1 例外集推进至 $X^{16/17+\varepsilon}$（$0.942$）、Li 证明有效化审计与角色商正交性
   - [`tracks/wave9_1plus1_asymmetric_harman_short/`](tracks/wave9_1plus1_asymmetric_harman_short/) — 非对称 Harman 下筛耦合推进无条件短区间 1+1 至 $\theta > 7/55$ 与中心 $4/7$ 子积障碍
+  - [`tracks/wave10_1plus1_universal_siegel_window/`](tracks/wave10_1plus1_universal_siegel_window/) — 发散 Siegel 窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$ 逐点 1+1 定理与消去类分裂素因子重数二分
