@@ -1,0 +1,19 @@
+import TruncatedGoldston1Plus1.PowerBound
+
+open TruncatedGoldston1Plus1
+#print axioms truncated_decomposition_identity
+#print axioms majorant_lower_bound_1plus1
+#print axioms endpointError_nonneg
+#print axioms endpointError_zero_of_global
+#print axioms majorant_coefficient_identity
+#print axioms kappa_four_coefficient
+#print axioms kappa_two_minus_kappa_pos
+#print axioms moebius_divisor_sum
+#print axioms mangoldt_at_power
+#print axioms properPower_not_prime
+#print axioms exact_power_stripping
+#print axioms powerMass_cap
+#print axioms exact_residual_iff
+#print axioms goldston_residual_implies_strong_goldbach_1plus1
+#print axioms truncated_goldston_cap_implies_strong_goldbach_1plus1
+#print axioms sub_two_majorant_implies_strong_goldbach_1plus1
