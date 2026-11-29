@@ -1,0 +1,325 @@
+{
+  "Gauss_coefficients": {
+    "free_factor_log_sum_upper": "3/2",
+    "local_prime_power_tests": 108,
+    "sum_abs_over_singular_upper": 16
+  },
+  "curves": {
+    "Chen_Gupta_Li_fixed_modulus": {
+      "direct_family_sum_extra_D_exponent_at_three_quarters": "11/26",
+      "range_from_two_terms": "q <= T^12"
+    },
+    "corrected_classical_pieces": [
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -3,
+          "inf": "3/5",
+          "maximizer": "1/2",
+          "sup": "1"
+        },
+        "A": {
+          "derivative_numerator": 3,
+          "inf": "2",
+          "maximizer": "3/4",
+          "sup": "12/5"
+        },
+        "interval": [
+          "1/2",
+          "3/4"
+        ],
+        "piece": "left"
+      },
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -6,
+          "inf": "0",
+          "maximizer": "3/4",
+          "sup": "3/5"
+        },
+        "A": {
+          "derivative_numerator": -9,
+          "inf": "3/2",
+          "maximizer": "3/4",
+          "sup": "12/5"
+        },
+        "interval": [
+          "3/4",
+          "1"
+        ],
+        "piece": "right"
+      }
+    ],
+    "family_input": "Huxley (1.1) uses uniform 12/5 plus an additive epsilon. Jutila (1.8) uses 2+epsilon.",
+    "four_fifths": {
+      "left": "5/2",
+      "requested_lhs": 15,
+      "requested_rhs": "72/5",
+      "right": "15/7"
+    },
+    "proposed_split_left": {
+      "(1-sigma)*A": {
+        "derivative_numerator": -3,
+        "inf": "1/2",
+        "maximizer": "1/2",
+        "sup": "1"
+      },
+      "A": {
+        "derivative_numerator": 3,
+        "inf": "2",
+        "maximizer": "4/5",
+        "sup": "5/2"
+      },
+      "interval": [
+        "1/2",
+        "4/5"
+      ],
+      "piece": "left"
+    },
+    "zone_III_lower_endpoint": "open; weighted supremum here is a limit from the right",
+    "zone_II_Jutila_alone": {
+      "(1-sigma)*A": {
+        "derivative_numerator": -2,
+        "inf": "1/5",
+        "maximizer": "4/5",
+        "sup": "2/5"
+      },
+      "A": {
+        "derivative_numerator": 0,
+        "inf": "2",
+        "maximizer": "9/10",
+        "sup": "2"
+      },
+      "interval": [
+        "4/5",
+        "9/10"
+      ],
+      "piece": "2 before epsilon"
+    },
+    "zone_arithmetic": [
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -3,
+          "inf": "3/5",
+          "maximizer": "1/2",
+          "sup": "1"
+        },
+        "A": {
+          "derivative_numerator": 3,
+          "inf": "2",
+          "maximizer": "3/4",
+          "sup": "12/5"
+        },
+        "interval": [
+          "1/2",
+          "3/4"
+        ],
+        "piece": "I-a: corrected classical curve"
+      },
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -6,
+          "inf": "3/7",
+          "maximizer": "3/4",
+          "sup": "3/5"
+        },
+        "A": {
+          "derivative_numerator": -9,
+          "inf": "15/7",
+          "maximizer": "3/4",
+          "sup": "12/5"
+        },
+        "interval": [
+          "3/4",
+          "4/5"
+        ],
+        "piece": "I-b: corrected classical curve, left-hand limit at 4/5"
+      },
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -2,
+          "inf": "1/3",
+          "maximizer": "4/5",
+          "sup": "2/5"
+        },
+        "A": {
+          "derivative_numerator": 0,
+          "inf": "2",
+          "maximizer": "5/6",
+          "sup": "2"
+        },
+        "interval": [
+          "4/5",
+          "5/6"
+        ],
+        "piece": "II-a: min(right,2), limiting arithmetic"
+      },
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -6,
+          "inf": "3/17",
+          "maximizer": "5/6",
+          "sup": "1/3"
+        },
+        "A": {
+          "derivative_numerator": -9,
+          "inf": "30/17",
+          "maximizer": "5/6",
+          "sup": "2"
+        },
+        "interval": [
+          "5/6",
+          "9/10"
+        ],
+        "piece": "II-b: min(right,2), limiting arithmetic"
+      },
+      {
+        "(1-sigma)*A": {
+          "derivative_numerator": -2,
+          "inf": "0",
+          "maximizer": "9/10",
+          "sup": "1/5"
+        },
+        "A": {
+          "derivative_numerator": 0,
+          "inf": "2",
+          "maximizer": "1",
+          "sup": "2"
+        },
+        "interval": [
+          "9/10",
+          "1"
+        ],
+        "piece": "III: Jutila limiting coefficient only"
+      }
+    ]
+  },
+  "definition": "even n >= 4 with no sum of two genuine primes",
+  "geometry": {
+    "Page_splits": 1617,
+    "Vaughan_denominators": 1617,
+    "dyadic_loss_at_edge": "O(log P) is not absorbed for (1-sigma)*log P bounded",
+    "interior_bulk_decay_example": {
+      "Page_gap_loss_at_eta_w_over_2": "1/20",
+      "decay": "1/100",
+      "sigma": "3/4",
+      "w": "1/5"
+    },
+    "padded_box_log_X": "max(w+v,2*w+s)",
+    "padded_conductor_cases": 2499,
+    "physical_frequency_cases": 5364,
+    "raw_frequency": "d*F <= P2, F=X*abs(alpha-a/q)",
+    "sharp_cutoff_MV_effective": "T=P^6 (Lemma 4.3)",
+    "sigma_grid": 2499,
+    "single_mass_test": {
+      "target": "1/16777216",
+      "u_log_P": 1,
+      "weight_lower": "1/243"
+    }
+  },
+  "joint_box": {
+    "P": "X^(1/5275)/16",
+    "Taylor_degree": 10,
+    "a": "1/20",
+    "density_exponent_in_joint_box": 198,
+    "e_17_20_lower": "2339/1000",
+    "e_4_5_upper": "1113/500",
+    "e_enclosure": [
+      "67957/25000",
+      "271829/100000"
+    ],
+    "joint_Q": "X^(1/5275)",
+    "least_integer_B_for_this_test": 5275,
+    "predecessor_fails": true,
+    "prefactor": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "regular_over_pole_g_max": "587203785/68719476736",
+    "residual_over_g_max": "35/4194304"
+  },
+  "outcomes": {
+    "explicit_joint_box_proof": {
+      "Siegel_before_epsilon": "5274/5275",
+      "Siegel_concrete": "5275/5276",
+      "Siegel_schedule": {
+        "count_saving": 15825,
+        "exponent": "5275/5276",
+        "loss": 1,
+        "minor_energy_saving": 15827,
+        "period": 83492700,
+        "split": 15826,
+        "w": "1/5275",
+        "width": 15828
+      },
+      "effective_before_epsilon": "10549/10550",
+      "effective_concrete": "10550/10551",
+      "effective_schedule": {
+        "count_saving": 31651,
+        "exponent": "333918049/333949700",
+        "loss": 15828,
+        "minor_energy_saving": 63307,
+        "period": 333949700,
+        "split": 31654,
+        "w": "1/5275",
+        "width": 63308
+      }
+    },
+    "external_unconditional_ineffective": {
+      "Lu_JNT_2010": "879/1000",
+      "Pintz_Theorem_1": "18/25",
+      "Pintz_implies_without_epsilon": "19/24"
+    },
+    "primary_source_parameters": {
+      "Chen_Pan_1979": {
+        "primary_zero_height": "x^(lambda+epsilon)/d",
+        "saving": "113/10000",
+        "secondary_zero_height_power": "2261/25000",
+        "width": "2261/100000"
+      },
+      "Li_2000": {
+        "ordinary_margin_lower": "13313299/1000000000",
+        "width": "431/5000"
+      }
+    },
+    "wide_from_three_zone_inputs": {
+      "Page_endpoint_before_epsilon": "43/48",
+      "Siegel_endpoint_before_epsilon": "19/24",
+      "analytic_inputs_established": false,
+      "concrete_Page": {
+        "count_saving": 161,
+        "exponent": "1439/1600",
+        "loss": 83,
+        "minor_energy_saving": 327,
+        "period": 1600,
+        "split": 164,
+        "w": "41/200",
+        "width": 328
+      },
+      "concrete_Siegel": {
+        "count_saving": 325,
+        "exponent": "51/64",
+        "loss": 1,
+        "minor_energy_saving": 327,
+        "period": 1600,
+        "split": 326,
+        "w": "41/200",
+        "width": 328
+      },
+      "relaxed_width_sup": "5/24",
+      "unconditional_Siegel_wide_bound_from_this_method": null,
+      "unconditional_effective_wide_bound_from_this_method": null
+    }
+  },
+  "stripping": {
+    "double_power_witness": [
+      4,
+      4
+    ],
+    "equal_prime_witness": [
+      2,
+      2
+    ],
+    "even_test_range": [
+      4,
+      128
+    ],
+    "status": "finite algebra only"
+  }
+}

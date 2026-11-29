@@ -1,0 +1,88 @@
+import Std
+import Init.Grind.Ordered.Field
+
+namespace TwoZoneZeroDensity1Plus1
+open Std Lean.Grind
+attribute [local instance] Semiring.natCast
+
+def Prime (p : Nat) : Prop := 2 ≤ p ∧ ∀ d : Nat, d ∣ p → d = 1 ∨ d = p
+
+def ProperPrimePower (m : Nat) : Prop := ∃ p k : Nat, Prime p ∧ 2 ≤ k ∧ m = p^k
+
+def Goldbach (n : Nat) : Prop := ∃ p q, Prime p ∧ Prime q ∧ n = p + q
+
+def isPrime (p : Nat) : Bool :=
+  decide (2 ≤ p) && (List.range' 2 (p-2)).all (fun d => decide (¬d ∣ p))
+
+@[simp] theorem isPrime_iff (p : Nat) : isPrime p = true ↔ Prime p := by
+  simp only [isPrime, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true]
+  constructor
+  · rintro ⟨hp,test⟩
+    refine ⟨hp, fun d hd => ?_⟩
+    have pos := Nat.pos_of_dvd_of_pos hd (by omega)
+    have le := Nat.le_of_dvd (by omega) hd
+    by_cases core : 2 ≤ d ∧ d < p
+    · exact False.elim (test d (List.mem_range'_1.mpr ⟨core.1, by omega⟩) hd)
+    · omega
+  · rintro ⟨hp,prime⟩
+    refine ⟨hp, fun d hm hd => ?_⟩
+    have bounds := List.mem_range'_1.mp hm
+    have := prime d hd
+    omega
+
+def hasPrimePair (n : Nat) := (List.range (n+1)).any (fun p => isPrime p && isPrime (n-p))
+
+@[simp] theorem hasPrimePair_iff (n : Nat) : hasPrimePair n = true ↔ Goldbach n := by
+  simp only [hasPrimePair, List.any_eq_true, List.mem_range, Bool.and_eq_true, isPrime_iff]
+  constructor
+  · rintro ⟨p,hp,prime,other⟩
+    exact ⟨p,n-p,prime,other,by omega⟩
+  · rintro ⟨p,q,hp,hq,eqn⟩
+    exact ⟨p,by omega,hp,(by omega : n-p = q) ▸ hq⟩
+
+def exceptional (n : Nat) : Bool := decide (4 ≤ n ∧ n % 2 = 0) && !hasPrimePair n
+
+@[simp] theorem exceptional_iff (n : Nat) :
+    exceptional n = true ↔ 4 ≤ n ∧ n % 2 = 0 ∧ ¬Goldbach n := by
+  simp [exceptional, ← hasPrimePair_iff, and_assoc]
+
+variable {R : Type} [Field R] [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+def total {ι : Type} (xs : List ι) (f : ι → R) := (xs.map f).sum
+
+theorem sq_mono {a b : R} (ha : 0 ≤ a) (hab : a ≤ b) : a^2 ≤ b^2 := by
+  have := OrderedRing.mul_nonneg (a := b-a) (b := b+a) (by grind) (by grind)
+  grind
+
+def convolution (n : Nat) (f : Nat → R) : R :=
+  total (List.range (n+1)) fun p => f p * f (n-p)
+
+noncomputable def powerMass (n : Nat) (f : Nat → R) : R := by
+  classical
+  exact total (List.range (n+1)) fun p =>
+    if ProperPrimePower p ∨ ProperPrimePower (n-p) then f p * f (n-p) else 0
+
+omit [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] in
+/-- For a missing representation every nonzero summand has a proper prime power. -/
+theorem convolution_eq_powerMass {n : Nat} {f : Nat → R}
+    (support : ∀ m, f m ≠ 0 → Prime m ∨ ProperPrimePower m) (missing : ¬Goldbach n) :
+    convolution n f = powerMass n f := by
+  classical
+  unfold convolution powerMass total
+  apply congrArg List.sum
+  apply List.map_congr_left
+  intro p hp
+  simp only [List.mem_range] at hp
+  by_cases h : ProperPrimePower p ∨ ProperPrimePower (n-p)
+  · simp [h]
+  · simp [h]
+    by_cases h₁ : f p = 0
+    · simp [h₁, Semiring.zero_mul]
+    by_cases h₂ : f (n-p) = 0
+    · simp [h₂, Semiring.mul_zero]
+    have hl := support p h₁
+    have hr := support (n-p) h₂
+    exact False.elim (missing ⟨p, n-p, hl.resolve_right (fun h' => h (.inl h')),
+      hr.resolve_right (fun h' => h (.inr h')), by omega⟩)
+
+end TwoZoneZeroDensity1Plus1
