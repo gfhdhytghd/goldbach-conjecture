@@ -1,0 +1,1596 @@
+{
+  "by_discriminant": [
+    {
+      "D": -199,
+      "cases": {
+        "attenuated": 994,
+        "cancellation": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -199,
+      "target_residues": 199
+    },
+    {
+      "D": -195,
+      "cases": {
+        "attenuated": 984,
+        "cancellation": 5,
+        "doubling": 10
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 10
+      },
+      "gauss_square": -195,
+      "target_residues": 195
+    },
+    {
+      "D": -191,
+      "cases": {
+        "attenuated": 994,
+        "cancellation": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -191,
+      "target_residues": 191
+    },
+    {
+      "D": -187,
+      "cases": {
+        "attenuated": 994,
+        "cancellation": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -187,
+      "target_residues": 187
+    },
+    {
+      "D": -184,
+      "cases": {
+        "attenuated": 479,
+        "cancellation": 10,
+        "doubling": 11,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 11
+      },
+      "gauss_square": -184,
+      "target_residues": 92
+    },
+    {
+      "D": -183,
+      "cases": {
+        "attenuated": 983,
+        "cancellation": 5,
+        "doubling": 11
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 11
+      },
+      "gauss_square": -183,
+      "target_residues": 183
+    },
+    {
+      "D": -179,
+      "cases": {
+        "attenuated": 994,
+        "cancellation": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -179,
+      "target_residues": 179
+    },
+    {
+      "D": -168,
+      "cases": {
+        "attenuated": 429,
+        "cancellation": 35,
+        "doubling": 36,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 36
+      },
+      "gauss_square": -168,
+      "target_residues": 84
+    },
+    {
+      "D": -167,
+      "cases": {
+        "attenuated": 994,
+        "cancellation": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -167,
+      "target_residues": 167
+    },
+    {
+      "D": -164,
+      "cases": {
+        "attenuated": 975,
+        "cancellation": 12,
+        "doubling": 12
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 12
+      },
+      "gauss_square": -164,
+      "target_residues": 82
+    },
+    {
+      "D": -163,
+      "cases": {
+        "attenuated": 993,
+        "cancellation": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -163,
+      "target_residues": 163
+    },
+    {
+      "D": -159,
+      "cases": {
+        "attenuated": 981,
+        "cancellation": 6,
+        "doubling": 12
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 12
+      },
+      "gauss_square": -159,
+      "target_residues": 159
+    },
+    {
+      "D": -155,
+      "cases": {
+        "attenuated": 993,
+        "cancellation": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -155,
+      "target_residues": 155
+    },
+    {
+      "D": -152,
+      "cases": {
+        "attenuated": 474,
+        "cancellation": 13,
+        "doubling": 13,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 13
+      },
+      "gauss_square": -152,
+      "target_residues": 76
+    },
+    {
+      "D": -151,
+      "cases": {
+        "attenuated": 993,
+        "cancellation": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -151,
+      "target_residues": 151
+    },
+    {
+      "D": -148,
+      "cases": {
+        "attenuated": 972,
+        "cancellation": 13,
+        "doubling": 14
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 14
+      },
+      "gauss_square": -148,
+      "target_residues": 74
+    },
+    {
+      "D": -143,
+      "cases": {
+        "attenuated": 993,
+        "cancellation": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -143,
+      "target_residues": 143
+    },
+    {
+      "D": -139,
+      "cases": {
+        "attenuated": 992,
+        "cancellation": 7
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -139,
+      "target_residues": 139
+    },
+    {
+      "D": -136,
+      "cases": {
+        "attenuated": 471,
+        "cancellation": 14,
+        "doubling": 15,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 15
+      },
+      "gauss_square": -136,
+      "target_residues": 68
+    },
+    {
+      "D": -132,
+      "cases": {
+        "attenuated": 909,
+        "cancellation": 45,
+        "doubling": 45
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 45
+      },
+      "gauss_square": -132,
+      "target_residues": 66
+    },
+    {
+      "D": -131,
+      "cases": {
+        "attenuated": 992,
+        "cancellation": 7
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -131,
+      "target_residues": 131
+    },
+    {
+      "D": -127,
+      "cases": {
+        "attenuated": 992,
+        "cancellation": 7
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -127,
+      "target_residues": 127
+    },
+    {
+      "D": -123,
+      "cases": {
+        "attenuated": 975,
+        "cancellation": 8,
+        "doubling": 16
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 16
+      },
+      "gauss_square": -123,
+      "target_residues": 123
+    },
+    {
+      "D": -120,
+      "cases": {
+        "attenuated": 400,
+        "cancellation": 49,
+        "doubling": 51,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 51
+      },
+      "gauss_square": -120,
+      "target_residues": 60
+    },
+    {
+      "D": -119,
+      "cases": {
+        "attenuated": 991,
+        "cancellation": 8
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -119,
+      "target_residues": 119
+    },
+    {
+      "D": -116,
+      "cases": {
+        "attenuated": 965,
+        "cancellation": 17,
+        "doubling": 17
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 17
+      },
+      "gauss_square": -116,
+      "target_residues": 58
+    },
+    {
+      "D": -115,
+      "cases": {
+        "attenuated": 991,
+        "cancellation": 8
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -115,
+      "target_residues": 115
+    },
+    {
+      "D": -111,
+      "cases": {
+        "attenuated": 972,
+        "cancellation": 9,
+        "doubling": 18
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 18
+      },
+      "gauss_square": -111,
+      "target_residues": 111
+    },
+    {
+      "D": -107,
+      "cases": {
+        "attenuated": 990,
+        "cancellation": 9
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -107,
+      "target_residues": 107
+    },
+    {
+      "D": -104,
+      "cases": {
+        "attenuated": 462,
+        "cancellation": 19,
+        "doubling": 19,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 19
+      },
+      "gauss_square": -104,
+      "target_residues": 52
+    },
+    {
+      "D": -103,
+      "cases": {
+        "attenuated": 990,
+        "cancellation": 9
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -103,
+      "target_residues": 103
+    },
+    {
+      "D": -95,
+      "cases": {
+        "attenuated": 989,
+        "cancellation": 10
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -95,
+      "target_residues": 95
+    },
+    {
+      "D": -91,
+      "cases": {
+        "attenuated": 989,
+        "cancellation": 10
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -91,
+      "target_residues": 91
+    },
+    {
+      "D": -88,
+      "cases": {
+        "attenuated": 455,
+        "cancellation": 22,
+        "doubling": 23,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 23
+      },
+      "gauss_square": -88,
+      "target_residues": 44
+    },
+    {
+      "D": -87,
+      "cases": {
+        "attenuated": 965,
+        "cancellation": 11,
+        "doubling": 23
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 23
+      },
+      "gauss_square": -87,
+      "target_residues": 87
+    },
+    {
+      "D": -84,
+      "cases": {
+        "attenuated": 857,
+        "cancellation": 70,
+        "doubling": 72
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 72
+      },
+      "gauss_square": -84,
+      "target_residues": 42
+    },
+    {
+      "D": -83,
+      "cases": {
+        "attenuated": 987,
+        "cancellation": 12
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -83,
+      "target_residues": 83
+    },
+    {
+      "D": -79,
+      "cases": {
+        "attenuated": 987,
+        "cancellation": 12
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -79,
+      "target_residues": 79
+    },
+    {
+      "D": -71,
+      "cases": {
+        "attenuated": 985,
+        "cancellation": 14
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -71,
+      "target_residues": 71
+    },
+    {
+      "D": -68,
+      "cases": {
+        "attenuated": 941,
+        "cancellation": 29,
+        "doubling": 29
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 29
+      },
+      "gauss_square": -68,
+      "target_residues": 34
+    },
+    {
+      "D": -67,
+      "cases": {
+        "attenuated": 985,
+        "cancellation": 14
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -67,
+      "target_residues": 67
+    },
+    {
+      "D": -59,
+      "cases": {
+        "attenuated": 983,
+        "cancellation": 16
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -59,
+      "target_residues": 59
+    },
+    {
+      "D": -56,
+      "cases": {
+        "attenuated": 429,
+        "cancellation": 35,
+        "doubling": 36,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 36
+      },
+      "gauss_square": -56,
+      "target_residues": 28
+    },
+    {
+      "D": -55,
+      "cases": {
+        "attenuated": 981,
+        "cancellation": 18
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -55,
+      "target_residues": 55
+    },
+    {
+      "D": -52,
+      "cases": {
+        "attenuated": 923,
+        "cancellation": 38,
+        "doubling": 38
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 38
+      },
+      "gauss_square": -52,
+      "target_residues": 26
+    },
+    {
+      "D": -51,
+      "cases": {
+        "attenuated": 941,
+        "cancellation": 19,
+        "doubling": 39
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 39
+      },
+      "gauss_square": -51,
+      "target_residues": 51
+    },
+    {
+      "D": -47,
+      "cases": {
+        "attenuated": 978,
+        "cancellation": 21
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -47,
+      "target_residues": 47
+    },
+    {
+      "D": -43,
+      "cases": {
+        "attenuated": 976,
+        "cancellation": 23
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -43,
+      "target_residues": 43
+    },
+    {
+      "D": -40,
+      "cases": {
+        "attenuated": 400,
+        "cancellation": 50,
+        "doubling": 50,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 50
+      },
+      "gauss_square": -40,
+      "target_residues": 20
+    },
+    {
+      "D": -39,
+      "cases": {
+        "attenuated": 923,
+        "cancellation": 25,
+        "doubling": 51
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 51
+      },
+      "gauss_square": -39,
+      "target_residues": 39
+    },
+    {
+      "D": -35,
+      "cases": {
+        "attenuated": 971,
+        "cancellation": 28
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -35,
+      "target_residues": 35
+    },
+    {
+      "D": -31,
+      "cases": {
+        "attenuated": 967,
+        "cancellation": 32
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -31,
+      "target_residues": 31
+    },
+    {
+      "D": -24,
+      "cases": {
+        "cancellation": 250,
+        "doubling": 250,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 250
+      },
+      "gauss_square": -24,
+      "target_residues": 12
+    },
+    {
+      "D": -23,
+      "cases": {
+        "attenuated": 956,
+        "cancellation": 43
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -23,
+      "target_residues": 23
+    },
+    {
+      "D": -20,
+      "cases": {
+        "attenuated": 799,
+        "cancellation": 100,
+        "doubling": 100
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 100
+      },
+      "gauss_square": -20,
+      "target_residues": 10
+    },
+    {
+      "D": -19,
+      "cases": {
+        "attenuated": 947,
+        "cancellation": 52
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -19,
+      "target_residues": 19
+    },
+    {
+      "D": -15,
+      "cases": {
+        "attenuated": 799,
+        "cancellation": 66,
+        "doubling": 134
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 134
+      },
+      "gauss_square": -15,
+      "target_residues": 15
+    },
+    {
+      "D": -11,
+      "cases": {
+        "attenuated": 909,
+        "cancellation": 90
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -11,
+      "target_residues": 11
+    },
+    {
+      "D": -8,
+      "cases": {
+        "cancellation": 250,
+        "doubling": 250,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 250
+      },
+      "gauss_square": -8,
+      "target_residues": 4
+    },
+    {
+      "D": -7,
+      "cases": {
+        "attenuated": 857,
+        "cancellation": 142
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": -7,
+      "target_residues": 7
+    },
+    {
+      "D": -4,
+      "cases": {
+        "cancellation": 500,
+        "doubling": 499
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 499
+      },
+      "gauss_square": -4,
+      "target_residues": 2
+    },
+    {
+      "D": -3,
+      "cases": {
+        "cancellation": 333,
+        "doubling": 666
+      },
+      "errors_in_proposed_locus": {
+        "false_cancellation": 666
+      },
+      "gauss_square": -3,
+      "target_residues": 3
+    },
+    {
+      "D": 1,
+      "cases": {
+        "doubling": 999
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 1,
+      "target_residues": 1
+    },
+    {
+      "D": 5,
+      "cases": {
+        "attenuated": 799,
+        "doubling": 200
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 5,
+      "target_residues": 5
+    },
+    {
+      "D": 8,
+      "cases": {
+        "cancellation": 250,
+        "doubling": 250,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 250
+      },
+      "gauss_square": 8,
+      "target_residues": 4
+    },
+    {
+      "D": 12,
+      "cases": {
+        "cancellation": 501,
+        "doubling": 498
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 501
+      },
+      "gauss_square": 12,
+      "target_residues": 6
+    },
+    {
+      "D": 13,
+      "cases": {
+        "attenuated": 923,
+        "doubling": 76
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 13,
+      "target_residues": 13
+    },
+    {
+      "D": 17,
+      "cases": {
+        "attenuated": 941,
+        "doubling": 58
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 17,
+      "target_residues": 17
+    },
+    {
+      "D": 21,
+      "cases": {
+        "attenuated": 857,
+        "cancellation": 95,
+        "doubling": 47
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 95
+      },
+      "gauss_square": 21,
+      "target_residues": 21
+    },
+    {
+      "D": 24,
+      "cases": {
+        "cancellation": 250,
+        "doubling": 250,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 250
+      },
+      "gauss_square": 24,
+      "target_residues": 12
+    },
+    {
+      "D": 28,
+      "cases": {
+        "attenuated": 857,
+        "cancellation": 71,
+        "doubling": 71
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 71
+      },
+      "gauss_square": 28,
+      "target_residues": 14
+    },
+    {
+      "D": 29,
+      "cases": {
+        "attenuated": 965,
+        "doubling": 34
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 29,
+      "target_residues": 29
+    },
+    {
+      "D": 33,
+      "cases": {
+        "attenuated": 909,
+        "cancellation": 60,
+        "doubling": 30
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 60
+      },
+      "gauss_square": 33,
+      "target_residues": 33
+    },
+    {
+      "D": 37,
+      "cases": {
+        "attenuated": 972,
+        "doubling": 27
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 37,
+      "target_residues": 37
+    },
+    {
+      "D": 40,
+      "cases": {
+        "attenuated": 400,
+        "cancellation": 50,
+        "doubling": 50,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 50
+      },
+      "gauss_square": 40,
+      "target_residues": 20
+    },
+    {
+      "D": 41,
+      "cases": {
+        "attenuated": 975,
+        "doubling": 24
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 41,
+      "target_residues": 41
+    },
+    {
+      "D": 44,
+      "cases": {
+        "attenuated": 909,
+        "cancellation": 45,
+        "doubling": 45
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 45
+      },
+      "gauss_square": 44,
+      "target_residues": 22
+    },
+    {
+      "D": 53,
+      "cases": {
+        "attenuated": 981,
+        "doubling": 18
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 53,
+      "target_residues": 53
+    },
+    {
+      "D": 56,
+      "cases": {
+        "attenuated": 429,
+        "cancellation": 36,
+        "doubling": 35,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 36
+      },
+      "gauss_square": 56,
+      "target_residues": 28
+    },
+    {
+      "D": 57,
+      "cases": {
+        "attenuated": 947,
+        "cancellation": 35,
+        "doubling": 17
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 35
+      },
+      "gauss_square": 57,
+      "target_residues": 57
+    },
+    {
+      "D": 60,
+      "cases": {
+        "attenuated": 799,
+        "cancellation": 100,
+        "doubling": 100
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 100
+      },
+      "gauss_square": 60,
+      "target_residues": 30
+    },
+    {
+      "D": 61,
+      "cases": {
+        "attenuated": 983,
+        "doubling": 16
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 61,
+      "target_residues": 61
+    },
+    {
+      "D": 65,
+      "cases": {
+        "attenuated": 984,
+        "doubling": 15
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 65,
+      "target_residues": 65
+    },
+    {
+      "D": 69,
+      "cases": {
+        "attenuated": 956,
+        "cancellation": 29,
+        "doubling": 14
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 29
+      },
+      "gauss_square": 69,
+      "target_residues": 69
+    },
+    {
+      "D": 73,
+      "cases": {
+        "attenuated": 986,
+        "doubling": 13
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 73,
+      "target_residues": 73
+    },
+    {
+      "D": 76,
+      "cases": {
+        "attenuated": 947,
+        "cancellation": 26,
+        "doubling": 26
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 26
+      },
+      "gauss_square": 76,
+      "target_residues": 38
+    },
+    {
+      "D": 77,
+      "cases": {
+        "attenuated": 987,
+        "doubling": 12
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 77,
+      "target_residues": 77
+    },
+    {
+      "D": 85,
+      "cases": {
+        "attenuated": 988,
+        "doubling": 11
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 85,
+      "target_residues": 85
+    },
+    {
+      "D": 88,
+      "cases": {
+        "attenuated": 455,
+        "cancellation": 23,
+        "doubling": 22,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 23
+      },
+      "gauss_square": 88,
+      "target_residues": 44
+    },
+    {
+      "D": 89,
+      "cases": {
+        "attenuated": 988,
+        "doubling": 11
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 89,
+      "target_residues": 89
+    },
+    {
+      "D": 92,
+      "cases": {
+        "attenuated": 956,
+        "cancellation": 22,
+        "doubling": 21
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 22
+      },
+      "gauss_square": 92,
+      "target_residues": 46
+    },
+    {
+      "D": 93,
+      "cases": {
+        "attenuated": 967,
+        "cancellation": 22,
+        "doubling": 10
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 22
+      },
+      "gauss_square": 93,
+      "target_residues": 93
+    },
+    {
+      "D": 97,
+      "cases": {
+        "attenuated": 989,
+        "doubling": 10
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 97,
+      "target_residues": 97
+    },
+    {
+      "D": 101,
+      "cases": {
+        "attenuated": 990,
+        "doubling": 9
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 101,
+      "target_residues": 101
+    },
+    {
+      "D": 104,
+      "cases": {
+        "attenuated": 462,
+        "cancellation": 19,
+        "doubling": 19,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 19
+      },
+      "gauss_square": 104,
+      "target_residues": 52
+    },
+    {
+      "D": 105,
+      "cases": {
+        "attenuated": 971,
+        "cancellation": 19,
+        "doubling": 9
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 19
+      },
+      "gauss_square": 105,
+      "target_residues": 105
+    },
+    {
+      "D": 109,
+      "cases": {
+        "attenuated": 990,
+        "doubling": 9
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 109,
+      "target_residues": 109
+    },
+    {
+      "D": 113,
+      "cases": {
+        "attenuated": 991,
+        "doubling": 8
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 113,
+      "target_residues": 113
+    },
+    {
+      "D": 120,
+      "cases": {
+        "attenuated": 400,
+        "cancellation": 51,
+        "doubling": 49,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 51
+      },
+      "gauss_square": 120,
+      "target_residues": 60
+    },
+    {
+      "D": 124,
+      "cases": {
+        "attenuated": 967,
+        "cancellation": 16,
+        "doubling": 16
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 16
+      },
+      "gauss_square": 124,
+      "target_residues": 62
+    },
+    {
+      "D": 129,
+      "cases": {
+        "attenuated": 976,
+        "cancellation": 16,
+        "doubling": 7
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 16
+      },
+      "gauss_square": 129,
+      "target_residues": 129
+    },
+    {
+      "D": 133,
+      "cases": {
+        "attenuated": 992,
+        "doubling": 7
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 133,
+      "target_residues": 133
+    },
+    {
+      "D": 136,
+      "cases": {
+        "attenuated": 471,
+        "cancellation": 15,
+        "doubling": 14,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 15
+      },
+      "gauss_square": 136,
+      "target_residues": 68
+    },
+    {
+      "D": 137,
+      "cases": {
+        "attenuated": 992,
+        "doubling": 7
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 137,
+      "target_residues": 137
+    },
+    {
+      "D": 140,
+      "cases": {
+        "attenuated": 971,
+        "cancellation": 14,
+        "doubling": 14
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 14
+      },
+      "gauss_square": 140,
+      "target_residues": 70
+    },
+    {
+      "D": 141,
+      "cases": {
+        "attenuated": 978,
+        "cancellation": 14,
+        "doubling": 7
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 14
+      },
+      "gauss_square": 141,
+      "target_residues": 141
+    },
+    {
+      "D": 145,
+      "cases": {
+        "attenuated": 993,
+        "doubling": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 145,
+      "target_residues": 145
+    },
+    {
+      "D": 149,
+      "cases": {
+        "attenuated": 993,
+        "doubling": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 149,
+      "target_residues": 149
+    },
+    {
+      "D": 152,
+      "cases": {
+        "attenuated": 474,
+        "cancellation": 13,
+        "doubling": 13,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 13
+      },
+      "gauss_square": 152,
+      "target_residues": 76
+    },
+    {
+      "D": 156,
+      "cases": {
+        "attenuated": 923,
+        "cancellation": 39,
+        "doubling": 37
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 39
+      },
+      "gauss_square": 156,
+      "target_residues": 78
+    },
+    {
+      "D": 157,
+      "cases": {
+        "attenuated": 993,
+        "doubling": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 157,
+      "target_residues": 157
+    },
+    {
+      "D": 161,
+      "cases": {
+        "attenuated": 993,
+        "doubling": 6
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 161,
+      "target_residues": 161
+    },
+    {
+      "D": 165,
+      "cases": {
+        "attenuated": 981,
+        "cancellation": 12,
+        "doubling": 6
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 12
+      },
+      "gauss_square": 165,
+      "target_residues": 165
+    },
+    {
+      "D": 168,
+      "cases": {
+        "attenuated": 429,
+        "cancellation": 36,
+        "doubling": 35,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 36
+      },
+      "gauss_square": 168,
+      "target_residues": 84
+    },
+    {
+      "D": 172,
+      "cases": {
+        "attenuated": 976,
+        "cancellation": 12,
+        "doubling": 11
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 12
+      },
+      "gauss_square": 172,
+      "target_residues": 86
+    },
+    {
+      "D": 173,
+      "cases": {
+        "attenuated": 994,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 173,
+      "target_residues": 173
+    },
+    {
+      "D": 177,
+      "cases": {
+        "attenuated": 983,
+        "cancellation": 11,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 11
+      },
+      "gauss_square": 177,
+      "target_residues": 177
+    },
+    {
+      "D": 181,
+      "cases": {
+        "attenuated": 994,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 181,
+      "target_residues": 181
+    },
+    {
+      "D": 184,
+      "cases": {
+        "attenuated": 479,
+        "cancellation": 11,
+        "doubling": 10,
+        "zero_correction": 499
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 11
+      },
+      "gauss_square": 184,
+      "target_residues": 92
+    },
+    {
+      "D": 185,
+      "cases": {
+        "attenuated": 994,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 185,
+      "target_residues": 185
+    },
+    {
+      "D": 188,
+      "cases": {
+        "attenuated": 978,
+        "cancellation": 11,
+        "doubling": 10
+      },
+      "errors_in_proposed_locus": {
+        "missed_cancellation": 11
+      },
+      "gauss_square": 188,
+      "target_residues": 94
+    },
+    {
+      "D": 193,
+      "cases": {
+        "attenuated": 994,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 193,
+      "target_residues": 193
+    },
+    {
+      "D": 197,
+      "cases": {
+        "attenuated": 994,
+        "doubling": 5
+      },
+      "errors_in_proposed_locus": {},
+      "gauss_square": 197,
+      "target_residues": 197
+    }
+  ],
+  "case_counts": {
+    "attenuated": 101355,
+    "cancellation": 4623,
+    "doubling": 5921,
+    "zero_correction": 10978
+  },
+  "discriminants": 123,
+  "domain": {
+    "includes_trivial_D_1_for_arithmetic_only": true,
+    "max_abs_D": 200,
+    "max_even_N": 2000,
+    "min_even_N": 4
+  },
+  "even_targets_each": 999,
+  "examples": [
+    {
+      "D": 28,
+      "N": 14,
+      "cancellation": true,
+      "case": "cancellation",
+      "proposed_cancellation": false,
+      "signed_ratio": "-1"
+    },
+    {
+      "D": -20,
+      "N": 10,
+      "cancellation": false,
+      "case": "doubling",
+      "proposed_cancellation": true,
+      "signed_ratio": "1"
+    },
+    {
+      "D": 21,
+      "N": 14,
+      "cancellation": true,
+      "case": "cancellation",
+      "proposed_cancellation": false,
+      "signed_ratio": "-1"
+    },
+    {
+      "D": -15,
+      "N": 10,
+      "cancellation": false,
+      "case": "doubling",
+      "proposed_cancellation": true,
+      "signed_ratio": "1"
+    },
+    {
+      "D": 40,
+      "N": 20,
+      "cancellation": true,
+      "case": "cancellation",
+      "proposed_cancellation": false,
+      "signed_ratio": "-1"
+    },
+    {
+      "D": 40,
+      "N": 10,
+      "cancellation": false,
+      "case": "zero_correction",
+      "proposed_cancellation": false,
+      "signed_ratio": "0"
+    },
+    {
+      "D": 5,
+      "N": 4,
+      "cancellation": false,
+      "case": "attenuated",
+      "proposed_cancellation": false,
+      "signed_ratio": "-1/3"
+    },
+    {
+      "D": 5,
+      "N": 10,
+      "cancellation": false,
+      "case": "doubling",
+      "proposed_cancellation": false,
+      "signed_ratio": "1"
+    },
+    {
+      "D": -7,
+      "N": 14,
+      "cancellation": true,
+      "case": "cancellation",
+      "proposed_cancellation": true,
+      "signed_ratio": "-1"
+    }
+  ],
+  "ordered_exact_rows_sha256": "1a0569acf533031bfabcd0e6f2616e7a287dad7c0353258198a156ba13b4d4a7",
+  "proposed_locus_errors_for_conductors_not_dividing_24": {
+    "false_cancellation": 895,
+    "missed_cancellation": 923
+  },
+  "rows": 122877,
+  "weighted_prime_pair_samples": [
+    {
+      "D": 5,
+      "observed_unit_ratio": "7012/3279",
+      "ordered_prime_pairs": 13117,
+      "raw_ratio": "28049/13117",
+      "targets": 200,
+      "uniform_unit_residue_mean": "2",
+      "unit_prime_pairs": 13116,
+      "unit_weight": 28048,
+      "weight": 28049
+    },
+    {
+      "D": -7,
+      "observed_unit_ratio": "0",
+      "ordered_prime_pairs": 8657,
+      "raw_ratio": "1/8657",
+      "targets": 142,
+      "uniform_unit_residue_mean": "0",
+      "unit_prime_pairs": 8656,
+      "unit_weight": 0,
+      "weight": 1
+    },
+    {
+      "D": 28,
+      "observed_unit_ratio": "1188/541",
+      "ordered_prime_pairs": 4328,
+      "raw_ratio": "1188/541",
+      "targets": 71,
+      "uniform_unit_residue_mean": "2",
+      "unit_prime_pairs": 4328,
+      "unit_weight": 9504,
+      "weight": 9504
+    },
+    {
+      "D": -20,
+      "observed_unit_ratio": "0",
+      "ordered_prime_pairs": 6584,
+      "raw_ratio": "0",
+      "targets": 100,
+      "uniform_unit_residue_mean": "0",
+      "unit_prime_pairs": 6584,
+      "unit_weight": 0,
+      "weight": 0
+    },
+    {
+      "D": 21,
+      "observed_unit_ratio": "2220/1069",
+      "ordered_prime_pairs": 4276,
+      "raw_ratio": "2220/1069",
+      "targets": 47,
+      "uniform_unit_residue_mean": "2",
+      "unit_prime_pairs": 4276,
+      "unit_weight": 8880,
+      "weight": 8880
+    },
+    {
+      "D": -15,
+      "observed_unit_ratio": "0",
+      "ordered_prime_pairs": 6450,
+      "raw_ratio": "0",
+      "targets": 66,
+      "uniform_unit_residue_mean": "0",
+      "unit_prime_pairs": 6450,
+      "unit_weight": 0,
+      "weight": 0
+    }
+  ]
+}

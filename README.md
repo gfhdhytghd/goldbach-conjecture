@@ -41,6 +41,7 @@
    - 在**严格真素数支撑**上构造非负权 $0 \le F_N \le 2\vartheta_0$，使目标偶数处卷积恒为零 $(F_N * F_N)(N) = 0$，但同时在**全体模数 $q\ge 1$ 算术级数、全体 Dirichlet 特征和**上服从亚 GRH 误差界，并在**任意有限阶 Gowers $U^s$ 范数**下与素数不可区分（解释了为何单凭 GRH 平方根误差黑箱 + Green–Tao 转移原理无法直接推出二元哥德巴赫）。
    - **定理 G1c** 无条件证明反例中的因子 $2$ 不可压缩：一旦恢复自然素数上界 $0 \le F(n) \le \log n$ 并检验 $\le \sqrt{N}$ 的非本原特征，Selberg $\Lambda^2$ 上界筛强制 $0 \le R_{\mathbb{P}}(N) - R_{F_{\mathbb{P}}}(N) \ll \frac{\mathfrak{S}(N)N}{\log\log N}$（见 [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/)，84 条定理）。
    - **奇 Kronecker–Jacobi 乘法对径模型（Track AA3）**：对 $N = 2D$（$D \equiv 3 \pmod 4$ 无平方因子奇数，含素数中点与 $D = 3r$ 合数中点），由真实 $GL(1)$ 特征构造真素数支撑模型 $F_D = (\chi_{0,D} + \chi_D)\Lambda$，严格证明 $(F_D * F_D)(2D) \equiv 0$、混合卷积 $(\Lambda * (\chi_D\Lambda))(2D) \equiv 0$；在 GRH 下其对全部 $q \le \sqrt{N}$ 服从完全相同的逐模上界 $|Z_2^F(q)| \ll \sqrt{N}\log^2 N$ 且 $\sum_{q\le\sqrt{N}} Z_1^F(q) = o(N)$，但纯双零点项跨模数相干累加出负主项 $-\mathfrak{S}(N)I_w N$——严格证明跨模数平方根抵消必须依赖 **1-有界性**或**低导子 $d_\chi \le \sqrt{N}$ 谱纯度**（见 [THEOREMS.md](tracks/wave7_1plus1_kronecker_antipodal/THEOREMS.md) 与 [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/)，76 条声明 / 283 条内核审计定理）。
+   - **Siegel 零点下的逐点 `1+1` 强哥德巴赫定理与精确消去同余类（Track AC2）**：完整刻画任意基本判别式 $D$（$r=|D|$）下异常平方奇异级数比 $K(N;\chi) = -1$ 的充要同余条件 $r^*\mid N,\;u\mid N,\;\delta + e_3 + N/u \equiv 1 \pmod 2$（发现偶特征在 $D=28,N=14$ 与 $D=21,N=14$ 处亦消去主项、奇特征在 $D=-20,N=10$ 处反而加倍主项的精确现象，证明偶特征覆盖全区间当且仅当 $\gcd(r,6)=1$），并结合 Matomäki–Merikoski 定理 1.4 证明 $[r^{200}, r^{300}]$ 内消去类之外**每个偶数逐点满足** $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$（见 [THEOREMS.md](tracks/wave9_1plus1_siegel_zero_goldbach/THEOREMS.md) 与 [`lean/SiegelZeroGoldbach1Plus1`](lean/SiegelZeroGoldbach1Plus1/)，80 条声明 / 510 条内核审计定理）。
 2. **二维耦合 Maynard–Tao 变分极限与 Selberg 乘法对称唯一性**：
    - 严格证明二维耦合二次筛变分泛函的连续上确界 $\sup M_2(F) = \frac{1}{1 - W_L(1/e)} = 1.385933275998194\dots$（GRH 下双素数指标上限 $0.346483 < 1$），并在 Lean 4 中完成 12 次多项式 **91 维有理 $L D L^{\mathsf T}$ 核证书**、Type-II 双线性增广 Schur 补判据及 Selberg 对称唯一性的无条件证明（见 [`lean/RigidityAndVariational`](lean/RigidityAndVariational/)，104 条定理）。
 3. **无次弧平滑 $\delta$-展开、混合项 $Z_1(q)$ 无条件消去与 Gauss–Kloosterman 对偶**：
@@ -52,6 +53,7 @@
    - 在 [Track Y1](tracks/wave5_1plus1_dispersion_deligne/THEOREMS.md) 与 [`lean/SpectralDispersion1Plus1`](lean/SpectralDispersion1Plus1/)（113 条声明）中完成无互素限制 Kloosterman 重组 `(Y1)`、BFI 弥散 + Poisson 完全三变量相关和 $\mathcal{K}_q$ 的精确穿孔射影直线 Weil/Deligne 界 $4p^{3/2}$ 与退化纤维分类，建立从双线性 Kloosterman 弥散判据直达 **1+1 强二元哥德巴赫猜想**的端到端形式化桥；
    - 在 [Track AA1](tracks/wave7_1plus1_kuznetsov_kloosterman/THEOREMS.md) 与 [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/)（265 条声明 / 784 条内核审计定理）中证明临界模数 $q \ge 2\eta\sqrt{N}$ 上 DFI 负支核 $h_- \equiv 0$（精确 $\beta=0$ 分离与互补因子分解 $R_w = \mathcal{L}_+ - \mathcal{C}_{\mathrm{off}}$），并通过仅对 $m$ 作保符号跨模数弥散将均衡块自配对对角指数从 $1$ 压降至 $3/4$（互素异模零频严格为零、可逆非零频率归一化幅值恒为 $1$；高水平 $b_1\ge N^\delta$ 谱大筛指数降至 $1-\delta/2$）；
    - 在 [Track AB1](tracks/wave8_1plus1_lowfreq_kuznetsov_rh/THEOREMS.md) 与 [`lean/LowFreqKuznetsovRH1Plus1`](lean/LowFreqKuznetsovRH1Plus1/)（227 条声明 / 614 条内核审计定理）中结合高水平 $b_1 \ge N^{59/256}$ 无条件谱大筛与低水平 $u$ 先行分离，在**普通 $\zeta$-RH** 下证明整个低频 Kuznetsov 切片（$g \le N^{1/256},\;|s|db/Q \le N^{1/256}$）取得显式幂次节省 **$O_\varepsilon(N^{231/256+\varepsilon})$（$\kappa = 25/256$）**；同时证明高频区 $P \gg Z$ 全纯谱快速衰减，并将全部剩余振荡精确定位到实 Maaß 驻相脊 $2|\tau_f| = y\sqrt{(2\pi P)^2 \mp Z^2}$；
+   - 在 [Track AC1](tracks/wave9_1plus1_maass_ridge_extension/THEOREMS.md) 与 [`lean/MaassRidgeExtension1Plus1`](lean/MaassRidgeExtension1Plus1/)（250 条声明 / 980 条内核审计定理）中通过驻相后精确乘法扭转分离与几何重求和，在**仅假设普通 $\zeta$-RH**（或 $\zeta$-RH + 尖点 $GL(2)$-GRH 谱侧估计，完整处理旧形式与 Eisenstein 极点余项）下将 Maaß 脊逐点幂次节省从 $N^{1/256}$ 推进至 **$P = |s|du/D \le N^{1/8 - \eta}$**（$p < v/2$）；并证明固定尺度中心临界顶块与高速脊投影在目标区间均方根（RMS）意义下于 Dirichlet GRH（或次弧四阶矩假设）下坍缩至 **$O_\varepsilon(Y^{3/4+\varepsilon})$**（单位边 $u\asymp\sqrt{Y}$ 处**无条件**达 $O_\varepsilon(Y^{1/2+\varepsilon})$）；
    - 在 [Track AA2](tracks/wave7_1plus1_montgomery_vaughan/THEOREMS.md) 与 [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/)（86 条声明 / 611 条内核审计定理）中建立**完全无条件且可有效计算**的 Montgomery–Vaughan 真素数 `1+1` 例外集幂次节省 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$（$\varpi = 1/15116,\;\eta = 1/30232,\;\delta = 1/45348$），内核验证导子整除 $24$ 的全部 7 个实本原特征在 $[1/2,1]$ 正值证书、奇异级数 $2/3$ 均匀余量（含 $8\mid r,\,n\equiv 2\pmod 4$ 处精确归零）与有效 Page–Deuring–Heilbronn 三分支聚合；
    - 在 [Track AB2](tracks/wave8_1plus1_twozone_zerodensity/THEOREMS.md) 与 [`lean/TwoZoneZeroDensity1Plus1`](lean/TwoZoneZeroDensity1Plus1/)（113 条声明 / 664 条内核审计定理）中通过导子相关高度截断将主弧宽度提升近 $3$ 倍至 $\varpi = 1/5275$，将**无条件可有效计算**的真素数 `1+1` 例外集上界推进至 **$E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{10550/10551}$**（配合 Siegel 定理为 $X^{5275/5276}$），并构造近 $1$ 零点质量反例严格证明无约束全族绝对求和在宽主弧下无法单凭密度指数突破 $O(1)$ 余量；
    - 在 [Track AB3](tracks/wave8_1plus1_guth_maynard_short/THEOREMS.md) 与 [`lean/GuthMaynardShort1Plus1`](lean/GuthMaynardShort1Plus1/)（63 条声明 / 350 条内核审计定理）中将 Guth–Maynard (2024) $30/13$ 零点密度界推广至多对数导子特征族 $q \le (\log X)^B$：**无条件**将受限加数短区间 `1+1` 渐近公式门槛从 Perelli–Pintz 的 $7/36$ 先压降至 **$17/90$**，再结合 Matomäki–Radziwiłł–Tao 局部次弧估计一举压降至 **$\theta > 68/495 = 0.13737\dots$**（中心短加数主弧门槛达 $17/30$，配合 2026 次弧界无条件覆盖 $\theta > 3/5$）；
@@ -67,13 +69,14 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（25 包 · 2,313 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（27 包 · 2,643 Source Declarations）
 
 每个包均为自包含 Lake 工程（`leanprover/lean4:v4.36.0`，零外部依赖）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
 | [`lean/KuznetsovKloosterman1Plus1`](lean/KuznetsovKloosterman1Plus1/) | **265** | DFI 临界模数负支核归零与互补因子恒等式、保符号跨模数最小公倍数补全 $\mathcal{K}_{p,r}$、互素单相位分解与 `1+1` 强哥德巴赫形式化桥 | `0 / 0 / 0` |
+| [`lean/MaassRidgeExtension1Plus1`](lean/MaassRidgeExtension1Plus1/) | **250** | 驻相后单位边与几何重求和水平曲面（推进至 $P\le N^{1/8-\eta}$）、有限目标 Gram/Bessel 均方根坍缩与 `1+1` 强哥德巴赫余脊桥 | `0 / 0 / 0` |
 | [`lean/LowFreqKuznetsovRH1Plus1`](lean/LowFreqKuznetsovRH1Plus1/) | **227** | 同时互素 Möbius 掩码消去、$\zeta$-RH 低频 Kuznetsov 幂次节省证书（$\kappa=25/256$）、高频全纯谱衰减与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | [`lean/GaussKloostermanDuality`](lean/GaussKloostermanDuality/) | **219** | 特征零分圆相位环 `exists_faithful_phase`、Vaughan 恒等式、`kluyver_ramanujan_eq`、Gauss 分解 `trackF_F4`/`F13`/`F14`、Kloosterman 完成公式 | `0 / 0 / 0` |
 | [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
@@ -84,6 +87,7 @@
 | [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
 | [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/) | **86** | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 均匀余量、有效三分支二分与无条件幂次节省 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{45347/45348}$ | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
+| [`lean/SiegelZeroGoldbach1Plus1`](lean/SiegelZeroGoldbach1Plus1/) | **80** | 带符号奇异级数完整消去同余判据（含 $D=28,-20$ 反例）、$\gcd(r,6)=1$ 全区间覆盖充要定理与 Siegel 零点下逐点 `1+1` 强哥德巴赫定理 | `0 / 0 / 0` |
 | [`lean/MixedTermFordGRH`](lean/MixedTermFordGRH/) | **77** | 光滑/粗糙唯一分解、除数重排 `F7` 与居中 Ramanujan 恒等式 `F5`、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $0.0860713<\delta_0<0.0860714$ | `0 / 0 / 0` |
 | [`lean/KroneckerAntipodal1Plus1`](lean/KroneckerAntipodal1Plus1/) | **76** | 乘法对径特征逆刚性定理与模 14 反例、奇 Jacobi 模型零二元卷积与混合项归零、低导子谱下界推 `1+1` 强哥德巴赫桥 | `0 / 0 / 0` |
 | [`lean/TransferenceThreshold1Plus1`](lean/TransferenceThreshold1Plus1/) | **73** | 对径半密度反例、Rudin–Shapiro/Walsh 傅里叶平坦模型、混合卷积下界 $(f*f)\ge 2(f*\nu)-(\nu*\nu)$ 与超半密度真素数 `1+1` 定理 | `0 / 0 / 0` |
@@ -98,14 +102,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 25 包）** | **2,313** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 27 包）** | **2,643** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in KuznetsovKloosterman1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH SpectralDispersion1Plus1 TwoZoneZeroDensity1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity SiegelZeroGoldbach1Plus1 MixedTermFordGRH KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -148,3 +152,5 @@ done
   - [`tracks/wave8_1plus1_twozone_zerodensity/`](tracks/wave8_1plus1_twozone_zerodensity/) — 导子相关三区零点密度与无条件有效例外集 $X^{10550/10551}$
   - [`tracks/wave8_1plus1_guth_maynard_short/`](tracks/wave8_1plus1_guth_maynard_short/) — Guth–Maynard 2024 无条件短区间 1+1 渐近式推进至 $\theta > 68/495$
   - [`tracks/wave8_1plus1_rough_chowla_duality/`](tracks/wave8_1plus1_rough_chowla_duality/) — 粗数 Liouville 主恒等式、无条件 $2-\sqrt{3}$ 阈值与 Siegel 零点渐近障碍
+  - [`tracks/wave9_1plus1_maass_ridge_extension/`](tracks/wave9_1plus1_maass_ridge_extension/) — 驻相后 Maaß 脊扩展至 $P \le N^{1/8-\eta}$ 与临界顶块均方根坍缩
+  - [`tracks/wave9_1plus1_siegel_zero_goldbach/`](tracks/wave9_1plus1_siegel_zero_goldbach/) — Siegel 零点下逐点 1+1 强哥德巴赫定理与完整消去同余判据

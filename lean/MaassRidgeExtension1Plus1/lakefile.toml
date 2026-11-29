@@ -1,0 +1,9 @@
+name = "MaassRidgeExtension1Plus1"
+version = "0.1.0"
+defaultTargets = ["MaassRidgeExtension1Plus1"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "MaassRidgeExtension1Plus1"
