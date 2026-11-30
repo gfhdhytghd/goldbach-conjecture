@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**58 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 13,715 条源码声明**
+**当前归档规模**：**59 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 13,810 条源码声明**
 
 ---
 
@@ -62,7 +62,8 @@
    - 在 [Track AE2](../tracks/wave11_1plus1_powersaving_short/THEOREMS.md)（[`PowerSavingShort1Plus1`](../lean/PowerSavingShort1Plus1/)）中利用 Thorner–Zaman 零点探测器**严格证出窄多项式模弧 $\|\beta - a/q\| \le P/(qY)$ 外原始素数和一致幂次节省等价于 $\zeta(s)$ 固定无零带 $\operatorname{Re}s > 1-\eta'$**，同时建立无条件有效短区间幂次节省 $E(X, X^\theta) \ll_{\theta,\mathrm{eff}} X^{\theta - (\theta-5/6)/16}$；
    - 在 [Track AF3](../tracks/wave12_1plus1_widearc_powersaving_short/THEOREMS.md)（[`WideArcPowerSaving1Plus1`](../lean/WideArcPowerSaving1Plus1/)，110 条声明 / 471 条内核审计声明）中改用宽频主弧 $\|\alpha-a/q\|\le 1/(qQ_0)$ 绕开零点探测器障碍，通过外环带符号傅里叶二阶导数抵消与 Mikawa/Vaughan 短窗均方估计，将显式可计算的无条件有效短区间 `1+1` 幂次节省从 $5/6$ 下推至 $\theta > 1/3$（含 $\theta>4/5$、`1/2`、`1/3` 三档精确有效率公式），并建立带 $(1-\beta_1)\log(QT)$ 线性因子的有效零点密度指数 **$189/88+\varepsilon$**；
    - 在 [Track AG3](../tracks/wave13_1plus1_twoscale_subquarter_short/THEOREMS.md)（[`TwoScaleSubQuarter1Plus1`](../lean/TwoScaleSubQuarter1Plus1/)，66 条声明 / 240 条内核审计声明）中引入不等尺度双素数和（$Y=X^y,\;y=3/4+3a/2$ 与平移长加数槽），利用空间卷积曲率下界 $|\phi''|\gg\Xi/Y$、参数依赖内缘截断 $u_1\le\omega/100$ 与 Montgomery 条带精确非正平方恒等式，**将显式可计算的无条件有效短区间真素数 `1+1` 幂次节省进一步推进至 $\theta > 1/4$**（$E(X,\lfloor X^\theta\rfloor)\ll_{a,\mathrm{eff}} X^{\theta - a/160000000000}$，正式超越 Languasco 2004 已发表的 $7/24+7d_0$ 有效门槛），并证明临界线 $u_2=1/2$ 处 $1-\theta < y < 3\theta$ 精确刻画出双尺度曲率 + Mikawa 引擎的边界 $\theta = 1/4$；
-   - 在 [Track AH2](../tracks/wave14_1plus1_subfifth_powersaving_short/THEOREMS.md)（[`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/)，**90 条声明 / 335 条内核审计声明**）中建立双阶（$P$ 与 $Q_0$）Dirichlet 逼近与 MRT 调和局部化，在远离宽弧处结合五阶 Heath-Brown 恒等式、Jutila (1991) 混合四阶矩与对数比相位上经 van der Corput $B$-过程处理的 Robert–Sargos (2006) 离散四阶矩，**完全不使用 Siegel 定理地将无条件有效短区间真素数 `1+1` 幂次节省一举压破 $1/4$ 与 $1/5$ 至一切 $8/41 < \theta \le 1$**（$8/41 = 0.19512195\dots < 1/5$，同时覆盖 $\theta=1/5$ 与 $\theta=49/250=0.196$，$E(X,\lfloor X^\theta\rfloor)\le C_a X^{\theta - a/(16\cdot 10^{12})}$），**以显式有效幂次节省超越 Matomäki (2008) 的 $\theta > 1/5$ 纪录**，并在 $\alpha=1/(2P)$ 处严格定出平衡三因子盒与长临界线条带的精确交会点 $\theta = 8/41$！
+   - 在 [Track AH2](../tracks/wave14_1plus1_subfifth_powersaving_short/THEOREMS.md)（[`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/)，**90 条声明 / 335 条内核审计声明**）中建立双阶（$P$ 与 $Q_0$）Dirichlet 逼近与 MRT 调和局部化，在远离宽弧处结合五阶 Heath-Brown 恒等式、Jutila (1991) 混合四阶矩与对数比相位上经 van der Corput $B$-过程处理的 Robert–Sargos (2006) 离散四阶矩，压破 $1/4$ 与 $1/5$ 至 $8/41 < \theta \le 1$；
+   - 在 [Track AK4](../tracks/wave17_1plus1_subsixth_powersaving_short/THEOREMS.md)（[`SubSixthPowerSaving1Plus1`](../lean/SubSixthPowerSaving1Plus1/)，**95 条声明**）中在低高度施以单特征平方多项式有效大值估计、在高高度保留雅可比因子 $M/d$ 建立对数比连续四阶矩（推进短和局部能量至 $h>37/159$），并在外围弧物理空间直接施以移位对数相位八阶导数双线性估计（将外围尺度推进至 $y>2/3$），**完全不使用 Siegel 定理地连破 $3/16$、$2/11$、$1/6$、$7/43$ 与 $17/107$ 五道壁垒至一切 $74/477 < \theta \le 1$（$74/477 = 0.155136268\dots$，$E(X,\lfloor X^\theta\rfloor)\le C_a X^{\theta - a/(16\cdot 10^{20})}$）**！
 
 ---
 
@@ -90,7 +91,7 @@
 
 ---
 
-## 二、 已归档 58 个零 `sorry` Lean 4.36.0 形式化包总表（13,715 Source Declarations）
+## 二、 已归档 59 个零 `sorry` Lean 4.36.0 形式化包总表（13,810 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -128,6 +129,7 @@
 | 23 | [`VectorSieveShort1Plus1`](../lean/VectorSieveShort1Plus1/) | **111** | Wave 12 `AF1` | 四权向量筛恒等式与 $N=770$ 反例、高阶矩关联倾斜界及无条件 $\theta>7/120$（及 $13/225$）二进重数 `1+1` 定理 | `0 / 0 / 0` |
 | 24 | [`WideArcPowerSaving1Plus1`](../lean/WideArcPowerSaving1Plus1/) | **110** | Wave 12 `AF3` | 宽弧 Farey 不交、滑窗 Parseval、线性排斥因子比较及 $\theta>1/3,1/2,4/5$ 三档显式有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
 | 25 | [`RigidityAndVariational`](../lean/RigidityAndVariational/) | **104** | Wave 2 `D/E` | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Rademacher 对偶湮灭 | `0 / 0 / 0` |
+| 25b | [`SubSixthPowerSaving1Plus1`](../lean/SubSixthPowerSaving1Plus1/) | **95** | Wave 17 `AK4` | 低高纵坐标三区覆盖（$h>37/159$）、物理空间外围 $y>2/3$ 边界障碍与 $74/477<\theta\le 1$（连破 $3/16,2/11,1/6,17/107$）无条件有效短区间 `1+1` 幂次节省定理 | `0 / 0 / 0` |
 | 26 | [`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/) | **90** | Wave 14 `AH2` | 双阶 Dirichlet 局部能量预算、三因子 $8/33$ 交会障碍与 $8/41<\theta\le 1$（破 $1/5$）无条件有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
 | 27 | [`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/) | **86** | Wave 7 `AA2` | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 余量与无条件有效幂次节省 $X^{45347/45348}$ | `0 / 0 / 0` |
 | 28 | [`UnitBoundedRigidity`](../lean/UnitBoundedRigidity/) | **84** | Wave 2 `G` | Selberg $\Lambda^2$ 二次型精确极小值与 1-有界粗糙度相变刚性定理 G1c | `0 / 0 / 0` |
@@ -152,4 +154,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **58 个独立 Lake 包** | **13,715** | **Waves 1–17** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **59 个独立 Lake 包** | **13,810** | **Waves 1–17** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
