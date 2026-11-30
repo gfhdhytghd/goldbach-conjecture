@@ -69,6 +69,7 @@
    - 在 [Track AC4](tracks/wave9_1plus1_asymmetric_harman_short/THEOREMS.md) 与 [`lean/AsymmetricHarmanShort1Plus1`](lean/AsymmetricHarmanShort1Plus1/)（82 条声明 / 318 条内核审计定理）中通过单侧负筛权与非负真素数权的非对称 Bessel–Parseval 耦合（严格避免对称 $(\rho^-*\rho^-)$ 在 $N=770,[380,388]$ 处将两合数误计为正的反例），结合 Alweiss–Luo 定理 2.3 与 MRT 命题 3.4 **无条件**将受限二进加数短区间真素数 `1+1` 存在门槛从 $68/495$ 进一步推进至 **$\theta > 7/55 = 0.12727\dots$**（无加数位置限制时 Grimmelt 已达 $7/120$）；同时将中心短加数覆盖至 $\theta \ge 4/7$，并在 Lean 内核中证出 Baker–Harman 原始三因子分解在一切 $1/2 \le t < 4/7$（如 $71/125 > 17/30$）处的六子积越界障碍；
    - 在 [Track AD4](tracks/wave10_1plus1_centered_buchstab_17over30/THEOREMS.md) 与 [`lean/BuchstabCenteredShort1Plus1`](lean/BuchstabCenteredShort1Plus1/)（**380 条声明 / 872 条内核审计定理**）中构造**同时满足远小弧与小分母窄中间弧段估计的单一统一四步 Buchstab 下筛权**（含 8,113 个树节点、9,834 个联合弧见证与有理密度正性下界证书 $\ge \frac{1622969911}{125000000000} > \frac{1}{80}$、门槛低至 $11333/20000 < 17/30$），结合 Guth–Maynard 主弧渐近式**无条件突破 Baker–Harman (1998) 保持 28 年的 $\theta \ge 4/7 = 0.5714\dots$ 中心短加数 `1+1` 纪录，推进至全部 $\theta > 17/30 = 0.5666\dots$**（$|p-N/2|,\,|q-N/2|\le \lfloor X^\theta\rfloor$）；
    - 在 [Track AE4](tracks/wave11_1plus1_centered_minorant_frontier/THEOREMS.md) 与 [`lean/DeepBuchstabMinorant1Plus1`](lean/DeepBuchstabMinorant1Plus1/)（**1,248 条声明 / 2,498 条内核审计声明，55 个模块**）中引入 Jutila 移位四阶矩自由变量检验（实际激活 620 个微观筛项，且在 Lean 内核中穷举证出显式盒上全部 4,096 种普通分组均失效），将**统一共弧 Buchstab 下筛权突破 $9/16 = 0.5625$ 压降至 $s_0 = 337/600 = 9/16 - 1/1200$**（28,567 个叶节点、66,590 个见证、正主弧系数 $c_* = 474729883/10^{11}$）；同时在有限循环群上用 Rudin–Shapiro 包构造达到不等宽全局 Bessel 损失 $(H_2/H_1)L^{2-2J}$ 的锐利见证，并反向证明实际多对数 Goldbach 主弧投影核排除多项式宽度比下的同阶爆炸；
+   - 在 [Track AG1](tracks/wave13_1plus1_unconditional_sub916_centered/THEOREMS.md) 与 [`lean/UnconditionalSub916Centered1Plus1`](lean/UnconditionalSub916Centered1Plus1/)（**1,432 条声明 / 3,015 条内核审计声明，112 个模块**）中将 83,146 叶深层 Buchstab 下筛权证书（根损失 `0.995556184977 < 1`，主弧系数 $c_1 = 4443815023 / (2\times 10^{12})$）与 Alweiss–Luo (2018) / Grimmelt (2022) 单侧短区间算术级数下界（$21/40 = 0.525$）及 $W$-trick 偶阶矩集中不等式融合，彻底绕开 $17/30$ 原始素数主弧零点密度墙，**完全无条件突破 $9/16 = 0.5625$ 壁垒至一切 $8419/15000 \le \theta < 1$（$8419/15000 = 0.561266\dots = 337/600 - 1/2500$，含两个端点 $8419/15000$ 与 $9/16$），证明每个窗口 $(X, X+\lfloor X^\theta\rfloor]$ 内除 $O_{A,\theta}(H/\log^A X)$ 个偶数外，其余偶数均拥有 $\gg_\theta H/\log^2 X$ 个距 $N/2$ 不超过 $H$ 的有序真素数 `1+1` 表示**；
    - 在 [Track AF1](tracks/wave12_1plus1_vector_sieve_short/THEOREMS.md) 与 [`lean/VectorSieveShort1Plus1`](lean/VectorSieveShort1Plus1/)（**111 条声明 / 497 条内核审计声明**）中建立素数平方稀疏扰动四权向量筛分解 $l*s - u*t = a*\nu - e*(s+t)$（密度余量 $\ge 51/2000000$，在 $N=770$ 反例处精确给 $-5 < 0$）以及基于 $W$-trick 与高阶矩单素数消去的**单侧算术级数传递引理**，**无条件证明在已发表输入下 $\theta > 7/120$（结合 Li 预印本定理 3 达 $\theta > 13/225 = 0.05777\dots$）的短窗口 $(X, X+X^\theta]$ 内几乎全部偶数在公共小加数区间 $(Y,2Y]$ 上拥有 $\gg Y/\log^2 X$ 个真素数 `1+1` 表示**；
    - 在 [Track Y5](tracks/wave5_1plus1_ramanujan_circle/THEOREMS.md) 与 [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/)（168 条声明）中建立精确分圆环离散圆法恒等式、分母加权 Ramanujan–Fourier 平均与高次素数幂精确剥离，给出无连续分析截断的真素数 `1+1` 存在判据；
    - 在 [Track Z1](tracks/wave6_1plus1_goldston_majorant/THEOREMS.md)（及 [RMS.md](tracks/wave6_1plus1_goldston_majorant/RMS.md)）与 [`lean/TruncatedGoldston1Plus1`](lean/TruncatedGoldston1Plus1/)（36 条声明）中证明逐点截断除数等价定理 $N = p + q \iff E_R(N) > P_N - A_R(N)$，发现 $A_R = 2(\Lambda*\Lambda_R) - (\Lambda_R*\Lambda_R)$ 中两项一维截断误差在 GRH 下精确抵消至 $O_\varepsilon(N^{1-\delta+\varepsilon})$，并给出上筛系数 $\kappa(2-\kappa)$ 在 $\kappa=2$ 处的精确零点；
@@ -84,12 +85,13 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（43 包 · 6,292 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（44 包 · 7,724 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
 | Lean 4 包路径 | 源码声明数 | 核心形式化定理 | `sorry` / 自定义 `axiom` / `native_decide` |
 |---|---:|---|---|
+| [`lean/UnconditionalSub916Centered1Plus1`](lean/UnconditionalSub916Centered1Plus1/) | **1,432** | 83,146 叶深层 Buchstab 下筛权核校验（$\theta\ge 8419/15000 < 9/16$）、$W$-trick 偶阶矩欧拉积集中界与无条件亚 $9/16$ 中心真素数 `1+1` 重数定理 | `0 / 0 / 0` |
 | [`lean/DeepBuchstabMinorant1Plus1`](lean/DeepBuchstabMinorant1Plus1/) | **1,248** | 突破 $9/16$ 统一 Buchstab 下筛权（$s_0=337/600$，28,567 叶/66,590 见证）、4,096 普通分组失效核证明、Rudin–Shapiro 不等宽包锐见证与多对数弧投影上界 | `0 / 0 / 0` |
 | [`lean/BuchstabCenteredShort1Plus1`](lean/BuchstabCenteredShort1Plus1/) | **380** | 四步 Buchstab 下筛权逐点不等式、8,113 叶/9,834 联合弧见证核校验器、有理密度下界 $>1/80$（门槛 $11333/20000<17/30$）与中心 `1+1` 提取定理 | `0 / 0 / 0` |
 | [`lean/CenteredTailCancellation1Plus1`](lean/CenteredTailCancellation1Plus1/) | **347** | 受限光滑除数指示与非无平方因子归零、素数模折叠分解与极点转移双恒等式、中心尾项预算及全偶数 `1+1` 强哥德巴赫定理 | `0 / 0 / 0` |
@@ -133,14 +135,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 43 包）** | **6,292** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 44 包）** | **7,724** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 ShortGap1Plus1RH GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in UnconditionalSub916Centered1Plus1 DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 ShortGap1Plus1RH GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -201,3 +203,4 @@ done
   - [`tracks/wave12_1plus1_effective_sub0914/`](tracks/wave12_1plus1_effective_sub0914/) — Jordan 欧拉函数 Gram 嵌入与双实槽截断推进无条件有效 1+1 例外集至 $Z^{129713/146881+\varepsilon}$（固定有效指数 $0.884 < 0.914$，有效超越 Li 2000 纪录）
   - [`tracks/wave13_1plus1_subgolden_rough_chowla/`](tracks/wave13_1plus1_subgolden_rough_chowla/) — 移动余数 $a=N$ 双线性弥散与 $5/9$ 上筛权分解突破黄金比例阈值至 $0.39959$（已发表输入）与 $0.37844 < 11/29$
   - [`tracks/wave13_1plus1_twoscale_subquarter_short/`](tracks/wave13_1plus1_twoscale_subquarter_short/) — 不等尺度外围弧曲率抵消推进无条件有效短区间 1+1 幂次节省至 $\theta > 1/4$（超越 Languasco $7/24$ 有效纪录）并定出临界线 $1/4$ 紧边界
+  - [`tracks/wave13_1plus1_unconditional_sub916_centered/`](tracks/wave13_1plus1_unconditional_sub916_centered/) — 83,146 叶 Buchstab 下筛权与单侧 $W$-trick 偶阶矩转移无条件突破 $9/16$ 至中心短加数 $\theta \ge 8419/15000 = 0.561266\dots$
