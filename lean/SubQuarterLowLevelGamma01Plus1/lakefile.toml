@@ -1,0 +1,9 @@
+name = "SubQuarterLowLevelGamma01Plus1"
+version = "0.1.0"
+defaultTargets = ["SubQuarterLowLevelGamma01Plus1"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "SubQuarterLowLevelGamma01Plus1"
