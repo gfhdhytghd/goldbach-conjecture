@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：8 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**79 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 27,426 条源码声明**
+**当前归档规模**：**80 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 27,961 条源码声明**
 
 ---
 
@@ -28,7 +28,8 @@
    - 在 [Track AH4](../tracks/wave14_1plus1_true_gamma0_level_reduction/THEOREMS.md)（[`TrueGamma0LevelGoldbach1Plus1`](../lean/TrueGamma0LevelGoldbach1Plus1/)，**363 条声明 / 1,352 条内核审计声明，31 个模块，873 条定理**）中**将全部外层因子 $k\ge 2$（含低带 $2\le k<N^{3/8}$）彻底坍缩为单一标签 $k=1$**（普通 $\zeta$-RH 下逐点 $O_\varepsilon(N^{127/128+\varepsilon})$、联合幂次节省上确界提至 **$31/768$**，无条件目标均方根 $O_\varepsilon(Y^{39/64+\varepsilon})$，Dirichlet GRH 下单独 $k=1$ 二阶矩 $O_\varepsilon(Y^{5/2+\varepsilon})$），并在 $k=1$ 内展开真实 $\Gamma_0(\ell)$ 同余水平 $\ell\mid(hd,r)$，建立精确单位提升纤维恒等式 $F_{l,m}(u_2,s)=\mathbf{1}_{b_s\mid s}b_s c_{a_s}(s)e_m((s/b_s)\overline{a_s}u_2)$，在 Dirichlet GRH 下证明高层带 $\ell\ge N^{3/8}$ 扣除分母 $\le N^{1/8}$ 的显式算术主投影后逐点误差仅 **$O_\varepsilon(N^{105/128+\varepsilon})$**（双主修正后 $O_\varepsilon(N^{7/8+\varepsilon})$）、目标均方根误差仅 **$O_\varepsilon(Y^{89/128+\varepsilon})$**；
    - 在 [Track AI2](../tracks/wave15_1plus1_double_principal_cancellation/THEOREMS.md)（[`DoublePrincipalLowLevel1Plus1`](../lean/DoublePrincipalLowLevel1Plus1/)，**435 条声明 / 1,589 条内核审计声明，36 个模块，1,065 条定理**）中实施高层主投影精确带符号 Poisson–Möbius 重求和，定出物理晶格条件 $3N/8<uk<5N/8$，构造 $N=572$ 与 $N=836$（$k=2,m=2\implies 7/52\ne 0$）显式反例证否全区间 $m>1$ 单项恒零猜想；在 Dirichlet GRH 下将高层逐点误差从 $7/8$ 与 $105/128$ 进一步压缩至 **$|R_{\ge}-D_{\ge}|\ll_\varepsilon N^{13/16+\varepsilon}$** 与 **$|R_{\ge}-P_{\ge}|\ll_\varepsilon N^{357/512+\varepsilon}$**，将逐点 `1+1` 强哥德巴赫猜想归约为低层谱 $R_{\mathrm{low}}(N)$ 加仅保留 $m\le N^{25/256+\delta}$（分母 $q_x\le N^{26/256+\delta}$）的显式双主项单侧下界；
    - 在 [Track AM5](../tracks/wave19_1plus1_lowlevel_gamma0_push/THEOREMS.md)（[`SubQuarterLowLevelGamma01Plus1`](../lean/SubQuarterLowLevelGamma01Plus1/)，**448 条声明 / 1,748 条内核审计声明，41 个模块，1,195 条定理**）中**将真实 $\Gamma_0(\ell)$ 水平切点从 $N^{3/8}$ 一举击穿 $N^{1/4}$ 压至 $N^{3/16}$（开下确界 $\beta_{\inf}=0$，速度分离分支 $1/128$）**：在 $(\beta_*,p_*,\mu_*)=(3/16,1/64,49/256)$ 下证明 $|R_{\ell\ge N^{3/16}}-D_{\ell\ge N^{3/16},m\le N^{49/256}}|\ll_\varepsilon N^{29/32+\varepsilon}$（固定 $\beta$ 最优节省 $\beta/2$）；发现高低层小分母**精确反号恒等式 $D_{\ge,m\le N^\mu}=-D_{<,m\le N^\mu}$**，将 `1+1` 强哥德巴赫猜想完全化归为纯低层 $\ell<N^{3/16}$ 单侧下界，并证明 $\zeta$-RH 下 $\beta=3/8$ 全体合数模 $m$ 二阶矩为次三次 $O_\varepsilon(Y^{183/64+\varepsilon})$ 及两尺度二阶矩双向等价定理；
-   - 在 [Track AN5](../tracks/wave20_1plus1_loglevel_gamma0_moment/THEOREMS.md)（[`LogLevelGamma0Moment1Plus1`](../lean/LogLevelGamma0Moment1Plus1/)，**479 条声明 / 1,920 条内核审计声明，42 个模块，1,343 条定理**）中建立奇素数列精确 Gram 公式与光滑余因子 Mellin 双零点留数展开：**在 $\beta=3/8,v=15/64$ 处于 RH + 单重零点 + $J_{-1}(T)\ll_\varepsilon T^{1+\varepsilon}$ + 正零点纵坐标 $\mathbb{Q}$-线性无关下严格证出独立修正项与未中心化低层谱满足超三次二阶矩下界 $\mathcal{E}_Y(\mathcal{V}_\ge),\mathcal{E}_Y(D_\ge)\gg Y^{217/64}=Y^{3+25/64}$（奇素数列本身亦达 $Y^{217/64}$，证明硬截断产生的双零点边界振荡必须由低层算术修正 $-D_{<}$ 对消）**；同时全面解冻六维物理账本证出充要联合节省上确界 $\min(\beta/2,1/24)$（将联合幂次节省提至 **$1/24$**），并将真实 $\Gamma_0(\ell)$ 水平切点进一步压破 $N^{1/8}$ 推至 **$\ell<N^{1/16}$（余项 $N^{31/32+\varepsilon}$）与 $\ell<N^{1/32}$（余项 $N^{63/64+\varepsilon}$）**！
+   - 在 [Track AN5](../tracks/wave20_1plus1_loglevel_gamma0_moment/THEOREMS.md)（[`LogLevelGamma0Moment1Plus1`](../lean/LogLevelGamma0Moment1Plus1/)，**479 条声明 / 1,920 条内核审计声明，42 个模块，1,343 条定理**）中建立奇素数列精确 Gram 公式与光滑余因子 Mellin 双零点留数展开：在 $\beta=3/8,v=15/64$ 处于 RH + 单重零点 + $J_{-1}(T)\ll_\varepsilon T^{1+\varepsilon}$ + `LI` 下证出独立修正项与未中心化低层谱满足超三次二阶矩下界 $\gg Y^{217/64}=Y^{3+25/64}$，全面解冻六维账本证出充要联合节省上确界 $\min(\beta/2,1/24)$，并将水平切点压至 $\ell<N^{1/16}$ 与 $\ell<N^{1/32}$；
+   - 在 [Track AO5](../tracks/wave21_1plus1_subpoly_gamma0_purerh/THEOREMS.md)（[`SubPolyGamma0PureRH1Plus1`](../lean/SubPolyGamma0PureRH1Plus1/)，**535 条声明 / 1,893 条内核审计声明，42 个模块，1,262 条定理**）中**将真实 $\Gamma_0(\ell)$ 水平切点彻底击穿一切固定幂次 $N^\beta$ 推进至次多项式真层级 $\ell < \exp(A_0\frac{\log N}{\log\log N}) = N^{o(1)}$**（高层中心化误差 $o_A(N/\log^A N)$，中心化低层二阶矩 $o_A(Y^3/\log^{2A}Y)$，显式分离模群 $\mathrm{SL}_2(\mathbb{Z})=\Gamma_0(1)$）；构造基于 $\xi_\zeta(s)(1+1/P(s))$ 的严格正高斯卷积核 $K_*$，**仅用普通 $\zeta$-RH（彻底免除 `LI`、$J_{-1}$ 与零点单重性假设！）即在精确参数 $(15/64,3/8)$ 及全体 $0<v<\beta\le 3/8$ 上证出 $\mathcal{E}_Y(\mathcal{V}_\ge^{\mathrm{sm}}),\mathcal{E}_Y(D_\ge^{\mathrm{sm}})\gg Y^{4-v-\beta} = Y^{217/64}$**（中心化后回落至 $O_\varepsilon(Y^{21/8+\varepsilon})$），并在纯 Lean 内核用 24 阶 Euler–Maclaurin 与 Rouché 圆盘**无条件核验高度 $\le 51$ 的全部 10 个 $\zeta$ 零点单重且位于临界线、排除 400 个共振对中的 399 个**！
 
 ---
 
@@ -105,7 +106,7 @@
 
 ---
 
-## 二、 已归档 79 个零 `sorry` Lean 4.36.0 形式化包总表（27,426 Source Declarations）
+## 二、 已归档 80 个零 `sorry` Lean 4.36.0 形式化包总表（27,961 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -114,6 +115,7 @@
 | 0b | [`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/) | **2,964** | Wave 14 `AH3` | Guth–Maynard 窄弧升级 34,780 叶 Buchstab 下筛权核重放（根损失 `999050651742/10^12 < 1`）与无条件 $\theta\ge 2773/5000 = 0.5546$（破 $0.56$ 与 $5/9$）中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 1 | [`UnconditionalSub916Centered1Plus1`](../lean/UnconditionalSub916Centered1Plus1/) | **1,432** | Wave 13 `AG1` | 83,146 叶深层 Buchstab 下筛权核校验（$\theta\ge 8419/15000 < 9/16$）、$W$-trick 偶阶矩集中界与无条件亚 $9/16$ 中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 2 | [`DeepBuchstabMinorant1Plus1`](../lean/DeepBuchstabMinorant1Plus1/) | **1,248** | Wave 11 `AE4` | 突破 $9/16$ 统一共弧 Buchstab 下筛权（$s_0=337/600$，28,567 叶）、4,096 分组失效核证明与不等宽窗口投影二分 | `0 / 0 / 0` |
+| 2a000 | [`SubPolyGamma0PureRH1Plus1`](../lean/SubPolyGamma0PureRH1Plus1/) | **535** | Wave 21 `AO5` | 次多项式真层级 $\ell<\exp(A_0\log N/\log\log N)$ `1+1` 归约与 $\mathrm{SL}_2(\mathbb{Z})$ 分离、纯 $\zeta$-RH（免 `LI`/$J_{-1}$/单重性）超三次下界 $\gg Y^{217/64}$ 及高度 $\le 51$ 全部 10 个 $\zeta$ 零点 Euler–Maclaurin–Rouché 核证书 | `0 / 0 / 0` |
 | 2a00 | [`Sub38PubSub370RoughChowla1Plus1`](../lean/Sub38PubSub370RoughChowla1Plus1/) | **492** | Wave 21 `AO3` | 直接双槽偶移位水平 $B_P(\alpha)$ 与二维双针 Buchstab 扣除（纯已发表破 $3/8$ 至 $0.374124$、计入 Lichtman v1 破 $37/100$ 至 $0.369548$）、$q\ge 51/256$ 二步零增益障碍与真素数 `1+1` 提取 | `0 / 0 / 0` |
 | 2a0 | [`LogLevelGamma0Moment1Plus1`](../lean/LogLevelGamma0Moment1Plus1/) | **479** | Wave 20 `AN5` | 奇素数 Ramanujan 列精确 Gram 公式、双零点留数超三次下界 $\mathcal{E}_Y(D_\ge)\gg Y^{217/64}$、六维账本上确界 $\min(\beta/2,1/24)$ 及 $\ell<N^{1/16},N^{1/32}$ 纯低层 `1+1` 归约 | `0 / 0 / 0` |
 | 2a | [`SubQuarterLowLevelGamma01Plus1`](../lean/SubQuarterLowLevelGamma01Plus1/) | **448** | Wave 19 `AM5` | 真实 $\Gamma_0(\ell)$ 切点推至 $N^{3/16}$（余项 $N^{29/32+\varepsilon}$、$\beta_{\inf}=0$）、高低层小分母精确反号抵消、调和原函数合数模消去与纯低层 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
@@ -188,4 +190,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **79 个独立 Lake 包** | **27,426** | **Waves 1–21** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **80 个独立 Lake 包** | **27,961** | **Waves 1–21** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |

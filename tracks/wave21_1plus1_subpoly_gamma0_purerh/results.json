@@ -1,0 +1,126 @@
+{
+  "benchmark": {
+    "beta": "3/8",
+    "energy": "217/64",
+    "signal": "153/128",
+    "v": "15/64"
+  },
+  "first_phase": {
+    "imag": [
+      "1/4",
+      "27/100"
+    ],
+    "real": [
+      "-67/100",
+      "-16/25"
+    ]
+  },
+  "ledger": {
+    "cap_at_or_below_geometric_if_beta_le": "3/16",
+    "complement_gap": "1/8",
+    "critical_row": "N/sqrt(L)",
+    "mean_exponent_max": "15/16",
+    "omitted_exponent_max": "25/32",
+    "polynomial_floor": "1/64",
+    "rows": {
+      "centered": [
+        "1/32",
+        "3/64",
+        "1/16",
+        "5/64"
+      ],
+      "local": [
+        "1/2",
+        "sharp collar O(N/log^2 N)"
+      ],
+      "off_gap": "1/128",
+      "outer": [
+        "1/16",
+        "1/64"
+      ],
+      "proper_powers": "3/64",
+      "short": "fixed short-product gap",
+      "slow": "1/64",
+      "small_double": "O(N/log^2 N)",
+      "small_mixed": "O(N/log^3 N)",
+      "type_I_gap": "1/8",
+      "whole_mixed": "o(main)",
+      "zero": "1/16"
+    },
+    "strict_log_loss_threshold": "A0 > 2*Cstar",
+    "tuple": [
+      "3/16",
+      "1/16",
+      "1/128",
+      "5/64",
+      "5/16"
+    ]
+  },
+  "plain_gaussian_infinite_collision_or_tail_certificate": false,
+  "projections": {
+    "left_unit_means": 3840,
+    "level_partitions": 7200,
+    "right_lifts": 297
+  },
+  "rational_cut": {
+    "excluded": 399,
+    "minimum": [
+      "897315231/1250000000",
+      3,
+      -2
+    ],
+    "survivor": [
+      1,
+      -1
+    ]
+  },
+  "smooth_kernel": "Gaussian convolved with positive deflated-xi density",
+  "zero_count": {
+    "count": 10,
+    "height": 51,
+    "horizontal_real_part_lower": "53/500",
+    "positive_real_boxes": 8
+  },
+  "zero_discs": [
+    [
+      "141347250417/10000000000",
+      "141347252417/10000000000"
+    ],
+    [
+      "52555098847/2500000000",
+      "52555099347/2500000000"
+    ],
+    [
+      "250108574801/10000000000",
+      "250108576801/10000000000"
+    ],
+    [
+      "304248760259/10000000000",
+      "304248762259/10000000000"
+    ],
+    [
+      "329350614877/10000000000",
+      "329350616877/10000000000"
+    ],
+    [
+      "93965445147/2500000000",
+      "93965445647/2500000000"
+    ],
+    [
+      "409187189121/10000000000",
+      "409187191121/10000000000"
+    ],
+    [
+      "433270731809/10000000000",
+      "433270733809/10000000000"
+    ],
+    [
+      "120012876953/2500000000",
+      "120012877453/2500000000"
+    ],
+    [
+      "497738323777/10000000000",
+      "497738325777/10000000000"
+    ]
+  ]
+}
