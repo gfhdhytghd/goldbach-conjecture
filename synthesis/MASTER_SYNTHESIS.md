@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：8 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**80 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 27,961 条源码声明**
+**当前归档规模**：**81 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 28,204 条源码声明**
 
 ---
 
@@ -94,6 +94,7 @@
 
 ### 附：显式 GRH 定量纪录基线与 Li–Liu (2026) + Alpöge–GRH 谱算子路线
 
+- **居中多项式短窗 GRH 真素数 `1+1` 突破平方根壁垒直抵 $1/3 < \theta \le 1/2 + c_*$、收缩窗口无零圆盘扩张与 $N=131072$ 双侧偶 Fredholm 核证书（[Track AO1](../tracks/wave21_1plus1_subsqrt_centered_grh/THEOREMS.md) · [`SubSqrtCenteredGRH1Plus1`](../lean/SubSqrtCenteredGRH1Plus1/)）**：在 Dirichlet GRH 下结合四阶双曲线 Farey 分解、稠密矩形线性频率恢复与固定扭转极大均方估计，**对一切固定 $1/3 < \theta \le 1/2$（及超平方根段 $1/2 < \theta < 1/2 + c_*$）证出显式闭式幂次节省 $E(Y;Y^\theta)\ll_\theta Y^{1-c(\theta)}$**（$\theta=1/2$ 处 $c_* = 1/51516000000000000096 \approx 1.94\times 10^{-20}$，每个保留偶数均具 $|p-N/2|,|q-N/2|\le Y^\theta$ 的相异真素数对），严格定出平衡三因子 $(1/3,1/3,1/3)$ 处的四阶分解与格点直线曲率边界 $\theta=1/3$，并在 $\theta\le 1/3$ 证出 $d_3(n)$ 在零频弧 $\|\alpha\|\le X^{\theta/16}/h$ 上的同时幂次节省；证明收缩窗口连续基态按 $\mathfrak{S}(N)(H/N)^2$ 缩放、在共同次平方根例外集外普通 Fredholm 行列式在扩张闭圆盘 $|w|\le e^{(\log Y)^\rho}$ 上无零，并将**无条件双侧谱、全模态 Schur 补与最近真素数核证书扩展至七组总数（含 $100000=49877+50123$ 与 $131072=65521+65551$）**；
 - **同时收缩窗口次平方根 GRH 渐近式、平方根宽度多项式幂次节省 $E(Y;\sqrt{Y})\ll Y^{1-c}$ 与双侧偶 Fredholm 无零圆盘证书（[Track AN1](../tracks/wave20_1plus1_shrinking_short_aquila_grh/THEOREMS.md) · [`ShrinkingShortAquilaGRH1Plus1`](../lean/ShrinkingShortAquilaGRH1Plus1/)）**：在 Dirichlet GRH 下证明对一切 $0<\sigma,\beta,\rho<1/4$（结合 Raghavan 定理 1.4 达 $(0,1/2)$），除去同一个大小 $O(\sqrt{Y}e^{-(\log Y)^\beta})$ 的普适例外集外，全体收缩半径 $Ye^{-(\log Y)^\sigma}\le H\le Y/3$ 同时满足渐近式 $R_H(N)=2H\mathfrak{S}(N)(1+O(e^{-(\log Y)^\rho}))$；结合 MRSTT 短区间逆定理与固定扭转 GRH Selberg 均方**突破平方根壁垒证出 $E(Y;\sqrt{Y})\ll Y^{1-c}$（$c>0$，使一切 $1/2\le\theta<1/2+c$ 获得超越 $Y^{3/2-\theta}$ 的真幂次节省）**，同时构造全步长进位制能量反例证明纯逐块加性能量不等式对任意固定 $\theta\in(1/2,1)$ 无法削去 $(Y/H)\sqrt{Y}L^3$ 的对数幂；建立偶空间普通 Fredholm 行列式在正负双侧谱下的无零闭线段与闭圆盘证书（覆盖 $22028,30030,32768,33646$ 与 **$65536=32693+32843$**，揭示 $32768$ 负谱将圆盘半径从正轴终点 `62.731` 压缩至 `5.676`）；
 - **居中真素数对与偶 Li–Liu 谱收缩的联合次平方根 GRH 例外集、截断基态方差与全模态精确 Schur 补定理（[Track AM1](../tracks/wave19_1plus1_aquila_energy_liliu/THEOREMS.md) · [`AquilaAdditiveEnergyLiLiu1Plus1`](../lean/AquilaAdditiveEnergyLiLiu1Plus1/)）**：将 Aquila (`hexagon:2611.01316v1`) 的步长 $q$ 短等差数列方差与加性能量反演推广至带任意符号亏损的居中测试窗，在 Dirichlet GRH 下证明对一切 $0<\beta<1/4$（结合 Raghavan `2512.11217v2` 定理 1.4 达一切 $0<\beta<1/2$），$(Y,2Y]$ 中至多 **$O_\beta(\sqrt{Y}\,e^{-(\log Y)^\beta})$** 个例外偶数之外，每个偶数 $N$ 同时满足中心开窗相异真素数表示 $p+q=N$（$p,q\in(N/3,2N/3)$）、真素数基态质量下界 $G_{\phi_*}^{\mathrm{pp}}(N)\ge\mathfrak{S}(N)/8192$ 与严格谱收缩 $\lambda_{\max}^+(T_N^{\mathrm{even}})\le(1-\frac{1}{17203200})\Lambda_N^*\mathfrak{S}(N)$；证明 $|r_N/a_N|>e^{-(\log 2Y)^\sigma}$ 的基态偏差二阶矩同样服从次平方根界；建立任意有限维头模态 $K$ 的精确不变子空间 Schur 补判据（证明 $\lambda_j(A_N)/\mathfrak{S}(N)\asymp(2j-1)^{-2}$，证否 $O(K^{-4})$ 尾界），并在 $N=22028,30030,32768,33646$ 处内核核验含无穷维全尾部的谱顶比（`8.722%`、`1.837%`、`1.592%`、`7.165%`）；
 - **偶对称迹类 Li–Liu 算子 $T_N^{\mathrm{even}}$、普通 Fredholm 行列式、无筛 $<0.0641\mathfrak{S}(N)$ 谱顶界与基态哥德巴赫精确二分定理（[Track AL1](../tracks/wave18_1plus1_liliu_even_trace_class/THEOREMS.md) · [`LiLiuEvenTraceClass1Plus1`](../lean/LiLiuEvenTraceClass1Plus1/)）**：无条件证明 $T_N^{\mathrm{win}}$ 属于迹类 $\mathcal{S}_1$ 且 $\forall N>e^{10}$ 有 $\|T_N^{\mathrm{win}}\|_1 < 163.74\mathfrak{S}(N)$（渐近 $<1.579\mathfrak{S}(N)$），给出精确闭式迹公式与未经修正普通 Fredholm 行列式 $D_N^{\mathrm{win}}(z)$ 无零圆盘证书（$|z|\le 16/25$）；在偶子空间分解 $T_N^{\mathrm{even}}=A_N-B_d$（$A_N,B_d\ge 0$）从而**无需任何筛法**证出正谱顶 $\lambda_{\max}^+(T_N^{\mathrm{even}})\le\Lambda_N^*\mathfrak{S}(N)<0.064096\mathfrak{S}(N)$（比 `AK1` 锐化 **$>11{,}870$ 倍**，$\log N\ge 1700$ 时 $<0.0351\mathfrak{S}(N)$，并由 $N=32768$ 反例修正有限 $N$ 连续模态单调性）；建立**基态哥德巴赫精确双向摄动不等式 `Theorem (8)`**（$2\times 2$ 见证锐利：$\lambda_{\max}^+=\Lambda_N^*\mathfrak{S}(N)\iff$ 中心窗口无互素素数幂对，任意固定压缩 $t_+\le(1-\varepsilon)\Lambda_N^*\mathfrak{S}(N)$ 迫使两中心真素数，$G_{\phi_*}(N)\gg\mathfrak{S}(N)\iff$ 统一谱间隙），并在 $32768/33646$ 处内核认证谱压缩比 **$1.592\%$ 与 $7.164\%$**；
@@ -106,7 +107,7 @@
 
 ---
 
-## 二、 已归档 80 个零 `sorry` Lean 4.36.0 形式化包总表（27,961 Source Declarations）
+## 二、 已归档 81 个零 `sorry` Lean 4.36.0 形式化包总表（28,204 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -135,6 +136,7 @@
 | 10 | [`MaassRidgeExtension1Plus1`](../lean/MaassRidgeExtension1Plus1/) | **250** | Wave 9 `AC1` | 驻相后 Maaß 脊扩展至 $P\le N^{1/8-\eta}$、有限目标 Bessel 均方根坍缩与余脊 `1+1` 桥 | `0 / 0 / 0` |
 | 10a | [`SubThreeQuartersEffective1Plus1`](../lean/SubThreeQuartersEffective1Plus1/) | **249** | Wave 18 `AL2` | 立方满导子整除 $8$、BGTZ 实际间隙排斥、七行 $M_0=92/25$ 陪集矩形证书与有效例外集 $E_{\mathbb{P}}(Z)\le C_0Z^{51/70}$（$<11/15<3/4$）及 $\theta>7/12$ 短区间定理 | `0 / 0 / 0` |
 | 10a2 | [`Sub723EffectiveGoldbach1Plus1`](../lean/Sub723EffectiveGoldbach1Plus1/) | **246** | Wave 19 `AM2` | 十八行三十二剖面整数阶梯 $M_0=87/25=3.48$ 陪集矩形证书、$5/12$ 外弧重叠投影与有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{13001/18000}$（$13/18+\varepsilon < 8/11$，结合 Banks 实间隙达 $Z^{62/87} < 5/7$）及短区间定理 | `0 / 0 / 0` |
+| 10a3 | [`SubSqrtCenteredGRH1Plus1`](../lean/SubSqrtCenteredGRH1Plus1/) | **243** | Wave 21 `AO1` | 居中多项式短窗 GRH 显式幂次节省（$1/3<\theta\le 1/2+c_*$）、$\theta=1/3$ 三因子边界反例、收缩窗口无零圆盘扩张及七总数（至 $100000$ 与 $131072=65521+65551$）双侧偶 Fredholm 核证书 | `0 / 0 / 0` |
 | 10b | [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/) | **228** | Wave 16 `AJ2` | 模 27 立方导子反例、$\phi=1/3$ 陪集分组 $M_0=19/4$ 矩形证书、深零点 $F_+S$ 等差数列大筛法与有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{15/19}$（$<0.79<4/5$）及短区间定理 | `0 / 0 / 0` |
 | 10c | [`SubSevenNinthsEffective1Plus1`](../lean/SubSevenNinthsEffective1Plus1/) | **227** | Wave 17 `AK2` | 五行 $\phi=1/3$ 陪集分组 $M_0=33/8$ 矩形证书、极点/实槽解耦四阶矩、折叠纤维与 $1/b^2$ 对偶大筛法及有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{51/67}$（$<13/17<7/9$）与短区间定理 | `0 / 0 / 0` |
 | 11 | [`LowFreqKuznetsovRH1Plus1`](../lean/LowFreqKuznetsovRH1Plus1/) | **227** | Wave 8 `AB1` | 同时互素 Möbius 掩码、$\zeta$-RH 低频幂次节省（$\kappa=25/256$）与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
@@ -190,4 +192,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **80 个独立 Lake 包** | **27,961** | **Waves 1–21** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **81 个独立 Lake 包** | **28,204** | **Waves 1–21** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |

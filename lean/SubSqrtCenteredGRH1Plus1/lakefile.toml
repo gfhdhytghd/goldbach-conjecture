@@ -1,0 +1,6 @@
+name = "SubSqrtCenteredGRH1Plus1"
+version = "0.1.0"
+defaultTargets = ["SubSqrtCenteredGRH1Plus1"]
+
+[[lean_lib]]
+name = "SubSqrtCenteredGRH1Plus1"
