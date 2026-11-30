@@ -1,0 +1,211 @@
+{
+  "absolute_gauss_norms_squared": [
+    [
+      7,
+      7
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      22,
+      11
+    ],
+    [
+      26,
+      13
+    ],
+    [
+      42,
+      28
+    ],
+    [
+      66,
+      44
+    ],
+    [
+      78,
+      52
+    ],
+    [
+      70,
+      112
+    ],
+    [
+      110,
+      176
+    ],
+    [
+      130,
+      208
+    ],
+    [
+      105,
+      448
+    ],
+    [
+      165,
+      704
+    ],
+    [
+      195,
+      832
+    ],
+    [
+      210,
+      448
+    ],
+    [
+      330,
+      704
+    ],
+    [
+      390,
+      832
+    ]
+  ],
+  "budgets": {
+    "cumulative_ledgers": 135,
+    "hybrid_margins": [
+      {
+        "b": "251/100",
+        "coefficient": "-1/50"
+      },
+      {
+        "b": "11/4",
+        "coefficient": "-1/2"
+      },
+      {
+        "b": "3",
+        "coefficient": "-1"
+      }
+    ],
+    "singleton_row_threshold_tests": 4059,
+    "standalone_singleton_bound": "open",
+    "successive_singleton_energy_bounds": [
+      "3",
+      "45/16",
+      "41/16",
+      "5/2"
+    ]
+  },
+  "large_primorial": {
+    "primes": 82025,
+    "subset_exponent": 80,
+    "target_log2_floor": 1510928,
+    "uniform_exponent": 1,
+    "z": 1048576
+  },
+  "local_valuation_checks": 288,
+  "primorial": {
+    "integer_difference_identities": 5984,
+    "log_power_threshold_checks": 18,
+    "rows": [
+      {
+        "ceiling_divisor_mass": "2",
+        "primes": 1,
+        "subset_exponent": 0,
+        "target_log2_floor": 2,
+        "uniform_exponent": 0,
+        "z": 2
+      },
+      {
+        "ceiling_divisor_mass": "37/12",
+        "primes": 2,
+        "subset_exponent": 1,
+        "target_log2_floor": 3,
+        "uniform_exponent": 0,
+        "z": 3
+      },
+      {
+        "ceiling_divisor_mass": "529/120",
+        "primes": 3,
+        "subset_exponent": 1,
+        "target_log2_floor": 5,
+        "uniform_exponent": 0,
+        "z": 5
+      },
+      {
+        "ceiling_divisor_mass": "410750481769/50515985520",
+        "primes": 5,
+        "subset_exponent": 1,
+        "target_log2_floor": 12,
+        "uniform_exponent": 0,
+        "z": 11
+      },
+      {
+        "ceiling_divisor_mass": "199167917718032050000486920419506601975789945965809506659148171638844471344513915667045143411222286614694914258222349/12169236732844150854772897494672026561672095756381869295855601323150022012176416591435694511650657311234322128408000",
+        "primes": 8,
+        "subset_exponent": 1,
+        "target_log2_floor": 24,
+        "uniform_exponent": 0,
+        "z": 19
+      },
+      {
+        "primes": 11,
+        "subset_exponent": 1,
+        "target_log2_floor": 38,
+        "uniform_exponent": 0,
+        "z": 31
+      },
+      {
+        "primes": 16,
+        "subset_exponent": 2,
+        "target_log2_floor": 65,
+        "uniform_exponent": 0,
+        "z": 53
+      },
+      {
+        "primes": 31,
+        "subset_exponent": 2,
+        "target_log2_floor": 162,
+        "uniform_exponent": 0,
+        "z": 127
+      },
+      {
+        "primes": 98,
+        "subset_exponent": 4,
+        "target_log2_floor": 712,
+        "uniform_exponent": 0,
+        "z": 521
+      },
+      {
+        "primes": 169,
+        "subset_exponent": 5,
+        "target_log2_floor": 1390,
+        "uniform_exponent": 0,
+        "z": 1009
+      },
+      {
+        "primes": 564,
+        "subset_exponent": 8,
+        "target_log2_floor": 5811,
+        "uniform_exponent": 0,
+        "z": 4093
+      }
+    ]
+  },
+  "projection": {
+    "cofactor_base_saving": "1/64",
+    "hard_energy_exponent": "217/64",
+    "literal_mean_square": 0,
+    "projected_frequencies": [
+      -3,
+      3
+    ],
+    "transverse_mean_square": 8
+  },
+  "single_shift_jump": {
+    "even_period_means": 156,
+    "flat_prefix_comparisons": 1120
+  }
+}

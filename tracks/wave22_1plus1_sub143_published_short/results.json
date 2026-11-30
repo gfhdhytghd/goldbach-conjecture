@@ -1,0 +1,86 @@
+{
+  "analytic_estimates_in_kernel": false,
+  "base_cutoff": "17/192",
+  "beta": "87/2000",
+  "blocked_whole_polygons": 72,
+  "cells": {
+    "direct": 3616,
+    "drop": 342,
+    "expand": 2418,
+    "reverse": 3113
+  },
+  "controlled_trials_upper_units": {
+    "no_independent_four_factor_prisms": 958420261,
+    "previous_flat_envelope": 945168615
+  },
+  "cutoff_trials": {
+    "1/12": 1003590500,
+    "11/128": 972223395,
+    "17/192": 944191237
+  },
+  "generous_audit_time": "287497/300000",
+  "heights": {
+    "endpoints": 14838,
+    "full_rank_four_bands": 126,
+    "methods": {
+      "1": 888,
+      "2": 704,
+      "3": 156,
+      "4": 226,
+      "5": 205,
+      "6": 82,
+      "7": 137,
+      "8": 120
+    },
+    "slack": "1/861696"
+  },
+  "independently_checked_four_group_cells": 370650,
+  "inward_rectangles": 395,
+  "inward_units": 1014980743,
+  "log_two_enclosure": [
+    "346573/500000",
+    "138629839/200000000"
+  ],
+  "long_endpoint": "21/40",
+  "mesh": "1/384",
+  "narrow_intervals": 2,
+  "negative_comparison_slack": "1/1104",
+  "new_prism_cells": {
+    "expanded": 1078,
+    "reverse_composite": 1022
+  },
+  "next_reciprocal": "1/24",
+  "obstruction_scalar_vectors": 1687,
+  "omega_caps_1e5": [
+    52602,
+    54363,
+    55515,
+    56219,
+    56591,
+    56714,
+    56715,
+    56648,
+    56439,
+    56153
+  ],
+  "outer_columns": 94,
+  "outer_runs": 888,
+  "polygons": 85,
+  "prisms": 24,
+  "quantum": 1000000000,
+  "raster_runs": 2577,
+  "restricted_family_loss_lower": "1014980743/1000000000",
+  "retained_reference_lower": "55808763/1000000000",
+  "short_endpoint": "1/23",
+  "theta": "229/10000",
+  "theta_threshold": "21/920",
+  "total_loss_upper": "944191237/1000000000",
+  "upper_units": 944191237,
+  "upper_units_by_mode": {
+    "direct": 0,
+    "drop": 101861393,
+    "expand": 47175593,
+    "reverse": 795154251
+  },
+  "y": "263/500"
+}
