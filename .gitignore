@@ -25,3 +25,6 @@ venv/
 
 # Confidential movan.tech Goldbach checkout
 goldbach-work/
+
+# Split >100 MiB uncompressed JSON archive (tracked via results.json.gz.part-*)
+tracks/wave21_1plus1_sub550_centered_kernel/results.json

@@ -1,0 +1,41 @@
+import Sub550CenteredGoldbach1Plus1.Preprint.Parameters
+namespace AO2.Preprint
+open AO2.Profile
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+noncomputable def hmE4500 : Entry far := ⟨[9260,10140,12540,26880], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4501 : Entry far := ⟨[9260,10160,12600,26840], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4502 : Entry far := ⟨[9300,10060,12600,26800], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4503 : Entry far := ⟨[9340,10060,12500,26820], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4504 : Entry far := ⟨[9340,10080,12600,26760], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4505 : Entry far := ⟨[9380,10080,12540,26780], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4506 : Entry far := ⟨[9380,10100,12560,26740], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4507 : Entry far := ⟨[9300,10120,12560,26820], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4508 : Entry far := ⟨[9300,10160,12540,26840], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4509 : Entry far := ⟨[9360,9980,12560,26800], (.levels (.cell 1 0x804041402240124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4510 : Entry far := ⟨[9400,10160,12540,26740], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4511 : Entry far := ⟨[9100,10040,12720,26940], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4512 : Entry far := ⟨[9080,10040,12740,26940], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4513 : Entry far := ⟨[9120,10060,12740,26900], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4514 : Entry far := ⟨[9100,10120,12680,26960], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4515 : Entry far := ⟨[9080,10100,12780,26900], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4516 : Entry far := ⟨[9020,10040,12800,26940], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+
+noncomputable def hmE4517 : Entry far := ⟨[9080,10060,12800,26880], (.levels (.cell 1 0x804041402210124) (.levels (.levels (.cell 1 0x801041402210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.heights (.cell 1 0x801041102210121) (.levels (.cell 1 0x801041402210121) (.cell 1 0x801041102210121))))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))) (.cell 1 0x801041102210121))), rfl⟩
+end AO2.Preprint
