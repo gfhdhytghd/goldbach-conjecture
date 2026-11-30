@@ -1,0 +1,978 @@
+{
+  "global_target": "15/19",
+  "global_status": "analytic deduction in the manuscript, conditional transfer in Lean",
+  "rectangle": {
+    "phi": "1/4",
+    "damping": "9/2",
+    "requires": "quarter-exponent analytic inputs",
+    "small_first_clip_upper": "2126099407432761/125000000000000",
+    "small_first_gap": "lambda1/2",
+    "rows": [
+      {
+        "lower": "1/10",
+        "upper": "1/5",
+        "cut": "17/10",
+        "scale": "0",
+        "threshold": "17/10",
+        "slots": 1,
+        "head_upper_ppm": 637629,
+        "tail_upper_ppm": 323888,
+        "total_upper_ppm": 961516
+      },
+      {
+        "lower": "1/5",
+        "upper": "3/10",
+        "cut": "79/50",
+        "scale": "0",
+        "threshold": "79/50",
+        "slots": 1,
+        "head_upper_ppm": 406570,
+        "tail_upper_ppm": 428089,
+        "total_upper_ppm": 834659
+      },
+      {
+        "lower": "3/10",
+        "upper": "2/5",
+        "cut": "77/50",
+        "scale": "9/10",
+        "threshold": "129/100",
+        "slots": 1,
+        "head_upper_ppm": 294570,
+        "tail_upper_ppm": 463004,
+        "total_upper_ppm": 757573
+      },
+      {
+        "lower": "2/5",
+        "upper": "3/5",
+        "cut": "31/20",
+        "scale": "23/25",
+        "threshold": "23/25",
+        "slots": 2,
+        "head_upper_ppm": 391964,
+        "tail_upper_ppm": 441904,
+        "total_upper_ppm": 833867
+      },
+      {
+        "lower": "3/5",
+        "upper": null,
+        "cut": "39/25",
+        "scale": "24/25",
+        "threshold": "351/500",
+        "slots": 2,
+        "head_upper_ppm": 280521,
+        "tail_upper_ppm": 413231,
+        "total_upper_ppm": 693751
+      }
+    ]
+  },
+  "unrestricted_groups": {
+    "phi": "1/3",
+    "damping": "19/4",
+    "small_first_clip_upper": "12445085867847291/500000000000000",
+    "rows": [
+      {
+        "lower": "1/10",
+        "cut": "79/50",
+        "group_count_upper": "1000000000000000000000000000000/41116801052275293126265715321",
+        "global_head_ppm": 621886,
+        "global_clip_ppm": 749481,
+        "single_group_clip_ppm": 30556,
+        "square_sum_ppm": 447647
+      },
+      {
+        "lower": "3/10",
+        "cut": "119/100",
+        "group_count_upper": "1000000000000000000000000000000/44364708184510155165036791129",
+        "global_head_ppm": 608455,
+        "global_clip_ppm": 1758547,
+        "single_group_clip_ppm": 95533,
+        "square_sum_ppm": 654470
+      }
+    ]
+  },
+  "moderate": {
+    "geometric_cap": "4/19",
+    "gap_price": "9/100",
+    "core": "257/1000",
+    "annuli": [
+      {
+        "lower": "257/1000",
+        "upper": "13/50",
+        "power": "49/100",
+        "margins": {
+          "fixed_shallow": "72131/19000000",
+          "fixed_bulk": "155499/1000000",
+          "fixed_total": "1959/10000",
+          "gram_shallow": "72131/9500000",
+          "gram_bulk": "155499/500000",
+          "gram_total": "1959/5000",
+          "regular_saving": "4073/95000",
+          "mixed_saving": "109/95000",
+          "pointwise_error": "3487/5000",
+          "integrated_error": "5659/5000"
+        }
+      },
+      {
+        "lower": "13/50",
+        "upper": "27/100",
+        "power": "23/50",
+        "margins": {
+          "fixed_shallow": "180531/19000000",
+          "fixed_bulk": "144999/1000000",
+          "fixed_total": "943/5000",
+          "gram_shallow": "180531/9500000",
+          "gram_bulk": "144999/500000",
+          "gram_total": "943/2500",
+          "regular_saving": "833/23750",
+          "mixed_saving": "83/47500",
+          "pointwise_error": "867/1250",
+          "integrated_error": "692/625"
+        }
+      },
+      {
+        "lower": "27/100",
+        "upper": "29/100",
+        "power": "39/100",
+        "margins": {
+          "fixed_shallow": "305953/9500000",
+          "fixed_bulk": "128499/1000000",
+          "fixed_total": "1749/10000",
+          "gram_shallow": "305953/4750000",
+          "gram_bulk": "128499/500000",
+          "gram_total": "1749/5000",
+          "regular_saving": "236/11875",
+          "mixed_saving": "869/95000",
+          "pointwise_error": "6849/10000",
+          "integrated_error": "5299/5000"
+        }
+      },
+      {
+        "lower": "29/100",
+        "upper": "8/25",
+        "power": "8/25",
+        "margins": {
+          "fixed_shallow": "657581/19000000",
+          "fixed_bulk": "87999/1000000",
+          "fixed_total": "189/1250",
+          "gram_shallow": "657581/9500000",
+          "gram_bulk": "87999/500000",
+          "gram_total": "189/625",
+          "regular_saving": "697/47500",
+          "mixed_saving": "434/11875",
+          "pointwise_error": "3331/5000",
+          "integrated_error": "614/625"
+        }
+      },
+      {
+        "lower": "8/25",
+        "upper": "9/25",
+        "power": "6/25",
+        "margins": {
+          "fixed_shallow": "546381/19000000",
+          "fixed_bulk": "27999/1000000",
+          "fixed_total": "74/625",
+          "gram_shallow": "546381/9500000",
+          "gram_bulk": "27999/500000",
+          "gram_total": "148/625",
+          "regular_saving": "377/23750",
+          "mixed_saving": "1951/23750",
+          "pointwise_error": "399/625",
+          "integrated_error": "548/625"
+        }
+      },
+      {
+        "lower": "9/25",
+        "upper": "79/200",
+        "power": "1/10",
+        "margins": {
+          "fixed_shallow": "975553/9500000",
+          "fixed_bulk": "6999/1000000",
+          "fixed_total": "12/125",
+          "gram_shallow": "975553/4750000",
+          "gram_bulk": "6999/500000",
+          "gram_total": "24/125",
+          "regular_saving": "13/2375",
+          "mixed_saving": "1301/9500",
+          "pointwise_error": "1227/2000",
+          "integrated_error": "797/1000"
+        }
+      }
+    ],
+    "strips": {
+      "intercept": {
+        "interval": [
+          "1/1000",
+          "19/164"
+        ],
+        "coefficients": [
+          "2843800042443/4750000000000",
+          "67722726938721/194750000000000",
+          "2388308510619/15969500000000",
+          "527923581/127756000000"
+        ]
+      },
+      "ratio": {
+        "interval": [
+          "1/1000",
+          "19/164"
+        ],
+        "coefficients": [
+          "246266231627247/62500000000000",
+          "25569565918849/15375000000000",
+          "2649164475937/5043000000000",
+          "12499460499/137842000000"
+        ]
+      },
+      "absolute": {
+        "interval": [
+          "19/164",
+          "19/125"
+        ],
+        "coefficients": [
+          "527923581/336200000000",
+          "348883358211/42025000000000",
+          "18145454433/1281250000000",
+          "598492779/31250000000"
+        ]
+      },
+      "ratio_absolute": {
+        "interval": [
+          "19/164",
+          "19/125"
+        ],
+        "coefficients": [
+          "1290/1681",
+          "82811/168100",
+          "607367/2562500",
+          "9/15625"
+        ]
+      },
+      "blended": {
+        "interval": [
+          "19/125",
+          "1/4"
+        ],
+        "coefficients": [
+          "595957587/78125000000",
+          "1407623557/39062500000",
+          "3547429793/62500000000",
+          "34899699/500000000"
+        ]
+      },
+      "fixed": {
+        "interval": [
+          "1/4",
+          "1/2"
+        ],
+        "coefficients": [
+          "579957/100000000",
+          "1886641/50000000",
+          "6966607/100000000",
+          "2539983/25000000"
+        ]
+      },
+      "shallow_pair": {
+        "interval": [
+          "0",
+          "1/1000"
+        ],
+        "coefficients": [
+          "15728391351/19000000000",
+          "7782233360149/9500000000000",
+          "1925187003882617/2375000000000000",
+          "1904934454411557/2375000000000000"
+        ]
+      }
+    },
+    "margins": {
+      "core_gram_shallow": "91350311/38000000000",
+      "core_gram_bulk": "3163971/10000000",
+      "core_gram_total": "19799991/50000000",
+      "linear_total": "7649991/50000000",
+      "replacement": "26224991/50000000",
+      "shallow_linear_low": "448486855241693/782201462000000",
+      "shallow_linear_high": "322565851351/37772000000000",
+      "outer": "17/3800",
+      "completion": "359/3800",
+      "proper_power": "41/100"
+    }
+  },
+  "small_conductor": {
+    "geometric_cap": "37/200",
+    "gap_price": "37/400",
+    "core": "257/1000",
+    "annuli": [
+      {
+        "lower": "257/1000",
+        "upper": "13/50",
+        "power": "49/100",
+        "margins": {
+          "fixed_shallow": "42071/4000000",
+          "fixed_bulk": "74687/500000",
+          "fixed_total": "7787/40000",
+          "gram_shallow": "42071/2000000",
+          "gram_bulk": "74687/250000",
+          "gram_total": "7787/20000",
+          "regular_saving": "8127/190000",
+          "mixed_saving": "9167/380000",
+          "pointwise_error": "27847/40000",
+          "integrated_error": "22587/20000"
+        }
+      },
+      {
+        "lower": "13/50",
+        "upper": "27/100",
+        "power": "23/50",
+        "margins": {
+          "fixed_shallow": "31623/2000000",
+          "fixed_bulk": "139249/1000000",
+          "fixed_total": "3749/20000",
+          "gram_shallow": "31623/1000000",
+          "gram_bulk": "139249/500000",
+          "gram_total": "3749/10000",
+          "regular_saving": "1647/47500",
+          "mixed_saving": "4669/190000",
+          "pointwise_error": "13849/20000",
+          "integrated_error": "11049/10000"
+        }
+      },
+      {
+        "lower": "27/100",
+        "upper": "29/100",
+        "power": "39/100",
+        "margins": {
+          "fixed_shallow": "150221/4000000",
+          "fixed_bulk": "15453/125000",
+          "fixed_total": "6957/40000",
+          "gram_shallow": "150221/2000000",
+          "gram_bulk": "15453/62500",
+          "gram_total": "6957/20000",
+          "regular_saving": "3567/190000",
+          "mixed_saving": "12017/380000",
+          "pointwise_error": "27357/40000",
+          "integrated_error": "21157/20000"
+        }
+      },
+      {
+        "lower": "29/100",
+        "upper": "8/25",
+        "power": "8/25",
+        "margins": {
+          "fixed_shallow": "38999/1000000",
+          "fixed_bulk": "83999/1000000",
+          "fixed_total": "94/625",
+          "gram_shallow": "38999/500000",
+          "gram_bulk": "83999/500000",
+          "gram_total": "188/625",
+          "regular_saving": "1223/95000",
+          "mixed_saving": "2787/47500",
+          "pointwise_error": "3327/5000",
+          "integrated_error": "613/625"
+        }
+      },
+      {
+        "lower": "8/25",
+        "upper": "9/25",
+        "power": "6/25",
+        "margins": {
+          "fixed_shallow": "32049/1000000",
+          "fixed_bulk": "24999/1000000",
+          "fixed_total": "589/5000",
+          "gram_shallow": "32049/500000",
+          "gram_bulk": "24999/500000",
+          "gram_total": "589/2500",
+          "regular_saving": "1261/95000",
+          "mixed_saving": "2467/23750",
+          "pointwise_error": "3189/5000",
+          "integrated_error": "2189/2500"
+        }
+      },
+      {
+        "lower": "9/25",
+        "upper": "397/1000",
+        "power": "1/10",
+        "margins": {
+          "fixed_shallow": "199823/2000000",
+          "fixed_bulk": "949/1000000",
+          "fixed_total": "3/32",
+          "gram_shallow": "199823/1000000",
+          "gram_bulk": "949/500000",
+          "gram_total": "3/16",
+          "regular_saving": "7/4750",
+          "mixed_saving": "6003/38000",
+          "pointwise_error": "2449/4000",
+          "integrated_error": "1581/2000"
+        }
+      }
+    ],
+    "strips": {
+      "intercept": {
+        "interval": [
+          "1/1000",
+          "4/33"
+        ],
+        "coefficients": [
+          "1292768685141/2000000000000",
+          "4145009345311/11000000000000",
+          "726252906521/4400000000000",
+          "3907089/352000000"
+        ]
+      },
+      "ratio": {
+        "interval": [
+          "1/1000",
+          "4/33"
+        ],
+        "coefficients": [
+          "246266231627247/62500000000000",
+          "38531274973153/24750000000000",
+          "688737496333/1633500000000",
+          "228887/6655000"
+        ]
+      },
+      "absolute": {
+        "interval": [
+          "4/33",
+          "19/125"
+        ],
+        "coefficients": [
+          "434121/88000000",
+          "2941027547/275000000000",
+          "21758233357/1375000000000",
+          "2540220681/125000000000"
+        ]
+      },
+      "ratio_absolute": {
+        "interval": [
+          "4/33",
+          "19/125"
+        ],
+        "coefficients": [
+          "64/99",
+          "15491/37125",
+          "28402/140625",
+          "9/15625"
+        ]
+      },
+      "blended": {
+        "interval": [
+          "19/125",
+          "1/4"
+        ],
+        "coefficients": [
+          "1106327793/312500000000",
+          "20089472047/625000000000",
+          "3316429331/62500000000",
+          "66299391/1000000000"
+        ]
+      },
+      "fixed": {
+        "interval": [
+          "1/4",
+          "1/2"
+        ],
+        "coefficients": [
+          "659913/200000000",
+          "7046563/200000000",
+          "13433213/200000000",
+          "19819863/200000000"
+        ]
+      },
+      "shallow_pair": {
+        "interval": [
+          "0",
+          "1/1000"
+        ],
+        "coefficients": [
+          "1770488793/2000000000",
+          "876501915707/1000000000000",
+          "216952448879431/250000000000000",
+          "214791960983091/250000000000000"
+        ]
+      }
+    },
+    "margins": {
+      "core_gram_shallow": "64484353/4000000000",
+      "core_gram_bulk": "12155883/40000000",
+      "core_gram_total": "78699963/200000000",
+      "linear_total": "30099963/200000000",
+      "replacement": "104399963/200000000",
+      "shallow_linear_low": "102334758381683/164673992000000",
+      "shallow_linear_high": "34069168793/3976000000000",
+      "outer": "7/4750",
+      "completion": "239/2000",
+      "proper_power": "163/400"
+    }
+  },
+  "localized": {
+    "theta_floor": "3/5",
+    "open_saving_cap": "4/165",
+    "gap_rule": "2*d < theta-3/5",
+    "margins": {
+      "eps_upper": "1/132000",
+      "open_gram_shallow": "4097/1000",
+      "gram_bulk": "83/4400",
+      "gram_total": "10333/55000",
+      "linear_total": "4833/55000",
+      "low_pair": "124934616161/905706956000",
+      "low_linear": "350863403061/905706956000",
+      "shallow_list": "1/2500",
+      "high_pair": "3327/220000",
+      "marked_spacing": "2393/66000",
+      "marked_endpoints": "9467/16500",
+      "completion": "4/11",
+      "replacement": "21333/55000",
+      "ai3_no_close_cap": "721/4290"
+    },
+    "strips": {
+      "intercept": {
+        "interval": [
+          "1/1000",
+          "4/33"
+        ],
+        "coefficients": [
+          "10411054267/11000000000",
+          "76652718079/121000000000",
+          "1373290573/3630000000",
+          "8757/48400"
+        ]
+      },
+      "ratio": {
+        "interval": [
+          "1/1000",
+          "4/33"
+        ],
+        "coefficients": [
+          "985064555247/250000000000",
+          "154119097153/99000000000",
+          "2754448333/6534000000",
+          "2741/79860"
+        ]
+      },
+      "absolute": {
+        "interval": [
+          "4/33",
+          "19/125"
+        ],
+        "coefficients": [
+          "973/12100",
+          "233484407/2722500000",
+          "1539523859/17015625000",
+          "65010917/687500000"
+        ]
+      },
+      "ratio_absolute": {
+        "interval": [
+          "4/33",
+          "19/125"
+        ],
+        "coefficients": [
+          "64/99",
+          "15491/37125",
+          "28402/140625",
+          "9/15625"
+        ]
+      },
+      "blended": {
+        "interval": [
+          "19/125",
+          "1/3"
+        ],
+        "coefficients": [
+          "142205501/1718750000",
+          "48393641/468750000",
+          "20097607/206250000",
+          "35941/550000"
+        ]
+      },
+      "fixed": {
+        "interval": [
+          "1/3",
+          "1/2"
+        ],
+        "coefficients": [
+          "247/220000",
+          "4397/1320000",
+          "457/82500",
+          "3409/440000"
+        ]
+      }
+    }
+  },
+  "wider_windows": {
+    "adaptive_single_core_endpoints": [
+      {
+        "conductor": "4/165",
+        "width": "2/5",
+        "margins": {
+          "gram_bulk": "21331/1100000",
+          "gram_total": "2583333/13750000",
+          "linear_total": "1208333/13750000",
+          "low_pair": "11416394858453/61752747000000",
+          "shallow_linear_low": "418523833462517/452853478000000",
+          "shallow_linear_high": "110306991/13667500000",
+          "list": "1/2500",
+          "marked_spacing": "1/1000",
+          "marked_endpoints": "9467/16500",
+          "high_pair": "82499/41250000",
+          "completion": "4/11",
+          "replacement": "5333333/13750000"
+        },
+        "strips": {
+          "intercept": {
+            "interval": [
+              "1/1000",
+              "4/33"
+            ],
+            "coefficients": [
+              "2603480122267/2750000000000",
+              "57505864102237/90750000000000",
+              "343425752573/907500000000",
+              "2189997/12100000"
+            ]
+          },
+          "ratio": {
+            "interval": [
+              "1/1000",
+              "4/33"
+            ],
+            "coefficients": [
+              "246266231627247/62500000000000",
+              "38531274973153/24750000000000",
+              "688737496333/1633500000000",
+              "228887/6655000"
+            ]
+          },
+          "absolute": {
+            "interval": [
+              "4/33",
+              "19/125"
+            ],
+            "coefficients": [
+              "243333/3025000",
+              "19463529469/226875000000",
+              "128335719953/1417968750000",
+              "16257978917/171875000000"
+            ]
+          },
+          "ratio_absolute": {
+            "interval": [
+              "4/33",
+              "19/125"
+            ],
+            "coefficients": [
+              "64/99",
+              "15491/37125",
+              "28402/140625",
+              "9/15625"
+            ]
+          },
+          "blended": {
+            "interval": [
+              "19/125",
+              "1/3"
+            ],
+            "coefficients": [
+              "35582209501/429687500000",
+              "12108957641/117187500000",
+              "5029645607/51562500000",
+              "8999941/137500000"
+            ]
+          },
+          "fixed": {
+            "interval": [
+              "1/3",
+              "1/2"
+            ],
+            "coefficients": [
+              "66647/55000000",
+              "1133197/330000000",
+              "116657/20625000",
+              "866609/110000000"
+            ]
+          }
+        }
+      },
+      {
+        "conductor": "3/20",
+        "width": "221/760",
+        "margins": {
+          "gram_bulk": "17419791/76000000",
+          "gram_total": "130499943/380000000",
+          "linear_total": "50999943/380000000",
+          "low_pair": "3599502067271/27935766500000",
+          "shallow_linear_low": "56594651964019/82336996000000",
+          "shallow_linear_high": "227917979/26980000000",
+          "list": "159/190000",
+          "marked_spacing": "1/1000",
+          "marked_endpoints": "56/125",
+          "high_pair": "39997/20000000",
+          "completion": "5/76",
+          "replacement": "185749943/380000000"
+        },
+        "strips": {
+          "intercept": {
+            "interval": [
+              "1/1000",
+              "4/33"
+            ],
+            "coefficients": [
+              "711773171163/1000000000000",
+              "2380076320203/5500000000000",
+              "93065669679/440000000000",
+              "1692711/35200000"
+            ]
+          },
+          "ratio": {
+            "interval": [
+              "1/1000",
+              "4/33"
+            ],
+            "coefficients": [
+              "246266231627247/62500000000000",
+              "38531274973153/24750000000000",
+              "688737496333/1633500000000",
+              "228887/6655000"
+            ]
+          },
+          "absolute": {
+            "interval": [
+              "4/33",
+              "19/125"
+            ],
+            "coefficients": [
+              "188079/8800000",
+              "743717353/27500000000",
+              "22057745031/687500000000",
+              "2280736863/62500000000"
+            ]
+          },
+          "ratio_absolute": {
+            "interval": [
+              "4/33",
+              "19/125"
+            ],
+            "coefficients": [
+              "64/99",
+              "15491/37125",
+              "28402/140625",
+              "9/15625"
+            ]
+          },
+          "blended": {
+            "interval": [
+              "19/125",
+              "1/3"
+            ],
+            "coefficients": [
+              "3098422839/156250000000",
+              "581708278391/8906250000000",
+              "30100960903/356250000000",
+              "73499449/950000000"
+            ]
+          },
+          "fixed": {
+            "interval": [
+              "1/3",
+              "1/2"
+            ],
+            "coefficients": [
+              "9766483/380000000",
+              "48432719/1140000000",
+              "67565989/1140000000",
+              "28899753/380000000"
+            ]
+          }
+        }
+      }
+    ],
+    "adaptive_rate": "d < min((theta-3/5)/2,(38*theta-22)/109)",
+    "two_tier_upper_cut": "37/200",
+    "sample_theta": "9/10",
+    "sample_saving": "11/80",
+    "sample_exponent": "61/80",
+    "sample_cut": "139/1000",
+    "sample_annulus_margins": [
+      {
+        "fourth": "209/12500",
+        "mixed": "6661/100000"
+      },
+      {
+        "fourth": "569/50000",
+        "mixed": "1711/25000"
+      },
+      {
+        "fourth": "6/3125",
+        "mixed": "7871/100000"
+      },
+      {
+        "fourth": "123/50000",
+        "mixed": "5449/50000"
+      },
+      {
+        "fourth": "511/50000",
+        "mixed": "7893/50000"
+      },
+      {
+        "fourth": "113/10000",
+        "mixed": "273/1250"
+      }
+    ],
+    "sample_outer_margin": "41/2000"
+  },
+  "local_counterexample": {
+    "modulus": 27,
+    "generator": 2,
+    "distinct_phases": 18,
+    "primitive_witness": [
+      1,
+      10
+    ],
+    "phase_differences": [
+      9
+    ],
+    "unit_count": 18,
+    "relative": "1",
+    "proposed_upper": "1/18",
+    "arithmetic_parameter": 1,
+    "crt_even_residue_checks": 651
+  },
+  "progression_character_checks": [
+    {
+      "r": 7,
+      "real_slot": 1,
+      "b": 5,
+      "cofactor": 3,
+      "q": 15,
+      "checked_targets": 15
+    },
+    {
+      "r": 7,
+      "real_slot": 7,
+      "b": 5,
+      "cofactor": 3,
+      "q": 105,
+      "checked_targets": 15
+    },
+    {
+      "r": 28,
+      "real_slot": 28,
+      "b": 5,
+      "cofactor": 3,
+      "q": 420,
+      "checked_targets": 60
+    }
+  ],
+  "collision": {
+    "D": 225,
+    "interval": [
+      3,
+      6
+    ],
+    "primes": [
+      3,
+      5
+    ]
+  },
+  "deep": {
+    "sparse_sign": "+",
+    "abundant_sign": "-",
+    "progression_projection": {
+      "first_core": "9/40",
+      "outer": "9/25",
+      "exceptional_cutoff": "27/100",
+      "pole_padding": "1/2000",
+      "linear_depth_reserve": "1/100000",
+      "linear_boundaries": {
+        "fixed_gap": {
+          "interval": [
+            "37/200",
+            "4/19"
+          ],
+          "coefficients": [
+            "215448681/144400000000",
+            "1204905467/288800000000",
+            "1007098661/144400000000",
+            "150461733/15200000000"
+          ]
+        },
+        "page_gap": {
+          "interval": [
+            "37/200",
+            "4/19"
+          ],
+          "coefficients": [
+            "93133669/577600000000",
+            "239441293/433200000000",
+            "1636129337/1732800000000",
+            "385748917/288800000000"
+          ]
+        }
+      },
+      "regular_annuli": [
+        {
+          "lower": "9/40",
+          "upper": "1/4",
+          "supported_depth": "228/2443",
+          "margins": {
+            "shallow": "4713/3713360",
+            "bulk": "263/7600",
+            "total": "311/1520"
+          }
+        },
+        {
+          "lower": "1/4",
+          "upper": "7/25",
+          "supported_depth": "57/625",
+          "margins": {
+            "shallow": "17179/2375000",
+            "bulk": "3107/95000",
+            "total": "711/3800"
+          }
+        },
+        {
+          "lower": "7/25",
+          "upper": "8/25",
+          "supported_depth": "57/644",
+          "margins": {
+            "shallow": "4273/305900",
+            "bulk": "677/23750",
+            "total": "77/475"
+          }
+        },
+        {
+          "lower": "8/25",
+          "upper": "9/25",
+          "supported_depth": "19/221",
+          "margins": {
+            "shallow": "2748/104975",
+            "bulk": "348/11875",
+            "total": "27/190"
+          }
+        }
+      ],
+      "margins": {
+        "core_gram_shallow": "191/3040",
+        "core_gram_bulk": "187/475",
+        "core_bulk_count": "169/380",
+        "outer": "21/475",
+        "exceptional_annulus": "13/950",
+        "pole_annulus": "1/1000",
+        "progression_frequency_range": "2499/38000",
+        "dual_sieve_length": "8981/19000",
+        "repulsion_domain": "499867/13300000",
+        "candidate_cap": "1181/38000",
+        "real_completion": "113/1900",
+        "induction_error": "1861/3800"
+      }
+    },
+    "margins": {
+      "single_character_repulsion": "33734373/2584000000",
+      "cutoff_tail": "71/19000",
+      "sparse_outer": "21/475",
+      "supplied_minus_budget_deficit": "29/475",
+      "fourth_fifths_budget_deficit": "1/95"
+    }
+  },
+  "exponent_at_the_untwisted_worst_balance": "4/5"
+}

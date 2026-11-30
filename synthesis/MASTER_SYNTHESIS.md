@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**54 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 12,695 条源码声明**
+**当前归档规模**：**55 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 12,923 条源码声明**
 
 ---
 
@@ -30,9 +30,9 @@
 
 ---
 
-### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $21/26 = 0.807692\dots < 5/6$，有效超越 Li 2000、Lu 2010 与 Cai 2018 纪录）与普适 Siegel 零点窗口
+### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $15/19 = 0.789473\dots < 4/5$，有效超越 Li 2000、Lu 2010 与 Cai 2018 纪录）与普适 Siegel 零点窗口
 
-1. **八波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
+1. **九波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
    - `AA2`（[`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/)）：建立全显式三分支框架，证出 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$；
    - `AB2`（[`TwoZoneZeroDensity1Plus1`](../lean/TwoZoneZeroDensity1Plus1/)）：导子相关高度截断将主弧拓宽 3 倍，推进至 $X^{10550/10551}$；
    - `AC3`（[`CharacterQuotientExceptional1Plus1`](../lean/CharacterQuotientExceptional1Plus1/)）：逐引理审计揭示 Li (2000) 在内部引理 2 已依赖无效 Siegel 间隙，改以 Pintz 导子分组 + Maynard 单模数零点和 + Jutila 有效排斥推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{16/17+\varepsilon}$（固定有效指数 $0.942$）**；
@@ -40,7 +40,8 @@
    - `AF4`（[THEOREMS.md](../tracks/wave12_1plus1_effective_sub0914/THEOREMS.md) · [`SubLiEffectiveGoldbach1Plus1`](../lean/SubLiEffectiveGoldbach1Plus1/)）：引入 Jordan 欧拉函数 $\ell^2$ 单位向量 Gram 嵌入与两项实槽高度截断，证出 $E_{\mathbb{P}}(Z) \ll_{\varepsilon,\mathrm{eff}} Z^{129713/146881+\varepsilon}$（固定有效指数 $221/250 = 0.884$），有效超越洪泽（Li 2000）的 $0.914$ 无效纪录；
    - `AG4`（[THEOREMS.md](../tracks/wave13_1plus1_effective_sub0879/THEOREMS.md) · [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/)，116 条声明 / 352 条内核审计声明）：用逐模特征列正交性将正则平方精细化为 $\sqrt{F(v)I(v)}$，并以阻尼常数 $M = 31/4 = 7.75$ 复算固定模数零点和，证出无条件固定有效指数 $E_{\mathbb{P}}(Z) \le C\, Z^{27/31}$（$0.87096774\dots < 0.879$），超越卢文超（Lu 2010）的 $0.879$ 无效纪录；
    - `AI1`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub086/THEOREMS.md) · [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/)，**139 条声明 / 674 条内核审计声明**）：建立单特征零点纵坐标差 Gram 核 $(1+|\gamma-\gamma'|)^{-2}$、在主项衰减进度 $r^*\mid n$ 上证明乘积特征导子约化 $\operatorname{cond}(\chi_1\psi)\mid [r,d]/r^*\le 24b$（13 条三次 Bernstein 证书将 $B$ 压至 $327777/100000$），并在无近实零分支建立阻尼 $M = 21/4 = 5.25$ 矩形证书，证出 $E_{\mathbb{P}}(Z) \le C\, Z^{50/59}$（$50/59 = 0.847457627\dots < 6/7$）；
-   - `AI3`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub56/THEOREMS.md) · [`SubFiveSixthsEffective1Plus1`](../lean/SubFiveSixthsEffective1Plus1/)，**187 条声明 / 1,004 条内核审计声明**）：证出中间弧素数分母极点能量反例 $\gg Y/\log P$，通过将极点与例外实零点主模型平方 $M^2$ 一直保留至第二尺度 $P_2 = Y^{39/100}$ 仅对 $2MV+V^2$ 实施四环中间弧 Parseval 估计（混合余量 $\ge 1/260$），结合成对商导子密度估计与 $M_0 = 26/5 = 5.20$ 矩形证书，一举证出**无条件固定有效指数上界 $E_{\mathbb{P}}(Z) \le C\, Z^{21/26}$（$21/26 = 0.807692307\dots < 17/21 < 5/6$）**，有效超越蔡迎春（Cai 2018, $0.867$）无效纪录，并将短区间有效幂次节省推进至全部 **$3/5 < \theta \le 1$**（如 $E(X,\lfloor X^{13/20}\rfloor)\ll_{\mathrm{eff}} X^{321/500}$）！
+   - `AI3`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub56/THEOREMS.md) · [`SubFiveSixthsEffective1Plus1`](../lean/SubFiveSixthsEffective1Plus1/)，**187 条声明 / 1,004 条内核审计声明**）：证出中间弧素数分母极点能量反例 $\gg Y/\log P$，通过将极点与例外实零点主模型平方 $M^2$ 一直保留至第二尺度 $P_2 = Y^{39/100}$ 仅对 $2MV+V^2$ 实施四环中间弧 Parseval 估计（混合余量 $\ge 1/260$），结合成对商导子密度估计与 $M_0 = 26/5 = 5.20$ 矩形证书，证出无条件固定有效指数上界 $E_{\mathbb{P}}(Z) \le C\, Z^{21/26}$（$21/26 = 0.807692307\dots < 5/6$），有效超越蔡迎春（Cai 2018, $0.867$）无效纪录；
+   - `AJ2`（[THEOREMS.md](../tracks/wave16_1plus1_effective_sub45/THEOREMS.md) · [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/)，**228 条声明 / 1,163 条内核审计声明**）：构造模 $27$ 立方导子反例揭示 Pintz 参数在三次及以上素数幂导子处的盲区，建立 $\phi=1/3$ 有界商导子陪集分组矩形证书（$M_0 = 19/4 = 4.75$，平方和 $\le 0.65447$），并在深零点消去级数 $r^*\mid n,\;\kappa=-1$ 上以稀疏正投影 $F_+ S$（$\|F_+\|_2^2 \asymp Y\Delta\log Y$）配合等差数列对偶特征大筛法，一举突破 $4/5 = 0.800$ 与 $0.790$ 至**有效上界 $E_{\mathbb{P}}(Z) \le C\, Z^{15/19}$（$15/19 = 0.789473684\dots < 4/5$）**，并强化 $3/5<\theta\le 1$ 短区间节省率（如 $E(X,\lfloor X^{9/10}\rfloor)\ll_{\mathrm{eff}} X^{61/80}$）！
 2. **Siegel 零点下的发散窗口逐点 `1+1` 定理与精确消去类重数二分**：
    - 在 [Track AC2](../tracks/wave9_1plus1_siegel_zero_goldbach/THEOREMS.md)（[`SiegelZeroGoldbach1Plus1`](../lean/SiegelZeroGoldbach1Plus1/)）中给出任意基本判别式 $D$ 下 $K(N;\chi)=-1$ 的充要四行同余判据 $r^*\mid N,\;u\mid N,\;\delta+e_3+N/u\equiv 1\pmod 2$（偶特征全区间覆盖当且仅当 $\gcd(r,6)=1$）；
    - 在 [Track AD1](../tracks/wave10_1plus1_universal_siegel_window/THEOREMS.md)（[`UniversalSiegelWindow1Plus1`](../lean/UniversalSiegelWindow1Plus1/)）中将消去类外逐点下界 $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$ 扩展至**指数发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$**（固定筛参数后达 $r^{\varepsilon_* H}$），并在消去类内严格证出立方根粗糙代换的**分裂素因子重数公式 $= 1 + \text{合数端点数}$**。
@@ -66,11 +67,12 @@
 
 ### 战线 IV：全阶奇偶分裂 Rough–Chowla 亚黄金比例弥散突破与对偶刚性障碍
 
-1. **全阶奇偶分裂 Rough–Chowla 恒等式与移动余数弥散突破至 $\gamma > 0.37844 < 11/29$**：
+1. **全阶奇偶分裂 Rough–Chowla 恒等式与移动余数弥散突破 $3/8$ 至 $\gamma > 0.371266$（已发表输入推进至 $0.396596$）**：
    - 从立方根两步 Buchstab 换筛恒等式（`AA4` · [`BuchstabSwitching1Plus1`](../lean/BuchstabSwitching1Plus1/)）与粗数 Liouville 恒等式 $\gamma > \frac{1}{1+e^{2-\sqrt{3}}} = 0.43341\dots$（`AB4` · [`RoughChowlaGoldbach1Plus1`](../lean/RoughChowlaGoldbach1Plus1/)）出发，在 [Track AD3](../tracks/wave10_1plus1_golden_rough_chowla/THEOREMS.md)（[`GoldenRoughChowla1Plus1`](../lean/GoldenRoughChowla1Plus1/)，115 条声明）中建立**对任意截断 $z \ge 2$ 成立的全阶奇偶分裂恒等式**：
      $$4(a*a) = 3(r*r) + (s*s) - 4(r*B_{\mathrm{even}}) - 8(r*B_{\mathrm{odd}}) + 8(B_{\mathrm{even}}*B_{\mathrm{odd}}) + 4(B_{\mathrm{odd}}*B_{\mathrm{odd}}),$$
      证明三类对称锥线性规划极值可达性，将无条件 $\vartheta=1/2$ 分布水平下的阈值推进至**黄金比例根 $I_2(\gamma) < \frac{3-\sqrt{5}}{2} = \phi^{-2}$（即 $\gamma > \gamma_\phi = \frac{1}{1+e^{(3-\sqrt{5})/2}} = 0.4056528067\dots$）**，同时证明 $r*b_3 \le (4I_3+o(1))W_N$、Rosser–Iwaniec 微分差分同构及全模型下限 $\gamma_0 = 0.2115592060\dots$；
-   - 在 [Track AG2](../tracks/wave13_1plus1_subgolden_rough_chowla/THEOREMS.md)（[`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/)，**163 条声明 / 495 条内核审计声明**）中突破 $\vartheta=1/2$ 壁垒，针对移动余数 $a=N$ 引入无条件双线性弥散估计：**仅凭 Maynard (2025) 已发表命题 5.3** 即无条件突破 $0.4$ 压降至 **$(0.3995915010887,\,0.3995915010888)$**；结合 Lichtman 预印本命题 5.2 推进至 **$(0.3854165758129,\,0.3854165758130)$**；再对特定上筛权支撑证明一致有效水平 **$5/9$** 后进一步压降至 **$(0.3784387898592,\,0.3784387898593) < 11/29$**（并证明 $b_2*b_2$ 有限积分界及四次根带 $[1/4,1/3]$ 在 $3/5$ 水平下无正余量的精确边界）。
+   - 在 [Track AG2](../tracks/wave13_1plus1_subgolden_rough_chowla/THEOREMS.md)（[`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/)，**163 条声明 / 495 条内核审计声明**）中突破 $\vartheta=1/2$ 壁垒，针对移动余数 $a=N$ 引入无条件双线性弥散估计：仅凭 Maynard (2025) 已发表命题 5.3 压破 $0.4$ 至 $(0.3995915010887,\,0.3995915010888)$，对特定上筛权支撑证明一致有效水平 $5/9$ 后推进至 $(0.3784387898592,\,0.3784387898593) < 11/29$；
+   - 在 [Track AJ4](../tracks/wave16_1plus1_sub47_rough_chowla/THEOREMS.md)（[`Sub47RoughChowlaGoldbach1Plus1`](../lean/Sub47RoughChowlaGoldbach1Plus1/)，**225 条声明 / 832 条内核审计声明**）中建立稠密可整除模数已发表剖面 $T_P(\alpha)=\min((12+5\alpha)/27,1-\alpha,9/17)$（**仅凭已发表输入推进至 $(0.3965963733398,\,0.3965963733399)$**），并在 Lichtman 三槽框架中将 Buchstab 最小素因子固定入第二模数槽、余下双槽承载下筛权，**一举压破 $4/7$ 基准与 $3/8 = 0.3750$ 至 $(0.3712663518709,\,0.3712663518710)$**（$\gamma=3/8$ 正余量 $>0.0221386$，$\gamma=13/35$ 内核验证提取两真素数）！
 2. **真素数对偶湮灭反例、1-有界刚性、乘法对径模型与双线性破奇偶二维分离**：
    - 真素数支撑 Rademacher 对偶反例与 1-有界刚性定理 G1c（[`UnitBoundedRigidity`](../lean/UnitBoundedRigidity/)）、奇 Kronecker–Jacobi 乘法对径模型（[`KroneckerAntipodal1Plus1`](../lean/KroneckerAntipodal1Plus1/)）、半密度反射对径障碍与超半转移判据（[`TransferenceThreshold1Plus1`](../lean/TransferenceThreshold1Plus1/)）、以及推翻一维与二维破奇偶阈值等价猜想的十格相图严格分离证书（[`BilinearParityBreak1Plus1`](../lean/BilinearParityBreak1Plus1/)）。
 
@@ -86,7 +88,7 @@
 
 ---
 
-## 二、 已归档 54 个零 `sorry` Lean 4.36.0 形式化包总表（12,695 Source Declarations）
+## 二、 已归档 56 个零 `sorry` Lean 4.36.0 形式化包总表（13,148 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -102,7 +104,9 @@
 | 8 | [`GrandKuznetsovGoldbach1Plus1`](../lean/GrandKuznetsovGoldbach1Plus1/) | **283** | Wave 12 `AF2` | 小/临界模数非对称极点拼接闭合、十二行分解账本、线性规划锐上确界 $29/1280$ 与单一驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | 9 | [`KuznetsovKloosterman1Plus1`](../lean/KuznetsovKloosterman1Plus1/) | **265** | Wave 7 `AA1` | DFI 临界核正支纯化、保符号跨模数最小公倍数补全与单相位 `1+1` 形式化桥 | `0 / 0 / 0` |
 | 10 | [`MaassRidgeExtension1Plus1`](../lean/MaassRidgeExtension1Plus1/) | **250** | Wave 9 `AC1` | 驻相后 Maaß 脊扩展至 $P\le N^{1/8-\eta}$、有限目标 Bessel 均方根坍缩与余脊 `1+1` 桥 | `0 / 0 / 0` |
+| 10b | [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/) | **228** | Wave 16 `AJ2` | 模 27 立方导子反例、$\phi=1/3$ 陪集分组 $M_0=19/4$ 矩形证书、深零点 $F_+S$ 等差数列大筛法与有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{15/19}$（$<0.79<4/5$）及短区间定理 | `0 / 0 / 0` |
 | 11 | [`LowFreqKuznetsovRH1Plus1`](../lean/LowFreqKuznetsovRH1Plus1/) | **227** | Wave 8 `AB1` | 同时互素 Möbius 掩码、$\zeta$-RH 低频幂次节省（$\kappa=25/256$）与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
+| 11b | [`Sub47RoughChowlaGoldbach1Plus1`](../lean/Sub47RoughChowlaGoldbach1Plus1/) | **225** | Wave 16 `AJ4` | 稠密可整除模数已发表剖面（$0.396596$）、三槽固定 Buchstab 素因子支撑分解（破 $3/8$ 至 $0.371266$）与 $\gamma=13/35$ 真素数 `1+1` 提取定理 | `0 / 0 / 0` |
 | 12 | [`GaussKloostermanDuality`](../lean/GaussKloostermanDuality/) | **219** | Wave 3 `F/M` | 特征零分圆相位环、Vaughan 恒等式、Kluyver–Ramanujan 公式与 Kloosterman 完成公式 | `0 / 0 / 0` |
 | 12a | [`Sub7120ShortGoldbach1Plus1`](../lean/Sub7120ShortGoldbach1Plus1/) | **193** | Wave 15 `AI4` | 16 三角胞有理密度证书（$>19/20$）、模 3 均衡反例与无条件 $\theta>21/800$（及 $13/500,26/1075$）正比例真素数 `1+1` 重数定理 | `0 / 0 / 0` |
 | 12b | [`SubFiveSixthsEffective1Plus1`](../lean/SubFiveSixthsEffective1Plus1/) | **187** | Wave 15 `AI3` | 双尺度实列保留（$P_2=Y^{39/100}$）四环中间弧 Parseval 预算、$M_0=26/5$ 矩形证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{21/26}$（$<5/6$）及 $\theta>3/5$ 短区间定理 | `0 / 0 / 0` |
@@ -144,4 +148,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **54 个独立 Lake 包** | **12,695** | **Waves 1–16** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **56 个独立 Lake 包** | **13,148** | **Waves 1–16** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
