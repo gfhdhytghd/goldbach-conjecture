@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**48 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 8,604 条源码声明**
+**当前归档规模**：**49 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 8,743 条源码声明**
 
 ---
 
@@ -29,15 +29,16 @@
 
 ---
 
-### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $27/31 = 0.870967\dots$，有效超越 Li 2000 与 Lu 2010 纪录）与普适 Siegel 零点窗口
+### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $50/59 = 0.847457\dots < 6/7$，有效超越 Li 2000 与 Lu 2010 纪录）与普适 Siegel 零点窗口
 
-1. **六波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
+1. **七波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
    - `AA2`（[`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/)）：建立全显式三分支框架，证出 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$；
    - `AB2`（[`TwoZoneZeroDensity1Plus1`](../lean/TwoZoneZeroDensity1Plus1/)）：导子相关高度截断将主弧拓宽 3 倍，推进至 $X^{10550/10551}$；
    - `AC3`（[`CharacterQuotientExceptional1Plus1`](../lean/CharacterQuotientExceptional1Plus1/)）：逐引理审计揭示 Li (2000) 在内部引理 2 已依赖无效 Siegel 间隙，改以 Pintz 导子分组 + Maynard 单模数零点和 + Jutila 有效排斥推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{16/17+\varepsilon}$（固定有效指数 $0.942$）**；
    - `AE1`（[THEOREMS.md](../tracks/wave11_1plus1_effective_sub092/THEOREMS.md) · [`ConductorWeightedEffective1Plus1`](../lean/ConductorWeightedEffective1Plus1/)）：同时挖掘奇异级数导子比 $[r,d]/(r,d)$ 的双重增益与正则项 $W^2$ 平方收益，推进至**无条件有效上界 $E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{12/13+\varepsilon}$（固定有效指数 $231/250 = 0.924$）**；
    - `AF4`（[THEOREMS.md](../tracks/wave12_1plus1_effective_sub0914/THEOREMS.md) · [`SubLiEffectiveGoldbach1Plus1`](../lean/SubLiEffectiveGoldbach1Plus1/)）：引入 Jordan 欧拉函数 $\ell^2$ 单位向量 Gram 嵌入与两项实槽高度截断，证出 $E_{\mathbb{P}}(Z) \ll_{\varepsilon,\mathrm{eff}} Z^{129713/146881+\varepsilon}$（固定有效指数 $221/250 = 0.884$），有效超越洪泽（Li 2000）的 $0.914$ 无效纪录；
-   - `AG4`（[THEOREMS.md](../tracks/wave13_1plus1_effective_sub0879/THEOREMS.md) · [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/)，**116 条声明 / 352 条内核审计声明**）：进一步用逐模特征列正交性将正则平方精细化为单特征对角范数 $\sqrt{F(v)I(v)}$（近零点分支宽度需求降至 $800/207 < 3.865$），并以阻尼常数 **$M = 31/4 = 7.75$** 重新区间复算 Maynard 固定模数零点和（23 个区间最大有理上界 `996629/10^6 < 1`），一举证出**无条件固定有效指数上界 $E_{\mathbb{P}}(Z) \le C\, Z^{27/31}$（$27/31 = 0.87096774\dots < 0.879$）**，**在完全不使用 Siegel 定理的前提下正式超越卢文超（Lu 2010, *J. Number Theory* 130）著名的 $0.879$ 无效纪录**，同时将高 $\theta$ 有效短区间幂次节省推进至 $\theta > 287/387 \approx 0.7416$（如 $E(X,\lfloor X^{3/4}\rfloor)\ll_{\mathrm{eff}} X^{373/500}$）！
+   - `AG4`（[THEOREMS.md](../tracks/wave13_1plus1_effective_sub0879/THEOREMS.md) · [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/)，116 条声明 / 352 条内核审计声明）：用逐模特征列正交性将正则平方精细化为 $\sqrt{F(v)I(v)}$，并以阻尼常数 $M = 31/4 = 7.75$ 复算固定模数零点和，证出无条件固定有效指数 $E_{\mathbb{P}}(Z) \le C\, Z^{27/31}$（$0.87096774\dots < 0.879$），超越卢文超（Lu 2010）的 $0.879$ 无效纪录；
+   - `AI1`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub086/THEOREMS.md) · [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/)，**139 条声明 / 674 条内核审计声明**）：建立单特征零点纵坐标差 Gram 核 $(1+|\gamma-\gamma'|)^{-2}$、在主项衰减进度 $r^*\mid n$ 上证明乘积特征导子约化 $\operatorname{cond}(\chi_1\psi)\mid [r,d]/r^*\le 24b$（13 条三次 Bernstein 证书将 $B$ 压至 $327777/100000$），并在无近实零分支利用截断矩与前两零点凸包建立阻尼低至 **$M = 21/4 = 5.25$** 的全模数矩形零点和证书，一举证出**无条件固定有效指数上界 $E_{\mathbb{P}}(Z) \le C\, Z^{50/59}$（$50/59 = 0.847457627\dots < 0.850 < 6/7$）**，同时将高 $\theta$ 短区间有效幂次节省推进至 $\theta > 41/59 \approx 0.694915$（如 $E(X,\lfloor X^{7/10}\rfloor)\ll_{\mathrm{eff}} X^{279/400}$）！
 2. **Siegel 零点下的发散窗口逐点 `1+1` 定理与精确消去类重数二分**：
    - 在 [Track AC2](../tracks/wave9_1plus1_siegel_zero_goldbach/THEOREMS.md)（[`SiegelZeroGoldbach1Plus1`](../lean/SiegelZeroGoldbach1Plus1/)）中给出任意基本判别式 $D$ 下 $K(N;\chi)=-1$ 的充要四行同余判据 $r^*\mid N,\;u\mid N,\;\delta+e_3+N/u\equiv 1\pmod 2$（偶特征全区间覆盖当且仅当 $\gcd(r,6)=1$）；
    - 在 [Track AD1](../tracks/wave10_1plus1_universal_siegel_window/THEOREMS.md)（[`UniversalSiegelWindow1Plus1`](../lean/UniversalSiegelWindow1Plus1/)）中将消去类外逐点下界 $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$ 扩展至**指数发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$**（固定筛参数后达 $r^{\varepsilon_* H}$），并在消去类内严格证出立方根粗糙代换的**分裂素因子重数公式 $= 1 + \text{合数端点数}$**。
@@ -81,7 +82,7 @@
 
 ---
 
-## 二、 已归档 48 个零 `sorry` Lean 4.36.0 形式化包总表（8,604 Source Declarations）
+## 二、 已归档 49 个零 `sorry` Lean 4.36.0 形式化包总表（8,743 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -100,37 +101,38 @@
 | 13 | [`BilinearParityBreak1Plus1`](../lean/BilinearParityBreak1Plus1/) | **179** | Wave 5 `Y3` | 十格双线性相图、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离与 `1+1` 归约 | `0 / 0 / 0` |
 | 14 | [`RamanujanFourier1Plus1`](../lean/RamanujanFourier1Plus1/) | **168** | Wave 5 `Y5` | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均与真素数 `1+1` 判据 | `0 / 0 / 0` |
 | 15 | [`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/) | **163** | Wave 13 `AG2` | 移动余数 $a=N$ 弥散水平剖面、有理 Darboux 求积隔离（破 $0.40565$ 至 $0.39959$ 与 $0.37844<11/29$）及 `1+1` 提取定理 | `0 / 0 / 0` |
-| 16 | [`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/) | **133** | Wave 5 `Y2` | 56 格对称有理网格证书、$x=2$ 最优性下界与全区间短间隙最优常数 $C_*=2/(\ln 2)^2$ | `0 / 0 / 0` |
-| 17 | [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/) | **116** | Wave 13 `AG4` | 特征列正交对角不等式、$M=31/4$ 零点和证书、无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{27/31}$（超越 Lu $0.879$）与 $\theta>287/387$ 短区间定理 | `0 / 0 / 0` |
-| 18 | [`GoldenRoughChowla1Plus1`](../lean/GoldenRoughChowla1Plus1/) | **115** | Wave 10 `AD3` | 全阶奇偶分裂 Rough–Chowla 恒等式、三类锥极值见证与黄金比例阈值 $\gamma_\phi$ 有理隔离 | `0 / 0 / 0` |
-| 19 | [`SpectralDispersion1Plus1`](../lean/SpectralDispersion1Plus1/) | **113** | Wave 5 `Y1` | 无互素限制 Kloosterman 重组、有限弥散移位相关恒等式与双线性 `1+1` 桥 | `0 / 0 / 0` |
-| 20 | [`CharacterQuotientExceptional1Plus1`](../lean/CharacterQuotientExceptional1Plus1/) | **113** | Wave 9 `AC3` | 全周期角色商 Gram 正交恒等式、本原乘积导子判据与无条件有效例外集 $Y^{0.942}$（$16/17+\varepsilon$） | `0 / 0 / 0` |
-| 21 | [`TwoZoneZeroDensity1Plus1`](../lean/TwoZoneZeroDensity1Plus1/) | **113** | Wave 8 `AB2` | 导子相关三区零点密度预算、整数盒证书 $5275$ 与无条件有效例外集 $X^{10550/10551}$ | `0 / 0 / 0` |
-| 22 | [`VectorSieveShort1Plus1`](../lean/VectorSieveShort1Plus1/) | **111** | Wave 12 `AF1` | 四权向量筛恒等式与 $N=770$ 反例、高阶矩关联倾斜界及无条件 $\theta>7/120$（及 $13/225$）二进重数 `1+1` 定理 | `0 / 0 / 0` |
-| 23 | [`WideArcPowerSaving1Plus1`](../lean/WideArcPowerSaving1Plus1/) | **110** | Wave 12 `AF3` | 宽弧 Farey 不交、滑窗 Parseval、线性排斥因子比较及 $\theta>1/3,1/2,4/5$ 三档显式有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
-| 24 | [`RigidityAndVariational`](../lean/RigidityAndVariational/) | **104** | Wave 2 `D/E` | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Rademacher 对偶湮灭 | `0 / 0 / 0` |
-| 25 | [`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/) | **90** | Wave 14 `AH2` | 双阶 Dirichlet 局部能量预算、三因子 $8/33$ 交会障碍与 $8/41<\theta\le 1$（破 $1/5$）无条件有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
-| 26 | [`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/) | **86** | Wave 7 `AA2` | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 余量与无条件有效幂次节省 $X^{45347/45348}$ | `0 / 0 / 0` |
-| 27 | [`UnitBoundedRigidity`](../lean/UnitBoundedRigidity/) | **84** | Wave 2 `G` | Selberg $\Lambda^2$ 二次型精确极小值与 1-有界粗糙度相变刚性定理 G1c | `0 / 0 / 0` |
-| 28 | [`AsymmetricHarmanShort1Plus1`](../lean/AsymmetricHarmanShort1Plus1/) | **82** | Wave 9 `AC4` | 非对称筛权 Bessel–Parseval 耦合、中心 $4/7$ 六子积障碍与无条件 $\theta>7/55$ 短区间 `1+1` | `0 / 0 / 0` |
-| 29 | [`UniversalSiegelWindow1Plus1`](../lean/UniversalSiegelWindow1Plus1/) | **82** | Wave 10 `AD1` | 发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$ 逐点 `1+1` 定理与消去类分裂素因子重数二分 | `0 / 0 / 0` |
-| 30 | [`SiegelZeroGoldbach1Plus1`](../lean/SiegelZeroGoldbach1Plus1/) | **80** | Wave 9 `AC2` | 带符号奇异级数完整四行消去同余判据、$\gcd(r,6)=1$ 充要条件与逐点 `1+1` 定理 | `0 / 0 / 0` |
-| 31 | [`SubLiEffectiveGoldbach1Plus1`](../lean/SubLiEffectiveGoldbach1Plus1/) | **79** | Wave 12 `AF4` | 导子 $\gcd$ 互素分组、双区向量混合不等式与无条件有效例外集 $Z^{221/250}$（渐近 $129713/146881+\varepsilon$，超越 Li $0.914$） | `0 / 0 / 0` |
-| 32 | [`MixedTermFordGRH`](../lean/MixedTermFordGRH/) | **77** | Wave 5 `T` | 光滑/粗糙唯一分解、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $\delta_0$ 精度界 | `0 / 0 / 0` |
-| 33 | [`ConductorWeightedEffective1Plus1`](../lean/ConductorWeightedEffective1Plus1/) | **76** | Wave 11 `AE1` | 单位约化核嵌套导子整除、$[r,d]/(r,d)$ 双重加权与无条件有效例外集 $Y^{231/250}$（$12/13+\varepsilon$） | `0 / 0 / 0` |
-| 34 | [`KroneckerAntipodal1Plus1`](../lean/KroneckerAntipodal1Plus1/) | **76** | Wave 7 `AA3` | 乘法对径逆刚性定理与模 14 反例、奇 Jacobi 零卷积模型与低导子谱 `1+1` 桥 | `0 / 0 / 0` |
-| 35 | [`TransferenceThreshold1Plus1`](../lean/TransferenceThreshold1Plus1/) | **73** | Wave 6 `Z2` | 对径半密度反例、混合卷积超半不等式 $(f*f)\ge 2(f*\nu)-(\nu*\nu)$ 与真素数 `1+1` 转移定理 | `0 / 0 / 0` |
-| 36 | [`PowerSavingShort1Plus1`](../lean/PowerSavingShort1Plus1/) | **68** | Wave 11 `AE2` | 窄弧探测器尺度证书、对称局部 Bessel 界与有效短区间幂次节省局部化覆盖（$X^{43/48}$） | `0 / 0 / 0` |
-| 37 | [`TwoScaleSubQuarter1Plus1`](../lean/TwoScaleSubQuarter1Plus1/) | **66** | Wave 13 `AG3` | 双尺度实零点正性、Montgomery 条带精确平方恒等式、临界线 $1/4$ 紧边界与 $\theta>1/4$（破 $7/24$）有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
-| 38 | [`GuthMaynardShort1Plus1`](../lean/GuthMaynardShort1Plus1/) | **63** | Wave 8 `AB3` | Ingham–Guth–Maynard $30/13$ 上确界证书、$17/30$ 主弧与无条件 $68/495$ 短区间 `1+1` 定理 | `0 / 0 / 0` |
-| 39 | [`RoughChowlaGoldbach1Plus1`](../lean/RoughChowlaGoldbach1Plus1/) | **59** | Wave 8 `AB4` | 粗数 Liouville 主恒等式 $4aa=2(ar-rb)+rr+ss$ 与无条件 $2-\sqrt{3}$ 阈值证书 | `0 / 0 / 0` |
-| 40 | [`BuchstabSwitching1Plus1`](../lean/BuchstabSwitching1Plus1/) | **57** | Wave 7 `AA4` | 立方根粗数/半素数精确二分、双换筛恒等式与 GEH 奇偶守恒 `1+1` 桥 | `0 / 0 / 0` |
-| 41 | [`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/) | **38** | Wave 5 `Y4` | 跨特征零点对相关预算组合与显式 $(\log Y)^{10}$ 真素数 `1+1` 例外集 | `0 / 0 / 0` |
-| 42 | [`TruncatedGoldston1Plus1`](../lean/TruncatedGoldston1Plus1/) | **36** | Wave 6 `Z1` | 截断除数残差恒等式、真素数 `1+1` 逐点充要判据与 $\kappa(2-\kappa)$ 临界不等式 | `0 / 0 / 0` |
-| 43 | [`ChenSubTenGRH`](../lean/ChenSubTenGRH/) | **35** | Wave 4 `S` | 二倍区间归纳余量与显式 GRH 陈氏定理 $\log N \ge 10{,}777$（$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
-| 44 | [`ShortIntervalGoldbach`](../lean/ShortIntervalGoldbach/) | **30** | Wave 4 `R` | 块内约数质量恒等式与显式中心短区间上界 $\frac{243}{10}X^{3/2}(\log X)^3/H$ | `0 / 0 / 0` |
-| 45 | [`ChenBonferroniGRH`](../lean/ChenBonferroniGRH/) | **28** | Wave 3 `J` | Bonferroni 乘积余项界与 $\log\log N \ge 10.82$ 陈氏定理证书 | `0 / 0 / 0` |
-| 46 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
-| 47 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
-| 48 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **48 个独立 Lake 包** | **8,604** | **Waves 1–14** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| 16 | [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/) | **139** | Wave 15 `AI1` | 纵坐标差 Gram 核、衰减进度导子约化 Bernstein 证书、阻尼 $M=21/4$ 矩形证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{50/59}$（$<6/7$）及 $\theta>41/59$ 短区间定理 | `0 / 0 / 0` |
+| 17 | [`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/) | **133** | Wave 5 `Y2` | 56 格对称有理网格证书、$x=2$ 最优性下界与全区间短间隙最优常数 $C_*=2/(\ln 2)^2$ | `0 / 0 / 0` |
+| 18 | [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/) | **116** | Wave 13 `AG4` | 特征列正交对角不等式、$M=31/4$ 零点和证书、无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{27/31}$（超越 Lu $0.879$）与 $\theta>287/387$ 短区间定理 | `0 / 0 / 0` |
+| 19 | [`GoldenRoughChowla1Plus1`](../lean/GoldenRoughChowla1Plus1/) | **115** | Wave 10 `AD3` | 全阶奇偶分裂 Rough–Chowla 恒等式、三类锥极值见证与黄金比例阈值 $\gamma_\phi$ 有理隔离 | `0 / 0 / 0` |
+| 20 | [`SpectralDispersion1Plus1`](../lean/SpectralDispersion1Plus1/) | **113** | Wave 5 `Y1` | 无互素限制 Kloosterman 重组、有限弥散移位相关恒等式与双线性 `1+1` 桥 | `0 / 0 / 0` |
+| 21 | [`CharacterQuotientExceptional1Plus1`](../lean/CharacterQuotientExceptional1Plus1/) | **113** | Wave 9 `AC3` | 全周期角色商 Gram 正交恒等式、本原乘积导子判据与无条件有效例外集 $Y^{0.942}$（$16/17+\varepsilon$） | `0 / 0 / 0` |
+| 22 | [`TwoZoneZeroDensity1Plus1`](../lean/TwoZoneZeroDensity1Plus1/) | **113** | Wave 8 `AB2` | 导子相关三区零点密度预算、整数盒证书 $5275$ 与无条件有效例外集 $X^{10550/10551}$ | `0 / 0 / 0` |
+| 23 | [`VectorSieveShort1Plus1`](../lean/VectorSieveShort1Plus1/) | **111** | Wave 12 `AF1` | 四权向量筛恒等式与 $N=770$ 反例、高阶矩关联倾斜界及无条件 $\theta>7/120$（及 $13/225$）二进重数 `1+1` 定理 | `0 / 0 / 0` |
+| 24 | [`WideArcPowerSaving1Plus1`](../lean/WideArcPowerSaving1Plus1/) | **110** | Wave 12 `AF3` | 宽弧 Farey 不交、滑窗 Parseval、线性排斥因子比较及 $\theta>1/3,1/2,4/5$ 三档显式有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
+| 25 | [`RigidityAndVariational`](../lean/RigidityAndVariational/) | **104** | Wave 2 `D/E` | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Rademacher 对偶湮灭 | `0 / 0 / 0` |
+| 26 | [`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/) | **90** | Wave 14 `AH2` | 双阶 Dirichlet 局部能量预算、三因子 $8/33$ 交会障碍与 $8/41<\theta\le 1$（破 $1/5$）无条件有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
+| 27 | [`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/) | **86** | Wave 7 `AA2` | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 余量与无条件有效幂次节省 $X^{45347/45348}$ | `0 / 0 / 0` |
+| 28 | [`UnitBoundedRigidity`](../lean/UnitBoundedRigidity/) | **84** | Wave 2 `G` | Selberg $\Lambda^2$ 二次型精确极小值与 1-有界粗糙度相变刚性定理 G1c | `0 / 0 / 0` |
+| 29 | [`AsymmetricHarmanShort1Plus1`](../lean/AsymmetricHarmanShort1Plus1/) | **82** | Wave 9 `AC4` | 非对称筛权 Bessel–Parseval 耦合、中心 $4/7$ 六子积障碍与无条件 $\theta>7/55$ 短区间 `1+1` | `0 / 0 / 0` |
+| 30 | [`UniversalSiegelWindow1Plus1`](../lean/UniversalSiegelWindow1Plus1/) | **82** | Wave 10 `AD1` | 发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$ 逐点 `1+1` 定理与消去类分裂素因子重数二分 | `0 / 0 / 0` |
+| 31 | [`SiegelZeroGoldbach1Plus1`](../lean/SiegelZeroGoldbach1Plus1/) | **80** | Wave 9 `AC2` | 带符号奇异级数完整四行消去同余判据、$\gcd(r,6)=1$ 充要条件与逐点 `1+1` 定理 | `0 / 0 / 0` |
+| 32 | [`SubLiEffectiveGoldbach1Plus1`](../lean/SubLiEffectiveGoldbach1Plus1/) | **79** | Wave 12 `AF4` | 导子 $\gcd$ 互素分组、双区向量混合不等式与无条件有效例外集 $Z^{221/250}$（渐近 $129713/146881+\varepsilon$，超越 Li $0.914$） | `0 / 0 / 0` |
+| 33 | [`MixedTermFordGRH`](../lean/MixedTermFordGRH/) | **77** | Wave 5 `T` | 光滑/粗糙唯一分解、完备 Cauchy 实数上 Ford 连续鞍点最优性与 $\delta_0$ 精度界 | `0 / 0 / 0` |
+| 34 | [`ConductorWeightedEffective1Plus1`](../lean/ConductorWeightedEffective1Plus1/) | **76** | Wave 11 `AE1` | 单位约化核嵌套导子整除、$[r,d]/(r,d)$ 双重加权与无条件有效例外集 $Y^{231/250}$（$12/13+\varepsilon$） | `0 / 0 / 0` |
+| 35 | [`KroneckerAntipodal1Plus1`](../lean/KroneckerAntipodal1Plus1/) | **76** | Wave 7 `AA3` | 乘法对径逆刚性定理与模 14 反例、奇 Jacobi 零卷积模型与低导子谱 `1+1` 桥 | `0 / 0 / 0` |
+| 36 | [`TransferenceThreshold1Plus1`](../lean/TransferenceThreshold1Plus1/) | **73** | Wave 6 `Z2` | 对径半密度反例、混合卷积超半不等式 $(f*f)\ge 2(f*\nu)-(\nu*\nu)$ 与真素数 `1+1` 转移定理 | `0 / 0 / 0` |
+| 37 | [`PowerSavingShort1Plus1`](../lean/PowerSavingShort1Plus1/) | **68** | Wave 11 `AE2` | 窄弧探测器尺度证书、对称局部 Bessel 界与有效短区间幂次节省局部化覆盖（$X^{43/48}$） | `0 / 0 / 0` |
+| 38 | [`TwoScaleSubQuarter1Plus1`](../lean/TwoScaleSubQuarter1Plus1/) | **66** | Wave 13 `AG3` | 双尺度实零点正性、Montgomery 条带精确平方恒等式、临界线 $1/4$ 紧边界与 $\theta>1/4$（破 $7/24$）有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
+| 39 | [`GuthMaynardShort1Plus1`](../lean/GuthMaynardShort1Plus1/) | **63** | Wave 8 `AB3` | Ingham–Guth–Maynard $30/13$ 上确界证书、$17/30$ 主弧与无条件 $68/495$ 短区间 `1+1` 定理 | `0 / 0 / 0` |
+| 40 | [`RoughChowlaGoldbach1Plus1`](../lean/RoughChowlaGoldbach1Plus1/) | **59** | Wave 8 `AB4` | 粗数 Liouville 主恒等式 $4aa=2(ar-rb)+rr+ss$ 与无条件 $2-\sqrt{3}$ 阈值证书 | `0 / 0 / 0` |
+| 41 | [`BuchstabSwitching1Plus1`](../lean/BuchstabSwitching1Plus1/) | **57** | Wave 7 `AA4` | 立方根粗数/半素数精确二分、双换筛恒等式与 GEH 奇偶守恒 `1+1` 桥 | `0 / 0 / 0` |
+| 42 | [`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/) | **38** | Wave 5 `Y4` | 跨特征零点对相关预算组合与显式 $(\log Y)^{10}$ 真素数 `1+1` 例外集 | `0 / 0 / 0` |
+| 43 | [`TruncatedGoldston1Plus1`](../lean/TruncatedGoldston1Plus1/) | **36** | Wave 6 `Z1` | 截断除数残差恒等式、真素数 `1+1` 逐点充要判据与 $\kappa(2-\kappa)$ 临界不等式 | `0 / 0 / 0` |
+| 44 | [`ChenSubTenGRH`](../lean/ChenSubTenGRH/) | **35** | Wave 4 `S` | 二倍区间归纳余量与显式 GRH 陈氏定理 $\log N \ge 10{,}777$（$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
+| 45 | [`ShortIntervalGoldbach`](../lean/ShortIntervalGoldbach/) | **30** | Wave 4 `R` | 块内约数质量恒等式与显式中心短区间上界 $\frac{243}{10}X^{3/2}(\log X)^3/H$ | `0 / 0 / 0` |
+| 46 | [`ChenBonferroniGRH`](../lean/ChenBonferroniGRH/) | **28** | Wave 3 `J` | Bonferroni 乘积余项界与 $\log\log N \ge 10.82$ 陈氏定理证书 | `0 / 0 / 0` |
+| 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
+| 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
+| 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
+| **合计** | **49 个独立 Lake 包** | **8,743** | **Waves 1–15** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |

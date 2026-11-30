@@ -1,0 +1,6 @@
+name = "DeuringHeilbronnEffective1Plus1"
+version = "0.1.0"
+defaultTargets = ["DeuringHeilbronnEffective1Plus1"]
+
+[[lean_lib]]
+name = "DeuringHeilbronnEffective1Plus1"
