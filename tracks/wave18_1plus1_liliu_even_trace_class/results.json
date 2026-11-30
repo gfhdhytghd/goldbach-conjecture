@@ -1,0 +1,914 @@
+{
+  "method": "dyadic outward bounds; signed diagonal trace; positive Green transfers; certified Ritz witnesses with full-space remainder and two-domain enclosure of mode two",
+  "W_uniform_upper_at_L_10": [
+    "0.276621283",
+    "0.276621284"
+  ],
+  "uniform_nuclear_majorant": [
+    "163.739997880",
+    "163.739997881"
+  ],
+  "moduli": [
+    {
+      "N": 22028,
+      "ordered_interior_atoms": 106,
+      "half_mesh_cells": 2101,
+      "ordered_genuine_pairs": 100,
+      "ordered_pairs_with_proper_power": 6,
+      "proper_power_mass_over_N": [
+        "0.011745632",
+        "0.011745633"
+      ],
+      "ground_mass_lower_from_contraction": "0.060267293",
+      "genuine_witness": [
+        10957,
+        11071
+      ],
+      "trace_win_cont": [
+        "0.125010481",
+        "0.125010607"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.118055844",
+        "0.118055845"
+      ],
+      "trace_win": [
+        "0.006954637",
+        "0.006954763"
+      ],
+      "even_HS_over_delta": [
+        "0.032425041",
+        "0.032440792"
+      ],
+      "positive_top_over_S": [
+        "0.005587307",
+        "0.005589814"
+      ],
+      "Lambda_star": [
+        "0.064068117",
+        "0.064095684"
+      ],
+      "continuum_second_over_S": [
+        "0.007521296",
+        "0.007539492"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.087171350",
+        "0.087247973"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.992974891",
+        "0.993069501"
+      ]
+    },
+    {
+      "N": 23100,
+      "ordered_interior_atoms": 430,
+      "half_mesh_cells": 2263,
+      "ordered_genuine_pairs": 422,
+      "ordered_pairs_with_proper_power": 8,
+      "proper_power_mass_over_N": [
+        "0.015122647",
+        "0.015122648"
+      ],
+      "ground_mass_lower_from_contraction": "0.233623466",
+      "genuine_witness": [
+        11549,
+        11551
+      ],
+      "trace_win_cont": [
+        "0.442256067",
+        "0.442256511"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.461108673",
+        "0.461108674"
+      ],
+      "trace_win": [
+        "-0.018852606",
+        "-0.018852162"
+      ],
+      "even_HS_over_delta": [
+        "0.032051512",
+        "0.032069906"
+      ],
+      "positive_top_over_S": [
+        "0.000297774",
+        "0.000298921"
+      ],
+      "Lambda_star": [
+        "0.063755442",
+        "0.063782868"
+      ],
+      "continuum_second_over_S": [
+        "0.007484079",
+        "0.007502591"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.004668562",
+        "0.004688553"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.018754418",
+        "1.019031438"
+      ]
+    },
+    {
+      "N": 30030,
+      "ordered_interior_atoms": 564,
+      "half_mesh_cells": 2330,
+      "ordered_genuine_pairs": 552,
+      "ordered_pairs_with_proper_power": 12,
+      "proper_power_mass_over_N": [
+        "0.017340279",
+        "0.017340280"
+      ],
+      "ground_mass_lower_from_contraction": "0.251357401",
+      "genuine_witness": [
+        15013,
+        15017
+      ],
+      "trace_win_cont": [
+        "0.470025470",
+        "0.470025941"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.473981116",
+        "0.473981117"
+      ],
+      "trace_win": [
+        "-0.003955647",
+        "-0.003955175"
+      ],
+      "even_HS_over_delta": [
+        "0.022749272",
+        "0.022760277"
+      ],
+      "positive_top_over_S": [
+        "0.001140207",
+        "0.001140965"
+      ],
+      "Lambda_star": [
+        "0.062093615",
+        "0.062120292"
+      ],
+      "continuum_second_over_S": [
+        "0.007286270",
+        "0.007306461"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.018354829",
+        "0.018374906"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.003868016",
+        "1.003963481"
+      ]
+    },
+    {
+      "N": 32768,
+      "ordered_interior_atoms": 166,
+      "half_mesh_cells": 2131,
+      "ordered_genuine_pairs": 156,
+      "ordered_pairs_with_proper_power": 10,
+      "proper_power_mass_over_N": [
+        "0.012865838",
+        "0.012865839"
+      ],
+      "ground_mass_lower_from_contraction": "0.064964453",
+      "genuine_witness": [
+        16249,
+        16519
+      ],
+      "trace_win_cont": [
+        "0.120157438",
+        "0.120157559"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.136549173",
+        "0.136549174"
+      ],
+      "trace_win": [
+        "-0.016391736",
+        "-0.016391615"
+      ],
+      "even_HS_over_delta": [
+        "0.067945551",
+        "0.067976696"
+      ],
+      "positive_top_over_S": [
+        "0.000980010",
+        "0.000980748"
+      ],
+      "Lambda_star": [
+        "0.061564358",
+        "0.061590797"
+      ],
+      "continuum_second_over_S": [
+        "0.007223270",
+        "0.007243997"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.015911646",
+        "0.015930449"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.016260227",
+        "1.016526818"
+      ]
+    },
+    {
+      "N": 33646,
+      "ordered_interior_atoms": 156,
+      "half_mesh_cells": 2126,
+      "ordered_genuine_pairs": 154,
+      "ordered_pairs_with_proper_power": 2,
+      "proper_power_mass_over_N": [
+        "0.000623273",
+        "0.000623274"
+      ],
+      "ground_mass_lower_from_contraction": "0.061288637",
+      "genuine_witness": [
+        16763,
+        16883
+      ],
+      "trace_win_cont": [
+        "0.119859480",
+        "0.119859601"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.114202212",
+        "0.114202213"
+      ],
+      "trace_win": [
+        "0.005657267",
+        "0.005657388"
+      ],
+      "even_HS_over_delta": [
+        "0.028586586",
+        "0.028600998"
+      ],
+      "positive_top_over_S": [
+        "0.004398763",
+        "0.004400751"
+      ],
+      "Lambda_star": [
+        "0.061406209",
+        "0.061432576"
+      ],
+      "continuum_second_over_S": [
+        "0.007204444",
+        "0.007225332"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.071603118",
+        "0.071666221"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.994314959",
+        "0.994358709"
+      ]
+    },
+    {
+      "N": 65536,
+      "ordered_interior_atoms": 278,
+      "half_mesh_cells": 2187,
+      "ordered_genuine_pairs": 278,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.064317927",
+      "genuine_witness": [
+        32693,
+        32843
+      ],
+      "trace_win_cont": [
+        "0.112782292",
+        "0.112782406"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.113306578",
+        "0.113306579"
+      ],
+      "trace_win": [
+        "-0.000524287",
+        "-0.000524173"
+      ],
+      "even_HS_over_delta": [
+        "0.016529772",
+        "0.016539297"
+      ],
+      "positive_top_over_S": [
+        "0.001484491",
+        "0.001485316"
+      ],
+      "Lambda_star": [
+        "0.057740667",
+        "0.057765381"
+      ],
+      "continuum_second_over_S": [
+        "0.006768061",
+        "0.006792701"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.025698633",
+        "0.025723914"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.000507922",
+        "1.000524424"
+      ]
+    },
+    {
+      "N": 100000,
+      "ordered_interior_atoms": 514,
+      "half_mesh_cells": 2305,
+      "ordered_genuine_pairs": 514,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.086490834",
+      "genuine_witness": [
+        49877,
+        50123
+      ],
+      "trace_win_cont": [
+        "0.145154690",
+        "0.145154836"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.155315327",
+        "0.155315328"
+      ],
+      "trace_win": [
+        "-0.010160638",
+        "-0.010160492"
+      ],
+      "even_HS_over_delta": [
+        "0.052501858",
+        "0.052525752"
+      ],
+      "positive_top_over_S": [
+        "0.000968117",
+        "0.000968769"
+      ],
+      "Lambda_star": [
+        "0.055709646",
+        "0.055733443"
+      ],
+      "continuum_second_over_S": [
+        "0.006526216",
+        "0.006552972"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.017370497",
+        "0.017389610"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.010136247",
+        "1.010212433"
+      ]
+    },
+    {
+      "N": 131072,
+      "ordered_interior_atoms": 462,
+      "half_mesh_cells": 2279,
+      "ordered_genuine_pairs": 454,
+      "ordered_pairs_with_proper_power": 8,
+      "proper_power_mass_over_N": [
+        "0.003745335",
+        "0.003745336"
+      ],
+      "ground_mass_lower_from_contraction": "0.061896690",
+      "genuine_witness": [
+        65521,
+        65551
+      ],
+      "trace_win_cont": [
+        "0.106563546",
+        "0.106563654"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.100359581",
+        "0.100359582"
+      ],
+      "trace_win": [
+        "0.006203964",
+        "0.006204072"
+      ],
+      "even_HS_over_delta": [
+        "0.035412245",
+        "0.035430501"
+      ],
+      "positive_top_over_S": [
+        "0.003400256",
+        "0.003401775"
+      ],
+      "Lambda_star": [
+        "0.054515300",
+        "0.054538557"
+      ],
+      "continuum_second_over_S": [
+        "0.006383975",
+        "0.006411992"
+      ],
+      "continuum_split_index": 1380,
+      "positive_top_over_ground": [
+        "0.062345920",
+        "0.062400360"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.993791211",
+        "0.993815243"
+      ]
+    },
+    {
+      "N": 262144,
+      "ordered_interior_atoms": 830,
+      "half_mesh_cells": 2463,
+      "ordered_genuine_pairs": 830,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.065157961",
+      "genuine_witness": [
+        130973,
+        131171
+      ],
+      "trace_win_cont": [
+        "0.101316384",
+        "0.101316486"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.101512626",
+        "0.101512627"
+      ],
+      "trace_win": [
+        "-0.000196243",
+        "-0.000196140"
+      ],
+      "even_HS_over_delta": [
+        "0.014381872",
+        "0.014391070"
+      ],
+      "positive_top_over_S": [
+        "0.000672680",
+        "0.000673264"
+      ],
+      "Lambda_star": [
+        "0.051792544",
+        "0.051814568"
+      ],
+      "continuum_second_over_S": [
+        "0.006077555",
+        "0.006081592"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.012982449",
+        "0.012999234"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.000193064",
+        "1.000196262"
+      ]
+    },
+    {
+      "N": 300000,
+      "ordered_interior_atoms": 2450,
+      "half_mesh_cells": 3273,
+      "ordered_genuine_pairs": 2436,
+      "ordered_pairs_with_proper_power": 14,
+      "proper_power_mass_over_N": [
+        "0.003146379",
+        "0.003146380"
+      ],
+      "ground_mass_lower_from_contraction": "0.173672545",
+      "genuine_witness": [
+        149939,
+        150061
+      ],
+      "trace_win_cont": [
+        "0.267718892",
+        "0.267719161"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.265089640",
+        "0.265089641"
+      ],
+      "trace_win": [
+        "0.002629251",
+        "0.002629521"
+      ],
+      "even_HS_over_delta": [
+        "0.018511800",
+        "0.018527014"
+      ],
+      "positive_top_over_S": [
+        "0.000690399",
+        "0.000690951"
+      ],
+      "Lambda_star": [
+        "0.051314060",
+        "0.051335867"
+      ],
+      "continuum_second_over_S": [
+        "0.006020371",
+        "0.006025187"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.013448677",
+        "0.013465129"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.997354533",
+        "0.997374203"
+      ]
+    },
+    {
+      "N": 510510,
+      "ordered_interior_atoms": 6052,
+      "half_mesh_cells": 5074,
+      "ordered_genuine_pairs": 6024,
+      "ordered_pairs_with_proper_power": 28,
+      "proper_power_mass_over_N": [
+        "0.004139657",
+        "0.004139658"
+      ],
+      "ground_mass_lower_from_contraction": "0.268205361",
+      "genuine_witness": [
+        255251,
+        255259
+      ],
+      "trace_win_cont": [
+        "0.401502159",
+        "0.401502562"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.396194058",
+        "0.396194059"
+      ],
+      "trace_win": [
+        "0.005308100",
+        "0.005308504"
+      ],
+      "even_HS_over_delta": [
+        "0.032297071",
+        "0.032313639"
+      ],
+      "positive_top_over_S": [
+        "0.000893934",
+        "0.000894432"
+      ],
+      "Lambda_star": [
+        "0.049573699",
+        "0.049594716"
+      ],
+      "continuum_second_over_S": [
+        "0.005812326",
+        "0.005820017"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.018024791",
+        "0.018042467"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.994674780",
+        "0.994705965"
+      ]
+    },
+    {
+      "N": 524288,
+      "ordered_interior_atoms": 1494,
+      "half_mesh_cells": 2795,
+      "ordered_genuine_pairs": 1478,
+      "ordered_pairs_with_proper_power": 16,
+      "proper_power_mass_over_N": [
+        "0.002125922",
+        "0.002125923"
+      ],
+      "ground_mass_lower_from_contraction": "0.065150708",
+      "genuine_witness": [
+        262051,
+        262237
+      ],
+      "trace_win_cont": [
+        "0.096885990",
+        "0.096886088"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.096369024",
+        "0.096369025"
+      ],
+      "trace_win": [
+        "0.000516966",
+        "0.000517064"
+      ],
+      "even_HS_over_delta": [
+        "0.014284477",
+        "0.014293263"
+      ],
+      "positive_top_over_S": [
+        "0.000648245",
+        "0.000648799"
+      ],
+      "Lambda_star": [
+        "0.049492279",
+        "0.049513259"
+      ],
+      "continuum_second_over_S": [
+        "0.005802591",
+        "0.005810418"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.013092355",
+        "0.013109095"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.999481710",
+        "0.999483168"
+      ]
+    },
+    {
+      "N": 999998,
+      "ordered_interior_atoms": 2584,
+      "half_mesh_cells": 3340,
+      "ordered_genuine_pairs": 2554,
+      "ordered_pairs_with_proper_power": 30,
+      "proper_power_mass_over_N": [
+        "0.002302715",
+        "0.002302716"
+      ],
+      "ground_mass_lower_from_contraction": "0.066002458",
+      "genuine_witness": [
+        499969,
+        500029
+      ],
+      "trace_win_cont": [
+        "0.097371941",
+        "0.097372039"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.093760417",
+        "0.093760418"
+      ],
+      "trace_win": [
+        "0.003611523",
+        "0.003611622"
+      ],
+      "even_HS_over_delta": [
+        "0.045290201",
+        "0.045313842"
+      ],
+      "positive_top_over_S": [
+        "0.001963375",
+        "0.001964197"
+      ],
+      "Lambda_star": [
+        "0.047670346",
+        "0.047690496"
+      ],
+      "continuum_second_over_S": [
+        "0.005584684",
+        "0.005595602"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.041169113",
+        "0.041203742"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.996382539",
+        "0.996394991"
+      ]
+    },
+    {
+      "N": 1000000,
+      "ordered_interior_atoms": 3386,
+      "half_mesh_cells": 3741,
+      "ordered_genuine_pairs": 3386,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.087453185",
+      "genuine_witness": [
+        499943,
+        500057
+      ],
+      "trace_win_cont": [
+        "0.124505555",
+        "0.124505680"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.126078606",
+        "0.126078607"
+      ],
+      "trace_win": [
+        "-0.001573052",
+        "-0.001572926"
+      ],
+      "even_HS_over_delta": [
+        "0.024435084",
+        "0.024448580"
+      ],
+      "positive_top_over_S": [
+        "0.000307126",
+        "0.000307783"
+      ],
+      "Lambda_star": [
+        "0.047670340",
+        "0.047690491"
+      ],
+      "continuum_second_over_S": [
+        "0.005584684",
+        "0.005595602"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.006439990",
+        "0.006456470"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.001570338",
+        "1.001574290"
+      ]
+    },
+    {
+      "N": 1021020,
+      "ordered_interior_atoms": 10768,
+      "half_mesh_cells": 7432,
+      "ordered_genuine_pairs": 10738,
+      "ordered_pairs_with_proper_power": 30,
+      "proper_power_mass_over_N": [
+        "0.002475559",
+        "0.002475560"
+      ],
+      "ground_mass_lower_from_contraction": "0.270977420",
+      "genuine_witness": [
+        510451,
+        510569
+      ],
+      "trace_win_cont": [
+        "0.385913802",
+        "0.385914190"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.383064493",
+        "0.383064494"
+      ],
+      "trace_win": [
+        "0.002849308",
+        "0.002849696"
+      ],
+      "even_HS_over_delta": [
+        "0.017931582",
+        "0.017945126"
+      ],
+      "positive_top_over_S": [
+        "0.000375140",
+        "0.000375853"
+      ],
+      "Lambda_star": [
+        "0.047616235",
+        "0.047636362"
+      ],
+      "continuum_second_over_S": [
+        "0.005578211",
+        "0.005589222"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.007875093",
+        "0.007893362"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.997147101",
+        "0.997154748"
+      ]
+    },
+    {
+      "N": 1048576,
+      "ordered_interior_atoms": 2668,
+      "half_mesh_cells": 3382,
+      "ordered_genuine_pairs": 2668,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.065714882",
+      "genuine_witness": [
+        524189,
+        524387
+      ],
+      "trace_win_cont": [
+        "0.093142555",
+        "0.093142650"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.093254806",
+        "0.093254807"
+      ],
+      "trace_win": [
+        "-0.000112251",
+        "-0.000112156"
+      ],
+      "even_HS_over_delta": [
+        "0.009380517",
+        "0.009388907"
+      ],
+      "positive_top_over_S": [
+        "0.000216014",
+        "0.000216963"
+      ],
+      "Lambda_star": [
+        "0.047547365",
+        "0.047567459"
+      ],
+      "continuum_second_over_S": [
+        "0.005569971",
+        "0.005581101"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.004541229",
+        "0.004563085"
+      ],
+      "ordinary_det_win_at_1": [
+        "1.000111765",
+        "1.000112257"
+      ]
+    },
+    {
+      "N": 1999966,
+      "ordered_interior_atoms": 4654,
+      "half_mesh_cells": 4375,
+      "ordered_genuine_pairs": 4654,
+      "ordered_pairs_with_proper_power": 0,
+      "proper_power_mass_over_N": [
+        "0.000000000",
+        "0.000000000"
+      ],
+      "ground_mass_lower_from_contraction": "0.065538199",
+      "genuine_witness": [
+        999773,
+        1000193
+      ],
+      "trace_win_cont": [
+        "0.090177473",
+        "0.090177564"
+      ],
+      "trace_win_disc_signed_subtrahend": [
+        "0.090038439",
+        "0.090038440"
+      ],
+      "trace_win": [
+        "0.000139033",
+        "0.000139125"
+      ],
+      "even_HS_over_delta": [
+        "0.013054485",
+        "0.013063468"
+      ],
+      "positive_top_over_S": [
+        "0.000332375",
+        "0.000333102"
+      ],
+      "Lambda_star": [
+        "0.046005638",
+        "0.046025029"
+      ],
+      "continuum_second_over_S": [
+        "0.005385455",
+        "0.005399291"
+      ],
+      "continuum_split_index": 1379,
+      "positive_top_over_ground": [
+        "0.007221625",
+        "0.007240448"
+      ],
+      "ordinary_det_win_at_1": [
+        "0.999860306",
+        "0.999860976"
+      ]
+    }
+  ]
+}
