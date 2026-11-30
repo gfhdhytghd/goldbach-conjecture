@@ -1,0 +1,7 @@
+name = "MinorantPowerSavingSub325Short1Plus1"
+version = "0.1.0"
+defaultTargets = ["MinorantPowerSavingSub325Short1Plus1"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "MinorantPowerSavingSub325Short1Plus1"
