@@ -1,0 +1,325 @@
+{
+  "method": "outward dyadic intervals; all jumps split; affine integration on the ordered triangle",
+  "variational": {
+    "symmetric_first_eigenvalue_before_potential": [
+      "23.508308449",
+      "23.508308450"
+    ],
+    "symmetric_ratio_limit": [
+      "0.035053419",
+      "0.035053420"
+    ],
+    "unrestricted_ratio_limit": [
+      "0.039472903",
+      "0.039472904"
+    ]
+  },
+  "moduli": [
+    {
+      "N": 22028,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 106,
+      "final_segments": 2154,
+      "HS_over_delta": [
+        "0.055886701",
+        "0.055946990"
+      ],
+      "HS": [
+        "0.013683750",
+        "0.013698505"
+      ],
+      "delta": [
+        "0.244847932",
+        "0.244848055"
+      ]
+    },
+    {
+      "N": 23100,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 430,
+      "final_segments": 2478,
+      "HS_over_delta": [
+        "0.050667480",
+        "0.050723840"
+      ],
+      "HS": [
+        "0.023004350",
+        "0.023029928"
+      ],
+      "delta": [
+        "0.454025725",
+        "0.454025953"
+      ]
+    },
+    {
+      "N": 30030,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 564,
+      "final_segments": 2612,
+      "HS_over_delta": [
+        "0.031568717",
+        "0.031602910"
+      ],
+      "HS": [
+        "0.013647480",
+        "0.013662255"
+      ],
+      "delta": [
+        "0.432310038",
+        "0.432310255"
+      ]
+    },
+    {
+      "N": 32768,
+      "uniform_cells_before_jumps": 32768,
+      "atom_count": 166,
+      "final_segments": 32768,
+      "HS_over_delta": [
+        "0.106365635",
+        "0.106376156"
+      ],
+      "HS": [
+        "0.022635581",
+        "0.022637810"
+      ],
+      "delta": [
+        "0.212809057",
+        "0.212809165"
+      ]
+    },
+    {
+      "N": 33646,
+      "uniform_cells_before_jumps": 32768,
+      "atom_count": 156,
+      "final_segments": 32924,
+      "HS_over_delta": [
+        "0.044216585",
+        "0.044223155"
+      ],
+      "HS": [
+        "0.009321832",
+        "0.009323213"
+      ],
+      "delta": [
+        "0.210821976",
+        "0.210822083"
+      ]
+    },
+    {
+      "N": 65536,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 278,
+      "final_segments": 2326,
+      "HS_over_delta": [
+        "0.034386081",
+        "0.034428213"
+      ],
+      "HS": [
+        "0.005700344",
+        "0.005707326"
+      ],
+      "delta": [
+        "0.165774679",
+        "0.165774763"
+      ]
+    },
+    {
+      "N": 100000,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 514,
+      "final_segments": 2562,
+      "HS_over_delta": [
+        "0.074328907",
+        "0.074401024"
+      ],
+      "HS": [
+        "0.012182765",
+        "0.012194580"
+      ],
+      "delta": [
+        "0.163903377",
+        "0.163903460"
+      ]
+    },
+    {
+      "N": 131072,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 462,
+      "final_segments": 2510,
+      "HS_over_delta": [
+        "0.053802324",
+        "0.053857707"
+      ],
+      "HS": [
+        "0.006907133",
+        "0.006914241"
+      ],
+      "delta": [
+        "0.128379773",
+        "0.128379839"
+      ]
+    },
+    {
+      "N": 262144,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 830,
+      "final_segments": 2878,
+      "HS_over_delta": [
+        "0.025094368",
+        "0.025123008"
+      ],
+      "HS": [
+        "0.002481952",
+        "0.002484784"
+      ],
+      "delta": [
+        "0.098904712",
+        "0.098904762"
+      ]
+    },
+    {
+      "N": 300000,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 2450,
+      "final_segments": 4498,
+      "HS_over_delta": [
+        "0.040469075",
+        "0.040523870"
+      ],
+      "HS": [
+        "0.006209252",
+        "0.006217657"
+      ],
+      "delta": [
+        "0.153431948",
+        "0.153432026"
+      ]
+    },
+    {
+      "N": 510510,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 6052,
+      "final_segments": 8100,
+      "HS_over_delta": [
+        "0.050236706",
+        "0.050273720"
+      ],
+      "HS": [
+        "0.007830177",
+        "0.007835943"
+      ],
+      "delta": [
+        "0.155865576",
+        "0.155865655"
+      ]
+    },
+    {
+      "N": 524288,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 1494,
+      "final_segments": 3542,
+      "HS_over_delta": [
+        "0.021708938",
+        "0.021733209"
+      ],
+      "HS": [
+        "0.001646502",
+        "0.001648343"
+      ],
+      "delta": [
+        "0.075844419",
+        "0.075844458"
+      ]
+    },
+    {
+      "N": 999998,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 2584,
+      "final_segments": 4632,
+      "HS_over_delta": [
+        "0.082358050",
+        "0.082435763"
+      ],
+      "HS": [
+        "0.004962367",
+        "0.004967048"
+      ],
+      "delta": [
+        "0.060253549",
+        "0.060253581"
+      ]
+    },
+    {
+      "N": 1000000,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 3386,
+      "final_segments": 5434,
+      "HS_over_delta": [
+        "0.040473955",
+        "0.040512898"
+      ],
+      "HS": [
+        "0.002757627",
+        "0.002760280"
+      ],
+      "delta": [
+        "0.068133354",
+        "0.068133389"
+      ]
+    },
+    {
+      "N": 1021020,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 10768,
+      "final_segments": 12816,
+      "HS_over_delta": [
+        "0.031944458",
+        "0.031990906"
+      ],
+      "HS": [
+        "0.003802870",
+        "0.003808399"
+      ],
+      "delta": [
+        "0.119046272",
+        "0.119046332"
+      ]
+    },
+    {
+      "N": 1048576,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 2668,
+      "final_segments": 4716,
+      "HS_over_delta": [
+        "0.015365613",
+        "0.015384812"
+      ],
+      "HS": [
+        "0.000889965",
+        "0.000891078"
+      ],
+      "delta": [
+        "0.057919289",
+        "0.057919319"
+      ]
+    },
+    {
+      "N": 1999966,
+      "uniform_cells_before_jumps": 2048,
+      "atom_count": 4654,
+      "final_segments": 6702,
+      "HS_over_delta": [
+        "0.023920265",
+        "0.023954131"
+      ],
+      "HS": [
+        "0.001074076",
+        "0.001075597"
+      ],
+      "delta": [
+        "0.044902342",
+        "0.044902365"
+      ]
+    }
+  ]
+}

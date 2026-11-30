@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**55 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 12,923 条源码声明**
+**当前归档规模**：**58 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 13,715 条源码声明**
 
 ---
 
@@ -30,9 +30,9 @@
 
 ---
 
-### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $15/19 = 0.789473\dots < 4/5$，有效超越 Li 2000、Lu 2010 与 Cai 2018 纪录）与普适 Siegel 零点窗口
+### 战线 II：无条件有效 `1+1` 例外集幂次推进（至固定指数 $51/67 = 0.761194\dots < 13/17 < 7/9$，有效超越 Li 2000、Lu 2010 与 Cai 2018 纪录）与普适 Siegel 零点窗口
 
-1. **九波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
+1. **十波次阶梯推进无条件有效 `1+1` 例外集指数（不使用无效 Siegel 定理）**：
    - `AA2`（[`MontgomeryVaughan1Plus1`](../lean/MontgomeryVaughan1Plus1/)）：建立全显式三分支框架，证出 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$；
    - `AB2`（[`TwoZoneZeroDensity1Plus1`](../lean/TwoZoneZeroDensity1Plus1/)）：导子相关高度截断将主弧拓宽 3 倍，推进至 $X^{10550/10551}$；
    - `AC3`（[`CharacterQuotientExceptional1Plus1`](../lean/CharacterQuotientExceptional1Plus1/)）：逐引理审计揭示 Li (2000) 在内部引理 2 已依赖无效 Siegel 间隙，改以 Pintz 导子分组 + Maynard 单模数零点和 + Jutila 有效排斥推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{16/17+\varepsilon}$（固定有效指数 $0.942$）**；
@@ -41,7 +41,8 @@
    - `AG4`（[THEOREMS.md](../tracks/wave13_1plus1_effective_sub0879/THEOREMS.md) · [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/)，116 条声明 / 352 条内核审计声明）：用逐模特征列正交性将正则平方精细化为 $\sqrt{F(v)I(v)}$，并以阻尼常数 $M = 31/4 = 7.75$ 复算固定模数零点和，证出无条件固定有效指数 $E_{\mathbb{P}}(Z) \le C\, Z^{27/31}$（$0.87096774\dots < 0.879$），超越卢文超（Lu 2010）的 $0.879$ 无效纪录；
    - `AI1`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub086/THEOREMS.md) · [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/)，**139 条声明 / 674 条内核审计声明**）：建立单特征零点纵坐标差 Gram 核 $(1+|\gamma-\gamma'|)^{-2}$、在主项衰减进度 $r^*\mid n$ 上证明乘积特征导子约化 $\operatorname{cond}(\chi_1\psi)\mid [r,d]/r^*\le 24b$（13 条三次 Bernstein 证书将 $B$ 压至 $327777/100000$），并在无近实零分支建立阻尼 $M = 21/4 = 5.25$ 矩形证书，证出 $E_{\mathbb{P}}(Z) \le C\, Z^{50/59}$（$50/59 = 0.847457627\dots < 6/7$）；
    - `AI3`（[THEOREMS.md](../tracks/wave15_1plus1_effective_sub56/THEOREMS.md) · [`SubFiveSixthsEffective1Plus1`](../lean/SubFiveSixthsEffective1Plus1/)，**187 条声明 / 1,004 条内核审计声明**）：证出中间弧素数分母极点能量反例 $\gg Y/\log P$，通过将极点与例外实零点主模型平方 $M^2$ 一直保留至第二尺度 $P_2 = Y^{39/100}$ 仅对 $2MV+V^2$ 实施四环中间弧 Parseval 估计（混合余量 $\ge 1/260$），结合成对商导子密度估计与 $M_0 = 26/5 = 5.20$ 矩形证书，证出无条件固定有效指数上界 $E_{\mathbb{P}}(Z) \le C\, Z^{21/26}$（$21/26 = 0.807692307\dots < 5/6$），有效超越蔡迎春（Cai 2018, $0.867$）无效纪录；
-   - `AJ2`（[THEOREMS.md](../tracks/wave16_1plus1_effective_sub45/THEOREMS.md) · [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/)，**228 条声明 / 1,163 条内核审计声明**）：构造模 $27$ 立方导子反例揭示 Pintz 参数在三次及以上素数幂导子处的盲区，建立 $\phi=1/3$ 有界商导子陪集分组矩形证书（$M_0 = 19/4 = 4.75$，平方和 $\le 0.65447$），并在深零点消去级数 $r^*\mid n,\;\kappa=-1$ 上以稀疏正投影 $F_+ S$（$\|F_+\|_2^2 \asymp Y\Delta\log Y$）配合等差数列对偶特征大筛法，一举突破 $4/5 = 0.800$ 与 $0.790$ 至**有效上界 $E_{\mathbb{P}}(Z) \le C\, Z^{15/19}$（$15/19 = 0.789473684\dots < 4/5$）**，并强化 $3/5<\theta\le 1$ 短区间节省率（如 $E(X,\lfloor X^{9/10}\rfloor)\ll_{\mathrm{eff}} X^{61/80}$）！
+   - `AJ2`（[THEOREMS.md](../tracks/wave16_1plus1_effective_sub45/THEOREMS.md) · [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/)，**228 条声明 / 1,163 条内核审计声明**）：构造模 $27$ 立方导子反例揭示 Pintz 参数在三次及以上素数幂导子处的盲区，建立 $\phi=1/3$ 有界商导子陪集分组矩形证书（$M_0 = 19/4 = 4.75$，平方和 $\le 0.65447$），并在深零点消去级数 $r^*\mid n,\;\kappa=-1$ 上以稀疏正投影 $F_+ S$（$\|F_+\|_2^2 \asymp Y\Delta\log Y$）配合等差数列对偶特征大筛法，突破 $4/5 = 0.800$ 至有效上界 $E_{\mathbb{P}}(Z) \le C\, Z^{15/19}$（$15/19 = 0.789473684\dots < 4/5$）；
+   - `AK2`（[THEOREMS.md](../tracks/wave17_1plus1_effective_sub79/THEOREMS.md) · [`SubSevenNinthsEffective1Plus1`](../lean/SubSevenNinthsEffective1Plus1/)，**227 条声明 / 1,166 条内核审计声明**）：建立允许任意立方满因子的五行 $\phi=1/3$ 陪集分组矩形证书（阻尼压降至 **$M_0 = 33/8 = 4.125$**），在中间弧解耦极点与例外实槽并建立 $r\mid q$ 四阶矩估计，在深零点分支结合折叠纤维不等式与保留 $1/b^2$ 平方权的对偶特征大筛法，一举连破 $7/9$、$17/22$ 与 $13/17$ 证出**有效上界 $E_{\mathbb{P}}(Z) \le C\, Z^{51/67}$（$51/67 = 0.761194029\dots < 13/17 < 7/9$）**，并将短区间节省率推进至 $d < \min\{3/20,2(\theta-3/5)/3,(19\theta-11)/45\}$！
 2. **Siegel 零点下的发散窗口逐点 `1+1` 定理与精确消去类重数二分**：
    - 在 [Track AC2](../tracks/wave9_1plus1_siegel_zero_goldbach/THEOREMS.md)（[`SiegelZeroGoldbach1Plus1`](../lean/SiegelZeroGoldbach1Plus1/)）中给出任意基本判别式 $D$ 下 $K(N;\chi)=-1$ 的充要四行同余判据 $r^*\mid N,\;u\mid N,\;\delta+e_3+N/u\equiv 1\pmod 2$（偶特征全区间覆盖当且仅当 $\gcd(r,6)=1$）；
    - 在 [Track AD1](../tracks/wave10_1plus1_universal_siegel_window/THEOREMS.md)（[`UniversalSiegelWindow1Plus1`](../lean/UniversalSiegelWindow1Plus1/)）中将消去类外逐点下界 $R_{1,1}(N) \ge \frac{N\mathfrak{S}(N)}{3\log^2 N} > 0$ 扩展至**指数发散窗口 $[r^{20}, r^{\varepsilon_0 H/\log^6 H}]$**（固定筛参数后达 $r^{\varepsilon_* H}$），并在消去类内严格证出立方根粗糙代换的**分裂素因子重数公式 $= 1 + \text{合数端点数}$**。
@@ -80,6 +81,7 @@
 
 ### 附：显式 GRH 定量纪录基线与 Li–Liu (2026) + Alpöge–GRH 谱算子路线
 
+- **Li–Liu 窗口压缩算子 $T_N^{\mathrm{win}}$、无条件 $761\mathfrak{S}(N)$ 自然尺度界与 $R^{\mathrm{win}}(32768)/R^{\mathrm{win}}(33646)$ 无条件临界线定理（[Track AK1](../tracks/wave17_1plus1_liliu_subspace_projection/THEOREMS.md) · [`LiLiuSubspaceProjection1Plus1`](../lean/LiLiuSubspaceProjection1Plus1/)）**：证明正交投影至 $[N/3,2N/3]$ 零误差保持哥德巴赫二次型，消去全部 $k\ge 1$ 差核与 $k\ge 2$ 高阶和核，且将 Yilin Liu (`2611.00788v1`) 的两个反例测试向量投影恒化为零；**无条件**证明对一切偶数 $N>e^{10}$ 有 $\|T_N^{\mathrm{win}}\|_{\mathrm{op}}\le\|T_N^{\mathrm{win}}\|_{\mathrm{HS}}\le 761\mathfrak{S}(N)$（最优对称变分比极限 $\in[0.035053419,0.035053420]$）；**无条件内核验证 $R^{\mathrm{win}}(32768)$（HS $/\delta_N\in[0.106365635,0.106376156]$）与 $R^{\mathrm{win}}(33646)$（$[0.044216585,0.044223155]$）的全部复/四元数零点均满足 $\operatorname{Re}q=1/2$**，并给出整个算子 HS 范数平方二阶矩无条件 $O_A(Y(\log Y)^{-A})$ 与全局 GRH 下 $O(Y^{1/2}\log^3(2Y))$；
 - **Li–Liu (2026) Hardy 算子物理空间精确核、$R(32768)/R(33646)$ 原尺度反例与 Alpöge–GRH 归约（[Track AJ1](../tracks/wave16_1plus1_liliu_hardy_operator/THEOREMS.md) · [`LiLiuHardyOperator1Plus1`](../lean/LiLiuHardyOperator1Plus1/)）**：在各自模数的 Dirichlet GRH 下严格证否 Li & Liu (2026.11.13) 的原尺度临界线条件 $R(32768)$（瑞利商 $/\delta_N \in [1.093483788, 1.109708702]$）与 $R(33646)$（$[1.160485957, 1.162463520]$，Lean 内核复核混合下界 $2\times 3.14 > 28.5\times 0.212$，分别迫使 $X_N$ 在 $(0,0.3)\cup(0.7,1)$ 与 $(0,1/4)\cup(3/4,1)$ 出现实零点）；同时给出物理核精确消失区域（$x+y<N$ 开三角归零、$Q\widetilde{T}_NQ=0$、$(1/2,3/4)\times(N-1/3,N-1/4)$ 严格正反例）、无条件锐分量范数 $\|\mathbf{D}_N\|_{\mathrm{op}}\asymp\log N,\;\|\mathbf{K}_N\|_{\mathrm{op}}\ll\log N$（负谱全受控于 $O(\log N)$）与全局 GRH 下二进均方 $O_\phi(Y^{1/2}\log^3(2Y))$；
 - **RH 全区间 `1+1` 素数和短间隙精确最优常数**：$C_* = \frac{2}{(\ln 2)^2} \in [4.162737962011,\,4.162737962012]$（在 $x=2$ 处取到下界 $4=2+2$，[`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/)）；
 - **GRH + $\mathrm{DPC}_4(1)$ 显式对数十次幂 `1+1` 例外集**：$E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$（保留跨特征零点交叉项，[`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/)）；
@@ -88,7 +90,7 @@
 
 ---
 
-## 二、 已归档 56 个零 `sorry` Lean 4.36.0 形式化包总表（13,148 Source Declarations）
+## 二、 已归档 58 个零 `sorry` Lean 4.36.0 形式化包总表（13,715 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -99,12 +101,14 @@
 | 3 | [`BuchstabCenteredShort1Plus1`](../lean/BuchstabCenteredShort1Plus1/) | **380** | Wave 10 `AD4` | 统一四步 Buchstab 下筛权、8,113 叶/9,834 弧见证、无条件中心 $\theta>17/30$ 真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 4 | [`TrueGamma0LevelGoldbach1Plus1`](../lean/TrueGamma0LevelGoldbach1Plus1/) | **363** | Wave 14 `AH4` | 全部外层 $k\ge 2$ 坍缩至 $k=1$（新 LP 上确界 $31/768$）、$\Gamma_0(\ell)$ 单位纤维 CRT–Ramanujan 恒等式与高层 $\ell\ge N^{3/8}$ 低分母算术修正归约 | `0 / 0 / 0` |
 | 5 | [`CenteredTailCancellation1Plus1`](../lean/CenteredTailCancellation1Plus1/) | **347** | Wave 11 `AE3` | 光滑除数指示、素数模折叠分解、极点转移双恒等式与中心尾项全偶数 `1+1` 定理 | `0 / 0 / 0` |
+| 5b | [`LiLiuSubspaceProjection1Plus1`](../lean/LiLiuSubspaceProjection1Plus1/) | **340** | Wave 17 `AK1` | 窗口压缩算子 $T_N^{\mathrm{win}}$ 二次型精确保持、无条件 $\le 761\mathfrak{S}(N)$ 自然尺度筛界、$R^{\mathrm{win}}(32768)/R^{\mathrm{win}}(33646)$ 无条件四元数临界线证书与五块均方转移定理 | `0 / 0 / 0` |
 | 6 | [`TopEdgeAdditiveDuality1Plus1`](../lean/TopEdgeAdditiveDuality1Plus1/) | **326** | Wave 10 `AD2` | 素数模未中心化下界反例、长素因子水平约束 $gk\mid a$、零频/素数幂剥离与双路径 `1+1` 定理 | `0 / 0 / 0` |
 | 7 | [`RetainedLevelGoldbach1Plus1`](../lean/RetainedLevelGoldbach1Plus1/) | **311** | Wave 14 `AH1` | 保留单位非单位补全傅里叶湮灭（快速高层无条件 $N^{87/128+\varepsilon}$ / 均方 $Y^{47/32+\varepsilon}$）、单带 $21/16$ 锐角及纯低层脊 `1+1` 归约 | `0 / 0 / 0` |
 | 8 | [`GrandKuznetsovGoldbach1Plus1`](../lean/GrandKuznetsovGoldbach1Plus1/) | **283** | Wave 12 `AF2` | 小/临界模数非对称极点拼接闭合、十二行分解账本、线性规划锐上确界 $29/1280$ 与单一驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | 9 | [`KuznetsovKloosterman1Plus1`](../lean/KuznetsovKloosterman1Plus1/) | **265** | Wave 7 `AA1` | DFI 临界核正支纯化、保符号跨模数最小公倍数补全与单相位 `1+1` 形式化桥 | `0 / 0 / 0` |
 | 10 | [`MaassRidgeExtension1Plus1`](../lean/MaassRidgeExtension1Plus1/) | **250** | Wave 9 `AC1` | 驻相后 Maaß 脊扩展至 $P\le N^{1/8-\eta}$、有限目标 Bessel 均方根坍缩与余脊 `1+1` 桥 | `0 / 0 / 0` |
 | 10b | [`SubFourFifthsEffective1Plus1`](../lean/SubFourFifthsEffective1Plus1/) | **228** | Wave 16 `AJ2` | 模 27 立方导子反例、$\phi=1/3$ 陪集分组 $M_0=19/4$ 矩形证书、深零点 $F_+S$ 等差数列大筛法与有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{15/19}$（$<0.79<4/5$）及短区间定理 | `0 / 0 / 0` |
+| 10c | [`SubSevenNinthsEffective1Plus1`](../lean/SubSevenNinthsEffective1Plus1/) | **227** | Wave 17 `AK2` | 五行 $\phi=1/3$ 陪集分组 $M_0=33/8$ 矩形证书、极点/实槽解耦四阶矩、折叠纤维与 $1/b^2$ 对偶大筛法及有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{51/67}$（$<13/17<7/9$）与短区间定理 | `0 / 0 / 0` |
 | 11 | [`LowFreqKuznetsovRH1Plus1`](../lean/LowFreqKuznetsovRH1Plus1/) | **227** | Wave 8 `AB1` | 同时互素 Möbius 掩码、$\zeta$-RH 低频幂次节省（$\kappa=25/256$）与实 Maaß 驻相脊 `1+1` 归约 | `0 / 0 / 0` |
 | 11b | [`Sub47RoughChowlaGoldbach1Plus1`](../lean/Sub47RoughChowlaGoldbach1Plus1/) | **225** | Wave 16 `AJ4` | 稠密可整除模数已发表剖面（$0.396596$）、三槽固定 Buchstab 素因子支撑分解（破 $3/8$ 至 $0.371266$）与 $\gamma=13/35$ 真素数 `1+1` 提取定理 | `0 / 0 / 0` |
 | 12 | [`GaussKloostermanDuality`](../lean/GaussKloostermanDuality/) | **219** | Wave 3 `F/M` | 特征零分圆相位环、Vaughan 恒等式、Kluyver–Ramanujan 公式与 Kloosterman 完成公式 | `0 / 0 / 0` |
@@ -148,4 +152,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **56 个独立 Lake 包** | **13,148** | **Waves 1–16** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **58 个独立 Lake 包** | **13,715** | **Waves 1–17** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
