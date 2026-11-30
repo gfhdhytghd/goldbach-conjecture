@@ -1,9 +1,9 @@
 # 强二元哥德巴赫猜想（1+1）多波次前沿攻关总报告
 
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
-**核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
+**核心推演与形式化引擎**：8 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**63 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 14,678 条源码声明**
+**当前归档规模**：**64 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 19,726 条源码声明**
 
 ---
 
@@ -52,12 +52,13 @@
 
 ### 战线 III：无条件短区间与中心短加数 `1+1` 突破（打破 Baker–Harman 1998 纪录）
 
-1. **中心短加数 `1+1` 连续突破 $4/7$、$17/30$、$9/16$、$0.56$ 与 $5/9$ 纪录至 $\theta \ge 2773/5000 = 0.554600$**：
+1. **中心短加数 `1+1` 连续突破 $4/7$、$17/30$、$9/16$、$0.56$ 与 $5/9$ 纪录至 $\theta \ge 33251/60000 = 0.55418333\dots$**：
    - 在 `AC4`（[`AsymmetricHarmanShort1Plus1`](../lean/AsymmetricHarmanShort1Plus1/)）中证明 Baker–Harman (1998) 原始三因子分解在一切 $1/2 \le t < 4/7$ 处均遭遇六子积越界障碍；
    - 在 [Track AD4](../tracks/wave10_1plus1_centered_buchstab_17over30/THEOREMS.md)（[`BuchstabCenteredShort1Plus1`](../lean/BuchstabCenteredShort1Plus1/)，**380 条声明 / 872 条审计定理**）中构造同时覆盖远小弧与小分母窄中间弧段的单一统一四步 Buchstab 下筛权（8,113 叶、门槛 $11333/20000 < 17/30$），结合 Guth–Maynard 主弧渐近式先无条件打破 Baker–Harman (1998) 的 $4/7$ 纪录至 $\theta > 17/30$；
    - 在 [Track AE4](../tracks/wave11_1plus1_centered_minorant_frontier/THEOREMS.md)（[`DeepBuchstabMinorant1Plus1`](../lean/DeepBuchstabMinorant1Plus1/)，**1,248 条声明 / 2,498 条内核审计声明，55 个模块**）中引入 Jutila 移位四阶矩自由变量检验（激活 620 个微观筛项，内核穷举证明显式盒上全部 4,096 种普通分组均失效），将统一共弧 Buchstab 下筛权压破 $9/16$ 至 $s_0 = 337/600 = 9/16 - 1/1200$（28,567 叶），并证出不等宽窗口投影二分；
    - 在 [Track AG1](../tracks/wave13_1plus1_unconditional_sub916_centered/THEOREMS.md)（[`UnconditionalSub916Centered1Plus1`](../lean/UnconditionalSub916Centered1Plus1/)，**1,432 条声明 / 3,015 条内核审计声明，112 个模块**）中将 83,146 叶深层 Buchstab 下筛权证书（根损失 `0.995556184977 < 1`）与 Alweiss–Luo / Grimmelt 单侧短区间算术级数下界（$21/40 = 0.525$）及 $W$-trick 偶阶矩集中不等式融合，彻底绕开 $17/30$ 原始素数主弧零点密度墙，无条件突破 $9/16 = 0.5625$ 壁垒推进至 $8419/15000 \le \theta < 1$；
-   - 在 [Track AH3](../tracks/wave14_1plus1_unconditional_sub56_centered/THEOREMS.md)（[`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/)，**2,964 条声明 / 5,868 条内核审计声明，197 个模块**）中用 Guth–Maynard (2024) 窄弧三因子大值定理全面升级下筛权窄中间弧分布水平（140,225 次水平检验与 865 个五/六因子正积分回补盒），构造 34,780 叶精确整数 Buchstab 核证书（根损失 `999050651742/10^12 < 1`），**完全无条件将中心短加数真素数 `1+1` 门槛再降 $1/150$ 一举压破 $0.56$ 与 $5/9$ 至一切 $2773/5000 \le \theta < 1$（$2773/5000 = 0.554600$，同时覆盖 $14/25$、$19/34$、$67/120$ 与 $5/9$）**！
+   - 在 [Track AH3](../tracks/wave14_1plus1_unconditional_sub56_centered/THEOREMS.md)（[`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/)，**2,964 条声明 / 5,868 条内核审计声明，197 个模块**）中用 Guth–Maynard (2024) 窄弧三因子大值定理全面升级下筛权窄中间弧分布水平（140,225 次水平检验与 865 个五/六因子正积分回补盒），构造 34,780 叶精确整数 Buchstab 核证书（根损失 `999050651742/10^12 < 1`），无条件将中心短加数真素数 `1+1` 门槛压破 $0.56$ 与 $5/9$ 至一切 $2773/5000 \le \theta < 1$；
+   - 在 [Track AJ3](../tracks/wave16_1plus1_unconditional_sub55_centered/THEOREMS.md)（[`Sub55CenteredGoldbach1Plus1`](../lean/Sub55CenteredGoldbach1Plus1/)，**5,048 条声明 / 9,783 条内核审计声明，249 个模块**）中将初筛截断推低至 $\lambda=13/120$，引入 4/5 因子分式掩码覆盖与 **48,739 个互不相交 4–7 因子补充回补盒**（回补信用 `2,291,681,472/10^{12}`），构造 **63,478 叶精确整数 Buchstab 下筛权核证书**（根损失 **`0.999891487529 < 1`**），**完全无条件将中心短加数真素数 `1+1` 门槛再降 $1/2400$ 推进至一切 $33251/60000 \le \theta < 1$（$33251/60000 = 0.55418333\dots$）**，同时在 $\theta=11/20$ 处严格证出窄弧均衡条带 $l=1/4$ 全单项式零余量端点与远小弧终态积分 $[0.6100797,\,0.6287663]$ 结构障碍！
 2. **受限二进加数短区间 `1+1` 推进至 $\theta > 7/120$（及 $13/225$）与窄弧准黎曼猜想逆向障碍**：
    - 通过单侧负筛权与非负真素数权的非对称 Bessel–Parseval 耦合先从 $7/36 \to 17/90 \to 68/495$（[`GuthMaynardShort1Plus1`](../lean/GuthMaynardShort1Plus1/)）推进至 $\theta > 7/55$（[`AsymmetricHarmanShort1Plus1`](../lean/AsymmetricHarmanShort1Plus1/)），进而在 [Track AF1](../tracks/wave12_1plus1_vector_sieve_short/THEOREMS.md)（[`VectorSieveShort1Plus1`](../lean/VectorSieveShort1Plus1/)，111 条声明 / 497 条内核审计声明）中建立素数平方稀疏扰动四权向量筛与基于 $W$-trick + 高阶矩单素数消去的单侧级数传递引理，**无条件证明在已发表输入下 $\theta > 7/120$（结合 Li 预印本定理 3 达 $\theta > 13/225 = 0.05777\dots$）短区间内几乎全部偶数在公共区间 $(Y,2Y]$ 上具有 $\gg Y/\log^2 X$ 个真素数 `1+1` 表示**；并在 [Track AI4](../tracks/wave15_1plus1_sub7120_short_multiplicity/THEOREMS.md)（[`Sub7120ShortGoldbach1Plus1`](../lean/Sub7120ShortGoldbach1Plus1/)，**193 条声明 / 724 条内核审计声明**）中**无条件证明每个短窗口 $(X,X+\lfloor X^\theta\rfloor]$ 内均含正比例 $\gg H_X$ 个拥有 $\gg Y/\log^2 X$ 个真素数 `1+1` 表示的偶数**（纯已发表输入达 $\theta > 21/800 = 0.02625$，结合 Li 预印本达 $\theta > 13/500$ 与 $\theta > 26/1075$），同时构造均值 $19/20$ 的 16 胞有理密度证书及模 3 均衡 Type-II 反例；
    - 在 [Track AE2](../tracks/wave11_1plus1_powersaving_short/THEOREMS.md)（[`PowerSavingShort1Plus1`](../lean/PowerSavingShort1Plus1/)）中利用 Thorner–Zaman 零点探测器**严格证出窄多项式模弧 $\|\beta - a/q\| \le P/(qY)$ 外原始素数和一致幂次节省等价于 $\zeta(s)$ 固定无零带 $\operatorname{Re}s > 1-\eta'$**，同时建立无条件有效短区间幂次节省 $E(X, X^\theta) \ll_{\theta,\mathrm{eff}} X^{\theta - (\theta-5/6)/16}$；
@@ -95,11 +96,12 @@
 
 ---
 
-## 二、 已归档 63 个零 `sorry` Lean 4.36.0 形式化包总表（14,678 Source Declarations）
+## 二、 已归档 64 个零 `sorry` Lean 4.36.0 形式化包总表（19,726 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
-| 0 | [`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/) | **2,964** | Wave 14 `AH3` | Guth–Maynard 窄弧升级 34,780 叶 Buchstab 下筛权核校验（根损失 `999050651742/10^12 < 1`）与无条件 $\theta\ge 2773/5000 = 0.5546$（破 $0.56$ 与 $5/9$）中心真素数 `1+1` 定理 | `0 / 0 / 0` |
+| 0a | [`Sub55CenteredGoldbach1Plus1`](../lean/Sub55CenteredGoldbach1Plus1/) | **5,048** | Wave 16 `AJ3` | $\lambda=13/120$ 下 63,478 叶 + 48,739 补充盒 Buchstab 下筛权核校验（根损失 `999891487529/10^12 < 1`）、$11/20$ 处 $l=1/4$ 全单项式端点障碍与无条件 $\theta\ge 33251/60000 = 0.554183\dots$ 中心真素数 `1+1` 定理 | `0 / 0 / 0` |
+| 0b | [`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/) | **2,964** | Wave 14 `AH3` | Guth–Maynard 窄弧升级 34,780 叶 Buchstab 下筛权核校验（根损失 `999050651742/10^12 < 1`）与无条件 $\theta\ge 2773/5000 = 0.5546$（破 $0.56$ 与 $5/9$）中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 1 | [`UnconditionalSub916Centered1Plus1`](../lean/UnconditionalSub916Centered1Plus1/) | **1,432** | Wave 13 `AG1` | 83,146 叶深层 Buchstab 下筛权核校验（$\theta\ge 8419/15000 < 9/16$）、$W$-trick 偶阶矩集中界与无条件亚 $9/16$ 中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 2 | [`DeepBuchstabMinorant1Plus1`](../lean/DeepBuchstabMinorant1Plus1/) | **1,248** | Wave 11 `AE4` | 突破 $9/16$ 统一共弧 Buchstab 下筛权（$s_0=337/600$，28,567 叶）、4,096 分组失效核证明与不等宽窗口投影二分 | `0 / 0 / 0` |
 | 2b | [`DoublePrincipalLowLevel1Plus1`](../lean/DoublePrincipalLowLevel1Plus1/) | **435** | Wave 15 `AI2` | 精确带符号 Poisson–Möbius 晶格支撑恒等式、$N=572/836$ 双主项非零反例、高层逐点 $N^{13/16+\varepsilon}$ / $N^{357/512+\varepsilon}$ 压缩与低分母 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
@@ -162,4 +164,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **63 个独立 Lake 包** | **14,678** | **Waves 1–19** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **64 个独立 Lake 包** | **19,726** | **Waves 1–19** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |

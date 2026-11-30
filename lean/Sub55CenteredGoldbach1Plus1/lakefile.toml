@@ -1,0 +1,7 @@
+name = "Sub55CenteredGoldbach1Plus1"
+version = "0.1.0"
+leanOptions = { warningAsError = true }
+defaultTargets = ["Sub55CenteredGoldbach1Plus1"]
+
+[[lean_lib]]
+name = "Sub55CenteredGoldbach1Plus1"
