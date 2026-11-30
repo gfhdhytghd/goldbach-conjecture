@@ -1,0 +1,99 @@
+{
+  "arithmetic": {
+    "complete_outer_rows": 2364,
+    "nonzero_outer_prefixes": 2154,
+    "signed_reindexings": 18273,
+    "support": 27081
+  },
+  "fiber": {
+    "fiber_evaluations": 153772,
+    "fiber_parseval": 3403,
+    "full_minus_flat_selectors": 89440,
+    "mixed_prime_evaluations": 4422,
+    "nonzero_without_full_divisibility": 14358
+  },
+  "multiplier": {
+    "additive_multiplier_parseval": 119,
+    "fixed_prime_strata": 576,
+    "mean_free_parseval": 272,
+    "multiplicative_character_factorizations": 1536
+  },
+  "principal": {
+    "distinct_right_and_double_principal": 268,
+    "nonzero_double_principal": 562,
+    "projection_targets": 2457
+  },
+  "regions": {
+    "boxes": 13651,
+    "closed_high_maxima": [
+      "153/128",
+      "153/128"
+    ],
+    "high_boxes": 1455,
+    "high_moment_priced": 1,
+    "high_point_priced": 874,
+    "old_lp_supremum": "29/1280",
+    "outer_point_exponent": "127/128",
+    "outer_rms_exponent": "39/64",
+    "priced_example": [
+      "13/16",
+      "191/256"
+    ],
+    "revised_power_ledger_supremum": "31/768"
+  },
+  "target": {
+    "channels": 10,
+    "even_targets": 61,
+    "field_traces_of_exact_energies": {
+      "all_fast": "387200/3969",
+      "high": "25537408928/284765625",
+      "high_full": "6794912/30625",
+      "high_slow": "22320886454912/13953515625",
+      "high_zero": "127944261632/62015625",
+      "low": "688088516312/1550390625",
+      "one": "5789304960728/13953515625",
+      "outer_fast": "1712185560728/13953515625",
+      "outer_slow": "29597557609688/13953515625",
+      "outer_zero": "99837004928/62015625"
+    },
+    "integer_scale": 15120000,
+    "low_energy_denominator": 228614400000000,
+    "low_energy_in_power_basis": [
+      3170711883165696,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "low_high_cross_trace": "-4377843184/73828125",
+    "nonunit_rows_with_high_inner_mass": 60,
+    "period": 120
+  }
+}

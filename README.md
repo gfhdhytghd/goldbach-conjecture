@@ -60,6 +60,7 @@
    - 在 [Track AH1](tracks/wave14_1plus1_retained_level_reduction/THEOREMS.md) 与 [`lean/RetainedLevelGoldbach1Plus1`](lean/RetainedLevelGoldbach1Plus1/)（**311 条声明 / 1,149 条内核审计声明，27 个模块，741 条定理**）中**彻底攻克 `AF2` 遗留的高层快速谱脊逐点与均方根分离难题**：改用保留外部单位 $(hd,r)=1$ 的水平展开 $\sum_{k\mid(r,b)}\mu(k)$，发现**非单位补全傅里叶湮灭恒等式**——对一切 $k>1,\;k\mid(b,r)$，同余 $v_0\equiv db\pmod r$ 无单位解，从而完整速度求和严格恒为零，使完整快速高层脊精确化归为自身零频与慢频之和的负值！在 $\beta_*=3/8,\;p_*=7/64$ 下**无条件证明**
      $$|R_{\ge}^{\mathrm{ret}}(N)| \ll_\varepsilon N^{87/128+\varepsilon},\qquad \sum_{\substack{Y\le N\le 2Y\\2\mid N}}|R_{\ge}^{\mathrm{ret}}(N)|^2 \ll_\varepsilon Y^{47/32+\varepsilon},$$
      即快速高层对固定主项余量**零例外消去**；同时在单速度区间上由长素数 $gk\mid a$ 消除 `AF2` 的 $177/128$ 见证（降至 $21/16$，且全体 $p_s < z_\ell+1/4$ 即达 $N^{5/8-\eta}$ 获无条件逐点幂次节省），并在 Dirichlet GRH 下补齐低层独立二阶矩 $\sum_{N\in[Y,2Y]}|R_<^{\mathrm{ret}}(N)|^2 \ll_\varepsilon Y^{5/2+\varepsilon}$，**将全部充分大偶数的 `1+1` 强哥德巴赫猜想完全归约为纯低层（$k < N^{3/8}$）驻相谱脊单侧下界 $R_<^{\mathrm{ret}}(N) \ge -(1-\kappa)\mathfrak{S}(N)I_w N$**；
+   - 在 [Track AH4](tracks/wave14_1plus1_true_gamma0_level_reduction/THEOREMS.md) 与 [`lean/TrueGamma0LevelGoldbach1Plus1`](lean/TrueGamma0LevelGoldbach1Plus1/)（**363 条声明 / 1,352 条内核审计声明，31 个模块，873 条定理**）中**将全部外层因子 $k\ge 2$（含低带 $2\le k<N^{3/8}$）彻底坍缩为单一标签 $k=1$**（在普通 $\zeta$-RH 下整段带符号和逐点满足 $O_\varepsilon(N^{127/128+\varepsilon})$、联合幂次节省上确界从 $29/1280$ 提升至 **$31/768$**，无条件目标均方根达 $O_\varepsilon(Y^{39/64+\varepsilon})$，Dirichlet GRH 下单独 $k=1$ 项二阶矩为 $O_\varepsilon(Y^{5/2+\varepsilon})$）；进而在 $k=1$ 内展开真实 $\Gamma_0(\ell)$ 同余水平 $\ell\mid(hd,r)$，建立精确单位提升纤维恒等式 $F_{l,m}(u_2,s)=\mathbf{1}_{b_s\mid s}b_s c_{a_s}(s)e_m((s/b_s)\overline{a_s}u_2)$（揭示 $(l,m)=1$ 时 $l\nmid s$ 的非零 Ramanujan 纤维），并在 Dirichlet GRH 下证明整个高层带 $\ell\ge N^{3/8}$ 扣除分母至多 $N^{1/8}$ 的显式算术主特征投影后逐点误差仅 **$O_\varepsilon(N^{105/128+\varepsilon})$**（双主修正后更降至 $O_\varepsilon(N^{7/8+\varepsilon})$）、目标均方根仅 **$O_\varepsilon(Y^{89/128+\varepsilon})$**，将全体充分大偶数的 `1+1` 强哥德巴赫猜想归约为纯低层 $\ell<N^{3/8}$ 谱脊与低分母 Ramanujan 算术修正的单侧下界；
    - 在 [Track AA2](tracks/wave7_1plus1_montgomery_vaughan/THEOREMS.md) 与 [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/)（86 条声明 / 611 条内核审计定理）中建立**完全无条件且可有效计算**的 Montgomery–Vaughan 真素数 `1+1` 例外集幂次节省 $E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{45347/45348}$（$\varpi = 1/15116,\;\eta = 1/30232,\;\delta = 1/45348$），内核验证导子整除 $24$ 的全部 7 个实本原特征在 $[1/2,1]$ 正值证书、奇异级数 $2/3$ 均匀余量（含 $8\mid r,\,n\equiv 2\pmod 4$ 处精确归零）与有效 Page–Deuring–Heilbronn 三分支聚合；
    - 在 [Track AB2](tracks/wave8_1plus1_twozone_zerodensity/THEOREMS.md) 与 [`lean/TwoZoneZeroDensity1Plus1`](lean/TwoZoneZeroDensity1Plus1/)（113 条声明 / 664 条内核审计定理）中通过导子相关高度截断将主弧宽度提升近 $3$ 倍至 $\varpi = 1/5275$，将**无条件可有效计算**的真素数 `1+1` 例外集上界推进至 **$E_{\mathbb{P}}(X) \ll_{\mathrm{eff}} X^{10550/10551}$**（配合 Siegel 定理为 $X^{5275/5276}$），并构造近 $1$ 零点质量反例严格证明无约束全族绝对求和在宽主弧下无法单凭密度指数突破 $O(1)$ 余量；
    - 在 [Track AC3](tracks/wave9_1plus1_character_quotient_exceptional/THEOREMS.md) 与 [`lean/CharacterQuotientExceptional1Plus1`](lean/CharacterQuotientExceptional1Plus1/)（113 条声明 / 378 条内核审计定理）中结合 Pintz 显式公式导子分组、Maynard 单模数有效零点和界与 Jutila 有效零点排斥估计，将**无条件且有效可计算**的真素数 `1+1` 例外集上界一举推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{16/17 + \varepsilon}$（具体固定有效指数 $0.942$）**；同时逐引理审计证明 Li (2000) 的 $0.914$ 证明在内部引理 2 与式 (5.14) 已依赖无效 Siegel 零点间隙而无法仅在末步替换，并给出全周期角色商 Gram 正交恒等式（对角元 $q\varphi(q)$、非对角元 $0$）及模 $3$ 带权窗口 $O(X)$ 交叉项反例；
@@ -92,7 +93,7 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（47 包 · 8,241 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（48 包 · 8,604 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
@@ -101,6 +102,7 @@
 | [`lean/UnconditionalSub916Centered1Plus1`](lean/UnconditionalSub916Centered1Plus1/) | **1,432** | 83,146 叶深层 Buchstab 下筛权核校验（$\theta\ge 8419/15000 < 9/16$）、$W$-trick 偶阶矩欧拉积集中界与无条件亚 $9/16$ 中心真素数 `1+1` 重数定理 | `0 / 0 / 0` |
 | [`lean/DeepBuchstabMinorant1Plus1`](lean/DeepBuchstabMinorant1Plus1/) | **1,248** | 突破 $9/16$ 统一 Buchstab 下筛权（$s_0=337/600$，28,567 叶/66,590 见证）、4,096 普通分组失效核证明、Rudin–Shapiro 不等宽包锐见证与多对数弧投影上界 | `0 / 0 / 0` |
 | [`lean/BuchstabCenteredShort1Plus1`](lean/BuchstabCenteredShort1Plus1/) | **380** | 四步 Buchstab 下筛权逐点不等式、8,113 叶/9,834 联合弧见证核校验器、有理密度下界 $>1/80$（门槛 $11333/20000<17/30$）与中心 `1+1` 提取定理 | `0 / 0 / 0` |
+| [`lean/TrueGamma0LevelGoldbach1Plus1`](lean/TrueGamma0LevelGoldbach1Plus1/) | **363** | 全部外层 $k\ge 2$ 坍缩至 $k=1$（新 LP 上确界 $31/768$）、$\Gamma_0(\ell)$ 单位纤维 CRT–Ramanujan 恒等式、高层 $\ell\ge N^{3/8}$ 显式主投影剥离（逐点 $N^{105/128}$ / 均方根 $Y^{89/128}$）及 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
 | [`lean/CenteredTailCancellation1Plus1`](lean/CenteredTailCancellation1Plus1/) | **347** | 受限光滑除数指示与非无平方因子归零、素数模折叠分解与极点转移双恒等式、中心尾项预算及全偶数 `1+1` 强哥德巴赫定理 | `0 / 0 / 0` |
 | [`lean/TopEdgeAdditiveDuality1Plus1`](lean/TopEdgeAdditiveDuality1Plus1/) | **326** | 单位纤维精确计数、素数模未中心化下界反例、长素因子水平约束 $gk\mid a$、$s=0$ 与高次幂剥离及双路径 `1+1` 强哥德巴赫定理 | `0 / 0 / 0` |
 | [`lean/RetainedLevelGoldbach1Plus1`](lean/RetainedLevelGoldbach1Plus1/) | **311** | 保留单位水平重组与非单位补全傅里叶湮灭（快速高层无条件 $N^{87/128+\varepsilon}$ / 均方 $Y^{47/32+\varepsilon}$）、单带 $21/16$ 锐角及纯低层脊 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
@@ -145,14 +147,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 47 包）** | **8,241** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 48 包）** | **8,604** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in UnconditionalSub916Centered1Plus1 DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 RetainedLevelGoldbach1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 ShortGap1Plus1RH SubLuEffectiveGoldbach1Plus1 GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational SubFifthPowerSaving1Plus1 MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in UnconditionalSub916Centered1Plus1 DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 TrueGamma0LevelGoldbach1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 RetainedLevelGoldbach1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 ShortGap1Plus1RH SubLuEffectiveGoldbach1Plus1 GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational SubFifthPowerSaving1Plus1 MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -217,3 +219,4 @@ done
   - [`tracks/wave13_1plus1_effective_sub0879/`](tracks/wave13_1plus1_effective_sub0879/) — 特征列正交对角估计与 $M=31/4$ 固定模数零点和推进无条件固定有效 1+1 例外集至 $Z^{27/31}$（$0.870967\dots < 0.879$，有效超越 Lu 2010 纪录）
   - [`tracks/wave14_1plus1_retained_level_reduction/`](tracks/wave14_1plus1_retained_level_reduction/) — 保留单位水平非单位补全湮灭无条件消去完整快速高层至 $N^{87/128+\varepsilon}$（均方 $Y^{47/32+\varepsilon}$）并实现纯低层驻相脊 1+1 强哥德巴赫归约
   - [`tracks/wave14_1plus1_subfifth_powersaving_short/`](tracks/wave14_1plus1_subfifth_powersaving_short/) — 双阶 Dirichlet 调和局部化与 Robert–Sargos + Jutila 四阶矩推进无条件有效短区间 1+1 幂次节省至 $8/41 < \theta \le 1$（突破 $1/4$ 与 Matomäki $1/5$ 纪录）
+  - [`tracks/wave14_1plus1_true_gamma0_level_reduction/`](tracks/wave14_1plus1_true_gamma0_level_reduction/) — 全部外层 $k\ge 2$ 坍缩至 $k=1$、$\Gamma_0(\ell)$ 精确单位纤维分解与高层 $\ell\ge N^{3/8}$ 低分母算术修正归约
