@@ -28,6 +28,7 @@
 
 | 问题与定理 | 先前文献基准 | 本仓库推进结果 | 论文级推导与证书 | Lean 4 形式化包 |
 |---|---|---|---|---|
+| **Li–Liu (2026) Hardy 算子物理核、$N=32768/33646$ 谱反例与 Alpöge–GRH 归约** | Li & Liu (2026.11.13) 假设 $R(N)$（$\|T_N\|\le\delta_N$）与定性界 $\|T_N\|\ll(\log N)^2$ | **在各自模数 GRH 下严格证否原尺度 $R(32768)$（瑞利商 $/\delta_N\in[1.093483788,1.109708702]$）与 $R(33646)$（$[1.160485957,1.162463520]$，Lean 内核复核混合下界 $2\times 3.14>28.5\times 0.212$）**；给出物理核精确支撑几何（$x+y<N$ 开三角归零、$Q\widetilde{T}_NQ=0$、$(1/2,3/4)\times(N-1/3,N-1/4)$ 严格正反例）、无条件锐分量范数 $\|\mathbf{D}_N\|_{\mathrm{op}}\asymp\log N,\;\|\mathbf{K}_N\|_{\mathrm{op}}\ll\log N$（负谱全受控于 $O(\log N)$）与 GRH 下二进均方 $O_\phi(Y^{1/2}\log^3(2Y))$ | [THEOREMS.md](tracks/wave16_1plus1_liliu_hardy_operator/THEOREMS.md) · [physical_certificate.py](tracks/wave16_1plus1_liliu_hardy_operator/physical_certificate.py) | [`lean/LiLiuHardyOperator1Plus1`](lean/LiLiuHardyOperator1Plus1/)（173 条声明 / 495 条内核审计声明） |
 | **全区间 1+1 素数和短间隙锐常数** $(x, x + C_*(\ln x)^2] \cap (\mathbb{P}+\mathbb{P}) \ne \emptyset$ | RH 下渐近 $O((\log x)^2)$（Kaniecki / Dudek–Gourdon，无全范围最优常数） | **全局精确最优常数 $C_* = \frac{2}{(\ln 2)^2} \in [4.162737962011,\,4.162737962012]$**（$\forall x\ge 2^{60}$ 达 $C=4$；结合 $4\times 10^{18}$ 有限验证在 $x=2$ 处取到下界 $4=2+2$） | [THEOREMS.md](tracks/wave5_1plus1_short_gap_rh/THEOREMS.md) · [optimize_short_gap.py](tracks/wave5_1plus1_short_gap_rh/optimize_short_gap.py) | [`lean/ShortGap1Plus1RH`](lean/ShortGap1Plus1RH/)（133 条声明 / 267 条内核审计定理） |
 | **零点对相关显式对数幂 1+1 例外集** $E_{\mathbb{P}}(Y)$（GRH + $\mathrm{DPC}_4(1)$） | Languasco–Perelli 定性 $O_\varepsilon(X^\varepsilon)$ 及无显式常数的对数幂陈述 | **$E_{\mathbb{P}}(2X)-E_{\mathbb{P}}(X) \le \frac{7143424}{9}(\log X)^9,\quad E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$**（保留跨特征零点交叉项，修正文献天真对角近似） | [THEOREMS.md](tracks/wave5_1plus1_zero_correlations/THEOREMS.md) · [zero_correlation_lab.py](tracks/wave5_1plus1_zero_correlations/zero_correlation_lab.py) | [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/)（38 条声明） |
 | **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$，仅用 GRH） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
@@ -102,7 +103,7 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（53 包 · 12,522 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（54 包 · 12,695 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
@@ -125,6 +126,7 @@
 | [`lean/Sub7120ShortGoldbach1Plus1`](lean/Sub7120ShortGoldbach1Plus1/) | **193** | 16 三角胞重心有理密度证书（$>19/20$）、Guth–Maynard 全模高值角证书、模 3 反例与无条件 $\theta>21/800$（及 $13/500,26/1075$）正比例真素数 `1+1` 重数定理 | `0 / 0 / 0` |
 | [`lean/SubFiveSixthsEffective1Plus1`](lean/SubFiveSixthsEffective1Plus1/) | **187** | 双尺度实列保留（$P_2=Y^{39/100}$）四环中间弧 Parseval 预算、$M_0=26/5$ 矩形零点和证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{21/26}$（$0.807692\dots < 5/6$）及 $\theta>3/5$ 短区间定理 | `0 / 0 / 0` |
 | [`lean/BilinearParityBreak1Plus1`](lean/BilinearParityBreak1Plus1/) | **179** | 十格双线性相图充要判据、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离证书与真素数 `1+1` 算术归约 | `0 / 0 / 0` |
+| [`lean/LiLiuHardyOperator1Plus1`](lean/LiLiuHardyOperator1Plus1/) | **173** | Li–Liu (2026) Hardy 算子物理核精确支撑、$N=33646$ 独立有理混合下界核证书（证否 $R(33646)$）、四元数零点字典与中心真素数 `1+1` 转移定理 | `0 / 0 / 0` |
 | [`lean/RamanujanFourier1Plus1`](lean/RamanujanFourier1Plus1/) | **168** | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均、`true_prime_1plus1_of_discrete_circle_positivity` | `0 / 0 / 0` |
 | [`lean/SubGoldenRoughChowla1Plus1`](lean/SubGoldenRoughChowla1Plus1/) | **163** | 移动余数 $a=N$ 双线性弥散水平剖面、有理 Darboux 求积严格隔离（推进至 $0.39959$ 与 $0.37844 < 11/29$）及真素数 `1+1` 提取定理 | `0 / 0 / 0` |
 | [`lean/DeuringHeilbronnEffective1Plus1`](lean/DeuringHeilbronnEffective1Plus1/) | **139** | 纵坐标差 Gram 核、衰减进度导子约化 13 条三次 Bernstein 证书、阻尼 $M=21/4$ 矩形零点和证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{50/59}$（$0.847457\dots < 6/7$）及 $\theta>41/59$ 短区间定理 | `0 / 0 / 0` |
@@ -161,14 +163,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 53 包）** | **12,522** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 54 包）** | **12,695** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in GuthMaynardCentered1Plus1 UnconditionalSub916Centered1Plus1 DeepBuchstabMinorant1Plus1 DoublePrincipalLowLevel1Plus1 BuchstabCenteredShort1Plus1 TrueGamma0LevelGoldbach1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 RetainedLevelGoldbach1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality Sub7120ShortGoldbach1Plus1 SubFiveSixthsEffective1Plus1 BilinearParityBreak1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 DeuringHeilbronnEffective1Plus1 ShortGap1Plus1RH SubLuEffectiveGoldbach1Plus1 GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational SubFifthPowerSaving1Plus1 MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in GuthMaynardCentered1Plus1 UnconditionalSub916Centered1Plus1 DeepBuchstabMinorant1Plus1 DoublePrincipalLowLevel1Plus1 BuchstabCenteredShort1Plus1 TrueGamma0LevelGoldbach1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 RetainedLevelGoldbach1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality Sub7120ShortGoldbach1Plus1 SubFiveSixthsEffective1Plus1 BilinearParityBreak1Plus1 LiLiuHardyOperator1Plus1 RamanujanFourier1Plus1 SubGoldenRoughChowla1Plus1 DeuringHeilbronnEffective1Plus1 ShortGap1Plus1RH SubLuEffectiveGoldbach1Plus1 GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational SubFifthPowerSaving1Plus1 MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 SubLiEffectiveGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 TwoScaleSubQuarter1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -239,3 +241,4 @@ done
   - [`tracks/wave15_1plus1_effective_sub56/`](tracks/wave15_1plus1_effective_sub56/) — 双尺度主模型保留（$P_2=Y^{39/100}$）四环中间弧 Parseval 与 $M_0=26/5$ 矩形证书推进无条件固定有效 1+1 例外集至 $Z^{21/26}$（$0.807692\dots < 5/6$）及 $\theta > 3/5$ 短区间定理
   - [`tracks/wave15_1plus1_double_principal_cancellation/`](tracks/wave15_1plus1_double_principal_cancellation/) — 高层算术投影精确 Poisson–Möbius 重求和、$N=572/836$ 双主项非零反例、逐点余项压降至 $N^{13/16+\varepsilon}$ / $N^{357/512+\varepsilon}$ 与低分母 $q_x\le N^{26/256+\delta}$ 1+1 强哥德巴赫归约
   - [`tracks/wave15_1plus1_sub7120_short_multiplicity/`](tracks/wave15_1plus1_sub7120_short_multiplicity/) — 无条件 $\theta > 21/800$（及 $13/500, 26/1075$）短区间正比例真素数 1+1 重数定理、16 胞 $19/20$ 密度证书与模 3 均衡 Type-II 反例
+  - [`tracks/wave16_1plus1_liliu_hardy_operator/`](tracks/wave16_1plus1_liliu_hardy_operator/) — Li–Liu (2026) Hardy 算子物理核精确支撑、$N=32768$ 与 $N=33646$ 原尺度 $R(N)$ 反例证书、无条件 $O(\log N)$ 分量范数与 Alpöge–GRH 归约

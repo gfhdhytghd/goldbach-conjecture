@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**53 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 12,522 条源码声明**
+**当前归档规模**：**54 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 12,695 条源码声明**
 
 ---
 
@@ -76,8 +76,9 @@
 
 ---
 
-### 附：显式 GRH 定量纪录基线
+### 附：显式 GRH 定量纪录基线与 Li–Liu (2026) + Alpöge–GRH 谱算子路线
 
+- **Li–Liu (2026) Hardy 算子物理空间精确核、$R(32768)/R(33646)$ 原尺度反例与 Alpöge–GRH 归约（[Track AJ1](../tracks/wave16_1plus1_liliu_hardy_operator/THEOREMS.md) · [`LiLiuHardyOperator1Plus1`](../lean/LiLiuHardyOperator1Plus1/)）**：在各自模数的 Dirichlet GRH 下严格证否 Li & Liu (2026.11.13) 的原尺度临界线条件 $R(32768)$（瑞利商 $/\delta_N \in [1.093483788, 1.109708702]$）与 $R(33646)$（$[1.160485957, 1.162463520]$，Lean 内核复核混合下界 $2\times 3.14 > 28.5\times 0.212$，分别迫使 $X_N$ 在 $(0,0.3)\cup(0.7,1)$ 与 $(0,1/4)\cup(3/4,1)$ 出现实零点）；同时给出物理核精确消失区域（$x+y<N$ 开三角归零、$Q\widetilde{T}_NQ=0$、$(1/2,3/4)\times(N-1/3,N-1/4)$ 严格正反例）、无条件锐分量范数 $\|\mathbf{D}_N\|_{\mathrm{op}}\asymp\log N,\;\|\mathbf{K}_N\|_{\mathrm{op}}\ll\log N$（负谱全受控于 $O(\log N)$）与全局 GRH 下二进均方 $O_\phi(Y^{1/2}\log^3(2Y))$；
 - **RH 全区间 `1+1` 素数和短间隙精确最优常数**：$C_* = \frac{2}{(\ln 2)^2} \in [4.162737962011,\,4.162737962012]$（在 $x=2$ 处取到下界 $4=2+2$，[`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/)）；
 - **GRH + $\mathrm{DPC}_4(1)$ 显式对数十次幂 `1+1` 例外集**：$E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$（保留跨特征零点交叉项，[`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/)）；
 - **纯 GRH 全区间与中心短区间显式例外集**：$E_{\mathbb{P}}(X) \le 4.859\sqrt{X}(\log X)^3$（[`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/)）与 $E(X; H) \le \frac{243}{10}\frac{X^{3/2}(\log X)^3}{H}$（[`ShortIntervalGoldbach`](../lean/ShortIntervalGoldbach/)）；
@@ -85,7 +86,7 @@
 
 ---
 
-## 二、 已归档 53 个零 `sorry` Lean 4.36.0 形式化包总表（12,522 Source Declarations）
+## 二、 已归档 54 个零 `sorry` Lean 4.36.0 形式化包总表（12,695 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -106,6 +107,7 @@
 | 12a | [`Sub7120ShortGoldbach1Plus1`](../lean/Sub7120ShortGoldbach1Plus1/) | **193** | Wave 15 `AI4` | 16 三角胞有理密度证书（$>19/20$）、模 3 均衡反例与无条件 $\theta>21/800$（及 $13/500,26/1075$）正比例真素数 `1+1` 重数定理 | `0 / 0 / 0` |
 | 12b | [`SubFiveSixthsEffective1Plus1`](../lean/SubFiveSixthsEffective1Plus1/) | **187** | Wave 15 `AI3` | 双尺度实列保留（$P_2=Y^{39/100}$）四环中间弧 Parseval 预算、$M_0=26/5$ 矩形证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{21/26}$（$<5/6$）及 $\theta>3/5$ 短区间定理 | `0 / 0 / 0` |
 | 13 | [`BilinearParityBreak1Plus1`](../lean/BilinearParityBreak1Plus1/) | **179** | Wave 5 `Y3` | 十格双线性相图、$\vartheta_I=4/7$ 一维 $0$ vs 二维 $\frac{54439}{102400}$ 严格分离与 `1+1` 归约 | `0 / 0 / 0` |
+| 13b | [`LiLiuHardyOperator1Plus1`](../lean/LiLiuHardyOperator1Plus1/) | **173** | Wave 16 `AJ1` | Li–Liu (2026) Hardy 算子物理核精确支撑、$N=33646$ 独立有理混合下界核证书（证否 $R(33646)$）、四元数零点字典与中心真素数 `1+1` 转移定理 | `0 / 0 / 0` |
 | 14 | [`RamanujanFourier1Plus1`](../lean/RamanujanFourier1Plus1/) | **168** | Wave 5 `Y5` | 分圆迹精确离散圆法恒等式、Ramanujan–Fourier 分母加权平均与真素数 `1+1` 判据 | `0 / 0 / 0` |
 | 15 | [`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/) | **163** | Wave 13 `AG2` | 移动余数 $a=N$ 弥散水平剖面、有理 Darboux 求积隔离（破 $0.40565$ 至 $0.39959$ 与 $0.37844<11/29$）及 `1+1` 提取定理 | `0 / 0 / 0` |
 | 16 | [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/) | **139** | Wave 15 `AI1` | 纵坐标差 Gram 核、衰减进度导子约化 Bernstein 证书、阻尼 $M=21/4$ 矩形证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{50/59}$（$<6/7$）及 $\theta>41/59$ 短区间定理 | `0 / 0 / 0` |
@@ -142,4 +144,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **53 个独立 Lake 包** | **12,522** | **Waves 1–15** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **54 个独立 Lake 包** | **12,695** | **Waves 1–16** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
