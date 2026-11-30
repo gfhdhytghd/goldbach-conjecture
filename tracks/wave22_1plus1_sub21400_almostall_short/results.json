@@ -1,0 +1,470 @@
+{
+  "collected_HB_coefficients": {
+    "3": {
+      "mu0_smooth2": -1,
+      "mu0_smooth3": 1,
+      "mu2_smooth2": 3,
+      "mu2_smooth3": 3
+    },
+    "4": {
+      "mu0_smooth2": -1,
+      "mu0_smooth3": 1,
+      "mu2_smooth2": 0,
+      "mu2_smooth3": -6
+    }
+  },
+  "drift": [
+    {
+      "derivative_ticks": [
+        62439906,
+        271948340
+      ],
+      "integral_cells": 768,
+      "integral_ticks": [
+        -241533220,
+        -92483716
+      ],
+      "omega4_ticks": [
+        5611828228,
+        5617340054
+      ],
+      "omega5_ticks": [
+        5611257030,
+        5617836990
+      ],
+      "scale": 10000000000,
+      "step_updates": 1536,
+      "steps_per_unit": 512
+    },
+    {
+      "derivative_ticks": [
+        114817644,
+        219580337
+      ],
+      "integral_cells": 1536,
+      "integral_ticks": [
+        -204275272,
+        -129746904
+      ],
+      "omega4_ticks": [
+        5613204687,
+        5615961014
+      ],
+      "omega5_ticks": [
+        5612900001,
+        5616190539
+      ],
+      "scale": 10000000000,
+      "step_updates": 3072,
+      "steps_per_unit": 1024
+    }
+  ],
+  "eight_slot_slab": {
+    "degree_below_diagonal": [
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "197839/225000",
+          "guth_maynard": "197839/225000",
+          "halasz_montgomery_huxley": "80707/90000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "9977/11250"
+        },
+        "gap": "27/800",
+        "max_length": "1251/10000",
+        "units": 1
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "91589/112500",
+          "guth_maynard": "91589/112500",
+          "halasz_montgomery_huxley": "38207/45000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "9329/11250"
+        },
+        "gap": "27/400",
+        "max_length": "1251/5000",
+        "units": 2
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "168517/225000",
+          "guth_maynard": "168517/225000",
+          "halasz_montgomery_huxley": "72121/90000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "8681/11250"
+        },
+        "gap": "81/800",
+        "max_length": "3753/10000",
+        "units": 3
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "19232/28125",
+          "guth_maynard": "19232/28125",
+          "halasz_montgomery_huxley": "16957/22500",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "8033/11250"
+        },
+        "gap": "27/200",
+        "max_length": "1251/2500",
+        "units": 4
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "27839/45000",
+          "guth_maynard": "27839/45000",
+          "halasz_montgomery_huxley": "12707/18000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "1477/2250"
+        },
+        "gap": "27/160",
+        "max_length": "1251/2000",
+        "units": 5
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "62267/112500",
+          "guth_maynard": "2797/5000",
+          "halasz_montgomery_huxley": "29621/45000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "6737/11250"
+        },
+        "gap": "81/400",
+        "max_length": "3753/5000",
+        "units": 6
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "48737/90000",
+          "guth_maynard": "3717/6250",
+          "halasz_montgomery_huxley": "54949/90000",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "6089/11250"
+        },
+        "gap": "189/800",
+        "max_length": "8757/10000",
+        "units": 7
+      }
+    ],
+    "demand": "27/50",
+    "gap_per_unit": "27/800",
+    "lower_conductor_exponent": "17/18",
+    "regime": "including_CGL_v2",
+    "slots": 8,
+    "smooth": {
+      "amplified_fourth": "64007/90000",
+      "demand": "27/50",
+      "fourth": "9329/11250",
+      "weyl_margin": "8681/67500"
+    },
+    "upper_length_per_unit": "1251/10000"
+  },
+  "equal_eight": {
+    "including_CGL_v2": {
+      "a_switch": "3/52",
+      "equalities": [
+        "7/13",
+        "7/13"
+      ],
+      "twice_a_switch": "3/26",
+      "witness": {
+        "degree_below_diagonal": [
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "57/65",
+              "guth_maynard": "57/65",
+              "halasz_montgomery_huxley": "93/104",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "23/26"
+            },
+            "gap": "7/208",
+            "max_length": "1/8",
+            "units": 1
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "211/260",
+              "guth_maynard": "211/260",
+              "halasz_montgomery_huxley": "11/13",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "43/52"
+            },
+            "gap": "7/104",
+            "max_length": "1/4",
+            "units": 2
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "97/130",
+              "guth_maynard": "97/130",
+              "halasz_montgomery_huxley": "83/104",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "10/13"
+            },
+            "gap": "21/208",
+            "max_length": "3/8",
+            "units": 3
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "177/260",
+              "guth_maynard": "177/260",
+              "halasz_montgomery_huxley": "3/4",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "37/52"
+            },
+            "gap": "7/52",
+            "max_length": "1/2",
+            "units": 4
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "8/13",
+              "guth_maynard": "8/13",
+              "halasz_montgomery_huxley": "73/104",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "17/26"
+            },
+            "gap": "35/208",
+            "max_length": "5/8",
+            "units": 5
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "11/20",
+              "guth_maynard": "29/52",
+              "halasz_montgomery_huxley": "17/26",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "31/52"
+            },
+            "gap": "21/104",
+            "max_length": "3/4",
+            "units": 6
+          },
+          {
+            "count_lower_bounds": {
+              "chen_gupta_li": "7/13",
+              "guth_maynard": "77/130",
+              "halasz_montgomery_huxley": "63/104",
+              "jutila_all_positive_integer_parameters": "49/52",
+              "mean_value": "7/13"
+            },
+            "gap": "49/208",
+            "max_length": "7/8",
+            "units": 7
+          }
+        ],
+        "demand": "7/13",
+        "gap_per_unit": "7/208",
+        "lower_conductor_exponent": "49/52",
+        "regime": "including_CGL_v2",
+        "slots": 8,
+        "smooth": {
+          "amplified_fourth": "295/416",
+          "demand": "7/13",
+          "fourth": "43/52",
+          "weyl_margin": "5/39"
+        },
+        "upper_length_per_unit": "1/8"
+      }
+    },
+    "published": {
+      "a_switch": "1/16",
+      "equalities": [
+        "1/2",
+        "1/2"
+      ],
+      "twice_a_switch": "1/8",
+      "witness": {
+        "degree_below_diagonal": [
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "69/80",
+              "halasz_montgomery_huxley": "7/8",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "7/8"
+            },
+            "gap": "1/32",
+            "max_length": "1/8",
+            "units": 1
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "63/80",
+              "halasz_montgomery_huxley": "13/16",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "13/16"
+            },
+            "gap": "1/16",
+            "max_length": "1/4",
+            "units": 2
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "57/80",
+              "halasz_montgomery_huxley": "3/4",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "3/4"
+            },
+            "gap": "3/32",
+            "max_length": "3/8",
+            "units": 3
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "51/80",
+              "halasz_montgomery_huxley": "11/16",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "11/16"
+            },
+            "gap": "1/8",
+            "max_length": "1/2",
+            "units": 4
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "9/16",
+              "halasz_montgomery_huxley": "5/8",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "5/8"
+            },
+            "gap": "5/32",
+            "max_length": "5/8",
+            "units": 5
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "1/2",
+              "halasz_montgomery_huxley": "9/16",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "9/16"
+            },
+            "gap": "3/16",
+            "max_length": "3/4",
+            "units": 6
+          },
+          {
+            "count_lower_bounds": {
+              "guth_maynard": "21/40",
+              "halasz_montgomery_huxley": "1/2",
+              "jutila_all_positive_integer_parameters": "15/16",
+              "mean_value": "1/2"
+            },
+            "gap": "7/32",
+            "max_length": "7/8",
+            "units": 7
+          }
+        ],
+        "demand": "1/2",
+        "gap_per_unit": "1/32",
+        "lower_conductor_exponent": "15/16",
+        "regime": "published",
+        "slots": 8,
+        "smooth": {
+          "amplified_fourth": "89/128",
+          "demand": "1/2",
+          "fourth": "13/16",
+          "weyl_margin": "1/8"
+        },
+        "upper_length_per_unit": "1/8"
+      }
+    }
+  },
+  "four_slot_slab": {
+    "degree_below_diagonal": [
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "9107/11250",
+          "guth_maynard": "9107/11250",
+          "halasz_montgomery_huxley": "3791/4500",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "7441/9000"
+        },
+        "gap": "1/15",
+        "max_length": "251/1000",
+        "units": 1
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "7589/11250",
+          "guth_maynard": "7589/11250",
+          "halasz_montgomery_huxley": "833/1125",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "3191/4500"
+        },
+        "gap": "2/15",
+        "max_length": "251/500",
+        "units": 2
+      },
+      {
+        "count_lower_bounds": {
+          "chen_gupta_li": "6071/11250",
+          "guth_maynard": "547/1000",
+          "halasz_montgomery_huxley": "2873/4500",
+          "jutila_all_positive_integer_parameters": "17/18",
+          "mean_value": "5323/9000"
+        },
+        "gap": "1/5",
+        "max_length": "753/1000",
+        "units": 3
+      }
+    ],
+    "demand": "8/15",
+    "gap_per_unit": "1/15",
+    "lower_conductor_exponent": "17/18",
+    "regime": "including_CGL_v2",
+    "slots": 4,
+    "smooth": {
+      "amplified_fourth": "10639/18000",
+      "demand": "8/15",
+      "fourth": "3191/4500",
+      "weyl_margin": "5323/54000"
+    },
+    "upper_length_per_unit": "251/1000"
+  },
+  "full_height_classifier": {
+    "collector": "all integer monomials and all Jutila parameters",
+    "pointwise_cross_checks": 40
+  },
+  "full_improvement_proved": false,
+  "goldbach": {
+    "Li_v8": {
+      "inherited_strict_infimum": "13/225",
+      "long_exponent": "13/25",
+      "unproved_candidate": "13/250"
+    },
+    "published": {
+      "inherited_strict_infimum": "7/120",
+      "long_exponent": "21/40",
+      "unproved_candidate": "21/400"
+    }
+  },
+  "masked_prime_log_identity": {
+    "coefficient_equalities": 193536,
+    "max_input": 256,
+    "moduli": [
+      1,
+      2,
+      3,
+      6,
+      12,
+      30,
+      35
+    ],
+    "orders": [
+      3,
+      4
+    ],
+    "prime_coordinates": 54
+  },
+  "raw_constant_center_impossible": true,
+  "target_at_a_one_twentieth": {
+    "HWW_leading_cofactor": "601/2560",
+    "HWW_power_saving_cofactor": "133/512",
+    "PY_count_minus_demand_at_5_over_12": "7/60",
+    "PY_eighth": "19/12",
+    "PY_sixth": "19/15",
+    "PY_threshold_equal_gaps": "19/40",
+    "type_I_cofactor": "21/40"
+  }
+}
