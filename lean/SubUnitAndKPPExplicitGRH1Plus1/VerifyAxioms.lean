@@ -1,0 +1,45 @@
+import SubUnitAndKPPExplicitGRH1Plus1
+
+open SubUnitAndKPPExplicitGRH1Plus1
+#print axioms Budget.elementary
+#print axioms Budget.gammaGeometry
+#print axioms Budget.amplitudes
+#print axioms Budget.twinProduct
+#print axioms Budget.twinTail
+#print axioms Budget.mainTerm
+#print axioms Budget.globalBudget
+#print axioms Budget.compactArc
+#print axioms Budget.shortBudget
+#print axioms Budget.contourBudgets
+#print axioms Budget.remainingScalarBudgets
+#print axioms prime_kept
+#print axioms power_strip
+#print axioms weighted_convolution
+#print axioms laplace_convolution
+#print axioms weighted_bessel
+#print axioms localized_quadratic_form
+#print axioms transform_sign
+#print axioms averaged_upper
+#print axioms split_energy
+#print axioms FourierBlock.count
+#print axioms parity_count
+#print axioms geometric_telescoping
+#print axioms global_from_arc_estimates
+#print axioms short_from_arc_estimates
+#print axioms gamma_chord
+#print axioms gamma_ellipse
+#print axioms number_of_proper_powers
+#print axioms layer_table
+#print axioms layered_budget
+#print axioms charge_le_energy
+#print axioms global_two_thirds
+#print axioms PrimePowerSpectrum.missing
+#print axioms goldbach_global
+#print axioms goldbach_short
+#print axioms twin_partial_product
+#print axioms twin_all_long_products
+#print axioms fejer_cell_budget
+#print axioms product_deficit
+#print axioms Budget.exp_encloses_partials
+#print axioms Budget.neg_exp_encloses_partials
+#print axioms Budget.atan_encloses_partials
