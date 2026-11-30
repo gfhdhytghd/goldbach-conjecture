@@ -1,0 +1,55 @@
+{
+  "analytic_inputs_formalized": false,
+  "base_cutoff": "391/4096",
+  "bhp_local_only": {
+    "b": "1049/2000",
+    "lemma16_slack": "29/12000",
+    "lemma17_slack": "3/160",
+    "numerical_long_improvement_certified": false
+  },
+  "cells": {
+    "direct_mesh_cells": 72482,
+    "direct_rectangles": 2104,
+    "four_step": 56843,
+    "positive_sheet_lower_bounds": 122005,
+    "two_step": 77447
+  },
+  "direct_prime_residual_mass_lower_already_retained": "1148616541/1000000000",
+  "discarded_mass_upper": {
+    "four_step": "36983199/200000000",
+    "two_step": "159483121/200000000"
+  },
+  "example_theta": "3/125",
+  "heights": {
+    "method_uses": {
+      "0": 5,
+      "1": 2446,
+      "2": 633,
+      "3": 595,
+      "5": 1
+    },
+    "min_positive_relative_slack": "1/967680",
+    "polygons": 137,
+    "time_intervals": 1322,
+    "vertex_endpoint_checks": 23672,
+    "vertices": 1224
+  },
+  "inner_c_step": "1/128",
+  "inner_cell_bounds": 224178,
+  "inner_mesh": "1/512",
+  "long_exponent": "21/40",
+  "outer_mesh": "1/2048",
+  "outer_strips": 488,
+  "quantum": 1000000000,
+  "retained_reference_lower": "44171/2500000",
+  "short_endpoint": "1/22",
+  "strict_product": "21/880",
+  "strip_runs": 4125,
+  "total_loss_upper": "2455829/2500000",
+  "typeII_cutoff": "20/209",
+  "watt": {
+    "available_level_exponent": "1/90112",
+    "checked_run_sheets": 890,
+    "minimum_slack": "1/22528"
+  }
+}

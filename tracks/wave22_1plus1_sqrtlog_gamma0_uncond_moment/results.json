@@ -1,0 +1,102 @@
+{
+  "divisors": {
+    "moment_orders": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "nested_divisor_cases": 7053,
+    "ordered_tuple_envelopes": 20,
+    "prefix_limit": 384,
+    "prime_power_cases": 260
+  },
+  "physical": {
+    "centered_partitions": 1530,
+    "even_probe_periods": 180,
+    "isolated_prime_jumps": 29,
+    "jensen_majorant": "6512/3",
+    "mixture_energy": "58819/144"
+  },
+  "prices": {
+    "comparison_errors": [
+      "33/32",
+      "73/64"
+    ],
+    "energy_exponent": "217/64",
+    "jump_threshold": "13/16",
+    "minimum_cofactor_gap": "217/8192",
+    "minimum_prime_gap": "627/16384",
+    "moderate_vertex_count": 8,
+    "point_exponent": "153/128"
+  },
+  "reciprocal_disks": [
+    {
+      "finite_disk_lower": "34824682597573763860818572108194091929979901550709692852901225553446207925/56539106072908298546665520023773392506479484700019806659891398441363832832",
+      "finite_disk_upper": "84812631259646172143785960112607419647387012951345562029582052573556604491/56539106072908298546665520023773392506479484700019806659891398441363832832",
+      "log_tail_from_log2": 5,
+      "log_tail_upper": "1/16",
+      "re_excess": "1",
+      "whole_reciprocal_lower": "1/2",
+      "whole_reciprocal_upper": 2
+    },
+    {
+      "finite_disk_lower": "11927380330305356841387261109440193759437593929340081315805041533552507071/28269553036454149273332760011886696253239742350009903329945699220681916416",
+      "finite_disk_upper": "55762414387605508182718062119392690778441886319073399318302456771411625793/28269553036454149273332760011886696253239742350009903329945699220681916416",
+      "log_tail_from_log2": 12,
+      "log_tail_upper": "1/16",
+      "re_excess": "1/2",
+      "whole_reciprocal_lower": "1/3",
+      "whole_reciprocal_upper": 3
+    },
+    {
+      "finite_disk_lower": "4278537309233725248163743799090350971916361899369262043139282687760089975/14134776518227074636666380005943348126619871175004951664972849610340958208",
+      "finite_disk_upper": "34885328057944165655057119263820457917129985484908000764878192708990450825/14134776518227074636666380005943348126619871175004951664972849610340958208",
+      "log_tail_from_log2": 28,
+      "log_tail_upper": "1/16",
+      "re_excess": "1/4",
+      "whole_reciprocal_lower": "1/5",
+      "whole_reciprocal_upper": 5
+    },
+    {
+      "finite_disk_lower": "2973225146261828227034533447092500932854290466139529169242123805211359375/14134776518227074636666380005943348126619871175004951664972849610340958208",
+      "finite_disk_upper": "43952056541161062707263653708053385174553977223350986930821254718906566513/14134776518227074636666380005943348126619871175004951664972849610340958208",
+      "log_tail_from_log2": 144,
+      "log_tail_upper": "1/16",
+      "re_excess": "1/16",
+      "whole_reciprocal_lower": "1/17",
+      "whole_reciprocal_upper": 17
+    },
+    {
+      "finite_disk_lower": "166632525748949789028174529939093853287514364085287320763613680112823879475/904625697166532776746648320380374280103671755200316906558262375061821325312",
+      "finite_disk_upper": "3049409713132233789731040465230205268949217339701053563843737803704659425485/904625697166532776746648320380374280103671755200316906558262375061821325312",
+      "log_tail_from_log2": 1536,
+      "log_tail_upper": "1/16",
+      "re_excess": "1/128",
+      "whole_reciprocal_lower": "1/129",
+      "whole_reciprocal_upper": 129
+    }
+  ],
+  "residues": {
+    "forced_cross_linear_xyu": [
+      "1",
+      "0",
+      "1"
+    ],
+    "local_valuation_identities": 750
+  },
+  "widths": {
+    "dyadic_shells": 36,
+    "hybrid_tail_cost": "12",
+    "hybrid_tail_threshold": 13,
+    "large_modulus_moment": 4,
+    "local_log_powers": [
+      3,
+      1,
+      8
+    ],
+    "near_one_moment_upper": "11/10",
+    "sqrt_log_width_power": 14,
+    "total_divisor_log_power": 12
+  }
+}
