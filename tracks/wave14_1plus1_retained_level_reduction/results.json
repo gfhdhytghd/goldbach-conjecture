@@ -1,0 +1,228 @@
+{
+  "completion": {
+    "completed_nontrivial_levels": 2416,
+    "nonzero_short_prefixes": 2266
+  },
+  "masks": {
+    "AF2_sample": {
+      "N": 64,
+      "S": -1,
+      "expanded_k1_k7": [
+        -1,
+        1
+      ],
+      "h": 7,
+      "q": 7,
+      "retained_k1_k7": [
+        0,
+        0
+      ],
+      "s": 3
+    },
+    "complete_masks": 54375,
+    "long_prime_divisibilities": 31077,
+    "unequal_level_vectors": 29175
+  },
+  "powers": {
+    "canonical_sup": "21/16",
+    "expanded_witness": "177/128",
+    "expanded_witness_retained_admissible": false,
+    "free_cut_infimum_not_attained": "5/4",
+    "grid_boxes": 981,
+    "grid_corner": 332,
+    "improvement": "9/128",
+    "linear_threshold_count_exponent": "-17/32",
+    "pointwise_full_high": "87/128",
+    "rms_full_high": "15/64",
+    "sum_squares_full_high": "47/32",
+    "uniform_speed_frontier": "5/8",
+    "witnesses": [
+      {
+        "cut": "17/64",
+        "p": "113/128",
+        "sup": "175/128"
+      },
+      {
+        "cut": "5/16",
+        "p": "29/32",
+        "sup": "43/32"
+      },
+      {
+        "cut": "3/8",
+        "p": "15/16",
+        "sup": "21/16"
+      },
+      {
+        "cut": "7/16",
+        "p": "31/32",
+        "sup": "41/32"
+      },
+      {
+        "cut": "31/64",
+        "p": "127/128",
+        "sup": "161/128"
+      },
+      {
+        "cut": "511/1024",
+        "p": "2047/2048",
+        "sup": "2561/2048"
+      }
+    ]
+  },
+  "pre_Poisson": {
+    "Q": 12,
+    "Y": 144,
+    "coefficients": "signed Mobius; prime log symbols set to one",
+    "energies": [
+      {
+        "Ramanujan_Gram": 350,
+        "ell": 1,
+        "lifted_left": 350,
+        "paired": 4506,
+        "per_modulus_right_bound": 12904
+      },
+      {
+        "Ramanujan_Gram": 138,
+        "ell": 2,
+        "lifted_left": 138,
+        "paired": 1584,
+        "per_modulus_right_bound": 2676
+      },
+      {
+        "Ramanujan_Gram": 58,
+        "ell": 3,
+        "lifted_left": 58,
+        "paired": 436,
+        "per_modulus_right_bound": 552
+      },
+      {
+        "Ramanujan_Gram": 0,
+        "ell": 4,
+        "lifted_left": 0,
+        "paired": 0,
+        "per_modulus_right_bound": 0
+      },
+      {
+        "Ramanujan_Gram": 80,
+        "ell": 5,
+        "lifted_left": 80,
+        "paired": 520,
+        "per_modulus_right_bound": 520
+      },
+      {
+        "Ramanujan_Gram": 24,
+        "ell": 6,
+        "lifted_left": 24,
+        "paired": 192,
+        "per_modulus_right_bound": 192
+      },
+      {
+        "Ramanujan_Gram": 36,
+        "ell": 10,
+        "lifted_left": 36,
+        "paired": 234,
+        "per_modulus_right_bound": 234
+      }
+    ],
+    "fiber_counterexample": {
+      "degree": 2,
+      "ell": 2,
+      "proposed_upper_bound": "1",
+      "r1": 2
+    }
+  },
+  "retained_target_grams": [
+    {
+      "Y": 144,
+      "checked_target_residues_per_slice": 120,
+      "combined_energy": {
+        "0": "670900/81"
+      },
+      "coordinate_system": "X^i at primitive exp(2pi*i/120); common log(5)^2 log(71)^2 omitted",
+      "cross_energy": {
+        "0": "-11081/2592"
+      },
+      "even_targets": 73,
+      "g_max": 1,
+      "high_energy": {
+        "0": "7301/2592"
+      },
+      "k_min_high": 7,
+      "low_energy": {
+        "0": "21483661/2592"
+      },
+      "nonzero_fast_fraction_columns": {
+        "high": 4,
+        "low": 12
+      },
+      "nonzero_high_slow_residues": 0,
+      "phase_period": 120,
+      "speed_cut": "7/4"
+    },
+    {
+      "Y": 144,
+      "checked_target_residues_per_slice": 120,
+      "combined_energy": {
+        "0": "75341800225/26873856"
+      },
+      "coordinate_system": "X^i at primitive exp(2pi*i/120); common log(5)^2 log(71)^2 omitted",
+      "cross_energy": {
+        "0": "-402363847/2073600",
+        "12": "-2065843/207360",
+        "28": "2065843/207360",
+        "8": "-2065843/207360"
+      },
+      "even_targets": 73,
+      "g_max": 2,
+      "high_energy": {
+        "0": "51420809/259200",
+        "12": "-689/720",
+        "28": "689/720",
+        "8": "-689/720"
+      },
+      "k_min_high": 7,
+      "low_energy": {
+        "0": "2010994041553/671846400",
+        "12": "2165059/103680",
+        "28": "-2165059/103680",
+        "8": "2165059/103680"
+      },
+      "nonzero_fast_fraction_columns": {
+        "high": 4,
+        "low": 12
+      },
+      "nonzero_high_slow_residues": 120,
+      "phase_period": 120,
+      "speed_cut": "9"
+    }
+  ],
+  "weighted_regrouping": [
+    {
+      "different_high_projections": [
+        "zero",
+        "fast"
+      ],
+      "r": 6
+    },
+    {
+      "different_high_projections": [
+        "zero",
+        "slow",
+        "fast"
+      ],
+      "r": 7
+    },
+    {
+      "different_high_projections": [],
+      "r": 8
+    },
+    {
+      "different_high_projections": [],
+      "r": 10
+    },
+    {
+      "different_high_projections": [],
+      "r": 12
+    }
+  ]
+}
