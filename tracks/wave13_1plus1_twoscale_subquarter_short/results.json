@@ -1,0 +1,203 @@
+{
+  "benchmarks": [
+    {
+      "b": "13/50",
+      "d": "1/16000000000000",
+      "eta": "1/250000000000",
+      "g": "1/8000000000000",
+      "lam": "1/1000000000000",
+      "margins": {
+        "central_height": "749999/50000000",
+        "deep_after_both_zero_counts": "99999998319/8000000000000",
+        "far_window": "1249999999/250000000000",
+        "large_conductor_count": "1/16000000000000",
+        "left_edge_after_both_zero_counts": "38359/8000000000000",
+        "montgomery_after_both_zero_counts": "59999998359/8000000000000",
+        "short_bulk_after_character_pairs": "67/8000000000000",
+        "small_conductor_count": "1/3200000000000"
+      },
+      "omega": "1/100000000",
+      "theta": "13/50",
+      "v": "1/10000000000",
+      "y": "153/200"
+    },
+    {
+      "b": "7/25",
+      "d": "3/16000000000000",
+      "eta": "3/250000000000",
+      "g": "3/8000000000000",
+      "lam": "3/1000000000000",
+      "margins": {
+        "central_height": "2249997/50000000",
+        "deep_after_both_zero_counts": "299999994957/8000000000000",
+        "far_window": "3749999997/250000000000",
+        "large_conductor_count": "3/16000000000000",
+        "left_edge_after_both_zero_counts": "115077/8000000000000",
+        "montgomery_after_both_zero_counts": "179999995077/8000000000000",
+        "short_bulk_after_character_pairs": "201/8000000000000",
+        "small_conductor_count": "3/3200000000000"
+      },
+      "omega": "3/100000000",
+      "theta": "7/25",
+      "v": "3/10000000000",
+      "y": "159/200"
+    },
+    {
+      "b": "7/24",
+      "d": "1/3840000000000",
+      "eta": "1/60000000000",
+      "g": "1/1920000000000",
+      "lam": "1/240000000000",
+      "margins": {
+        "central_height": "749999/12000000",
+        "deep_after_both_zero_counts": "33333332773/640000000000",
+        "far_window": "1249999999/60000000000",
+        "large_conductor_count": "1/3840000000000",
+        "left_edge_after_both_zero_counts": "38359/1920000000000",
+        "montgomery_after_both_zero_counts": "19999999453/640000000000",
+        "short_bulk_after_character_pairs": "67/1920000000000",
+        "small_conductor_count": "1/768000000000"
+      },
+      "omega": "1/24000000",
+      "theta": "7/24",
+      "v": "1/2400000000",
+      "y": "13/16"
+    },
+    {
+      "b": "3/10",
+      "d": "1/3200000000000",
+      "eta": "1/50000000000",
+      "g": "1/1600000000000",
+      "lam": "1/200000000000",
+      "margins": {
+        "central_height": "749999/10000000",
+        "deep_after_both_zero_counts": "99999998319/1600000000000",
+        "far_window": "1249999999/50000000000",
+        "large_conductor_count": "1/3200000000000",
+        "left_edge_after_both_zero_counts": "38359/1600000000000",
+        "montgomery_after_both_zero_counts": "59999998359/1600000000000",
+        "short_bulk_after_character_pairs": "67/1600000000000",
+        "small_conductor_count": "1/640000000000"
+      },
+      "omega": "1/20000000",
+      "theta": "3/10",
+      "v": "1/2000000000",
+      "y": "33/40"
+    }
+  ],
+  "central": {
+    "central_strip": "1/100000",
+    "density_slope": "41/100",
+    "detector_shift_over_h": "-71/6250",
+    "gram_shift_over_h": "-71/6250",
+    "height_limit": "1/4",
+    "long_gap_slope": "13/25"
+  },
+  "envelope": {
+    "boundary_stress": {
+      "b": "250000000001/1000000000000",
+      "d": "1/160000000000000000000000",
+      "eta": "1/2500000000000000000000",
+      "g": "1/80000000000000000000000",
+      "lam": "1/10000000000000000000000",
+      "margins": {
+        "central_height": "749999/500000000000000000",
+        "deep_after_both_zero_counts": "99999998319/80000000000000000000000",
+        "far_window": "1249999999/2500000000000000000000",
+        "large_conductor_count": "1/160000000000000000000000",
+        "left_edge_after_both_zero_counts": "38359/80000000000000000000000",
+        "montgomery_after_both_zero_counts": "59999998359/80000000000000000000000",
+        "short_bulk_after_character_pairs": "67/80000000000000000000000",
+        "small_conductor_count": "1/32000000000000000000000"
+      },
+      "omega": "1/1000000000000000000",
+      "theta": "250000000001/1000000000000",
+      "v": "1/100000000000000000000",
+      "y": "1500000000003/2000000000000"
+    },
+    "checked_schedules": 8,
+    "exact_clamped_maxima": {
+      "interior": 436,
+      "left": 652,
+      "right": 1
+    },
+    "fixed_strip_unpaid_exponent": "5999990001/2000000000000",
+    "samples": 18513
+  },
+  "numerical_quadrature": {
+    "X": 16384,
+    "Y": 4096,
+    "n": 16386,
+    "pairs": [
+      {
+        "band_imag": 0.3932592,
+        "band_real": -0.0411225,
+        "curvature_scaled_modulus": 1.1189662,
+        "long_bracket": [
+          98.753076,
+          98.843076
+        ],
+        "long_zero": 98.83119422,
+        "scaled_frequency": -4.4942225,
+        "short_bracket": [
+          14.09,
+          14.18
+        ],
+        "short_zero": 14.13472514,
+        "stationary_convolution_over_unsigned": 0.9145165
+      },
+      {
+        "band_imag": 0.3861765,
+        "band_real": -0.1941137,
+        "curvature_scaled_modulus": 1.2190362,
+        "long_bracket": [
+          231.1654311,
+          231.2554311
+        ],
+        "long_zero": 231.2501887,
+        "scaled_frequency": -10.5103141,
+        "short_bracket": [
+          32.89,
+          32.98
+        ],
+        "short_zero": 32.93506159,
+        "stationary_convolution_over_unsigned": 0.6514944
+      },
+      {
+        "band_imag": 0.0453946,
+        "band_real": 0.1905565,
+        "curvature_scaled_modulus": 0.9671797,
+        "long_bracket": [
+          454.9678083,
+          455.0578083
+        ],
+        "long_zero": 454.97468377,
+        "scaled_frequency": -20.6910875,
+        "short_bracket": [
+          65.07,
+          65.16
+        ],
+        "short_zero": 65.11254405,
+        "stationary_convolution_over_unsigned": 0.3683981
+      },
+      {
+        "band_imag": -0.1214273,
+        "band_real": 0.1116534,
+        "curvature_scaled_modulus": 1.0120276,
+        "long_bracket": [
+          892.3367872,
+          892.4267872
+        ],
+        "long_zero": 892.38643326,
+        "scaled_frequency": -40.5757026,
+        "short_bracket": [
+          127.44,
+          127.53
+        ],
+        "short_zero": 127.51668388,
+        "stationary_convolution_over_unsigned": 0.2752715
+      }
+    ],
+    "real_parts": "1/2"
+  }
+}

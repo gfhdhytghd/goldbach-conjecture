@@ -1,0 +1,6 @@
+name = "SubLiEffectiveGoldbach1Plus1"
+version = "0.1.0"
+defaultTargets = ["SubLiEffectiveGoldbach1Plus1"]
+
+[[lean_lib]]
+name = "SubLiEffectiveGoldbach1Plus1"
