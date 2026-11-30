@@ -1,0 +1,48 @@
+{
+  "balanced_triple_terms": [
+    "M^4",
+    "T*M^(5/2)*K^(-3/2)"
+  ],
+  "boundary": "8/41",
+  "counts": {
+    "balanced_frequency": 4,
+    "barrier": 51,
+    "boxes_II_group": 24,
+    "boxes_II_single": 13243,
+    "boxes_d1": 299,
+    "boxes_d2": 53,
+    "boxes_d3": 49,
+    "boxes_d4": 12,
+    "central_schedules": 24,
+    "d3_mean": 13440,
+    "d4_mean": 3360,
+    "dual_length": 53760,
+    "localization_balance": 312,
+    "long_first_strip": 6336,
+    "long_middle_inner": 6180,
+    "long_middle_outer": 732,
+    "long_total_strip": 11520,
+    "minor_centers": 1200,
+    "peripheral_only": 42504,
+    "sharp_minor_energy": 6720,
+    "smooth_pair_jutila": 5040,
+    "smooth_pair_mean": 10080,
+    "type_II_mean": 13440
+  },
+  "exception_rates_by_theta": {
+    "1": "9/2624000000000000",
+    "1/4": "9/2624000000000000",
+    "1/5": "1/3280000000000000",
+    "1/6": null,
+    "3/16": null,
+    "49/250": "9/164000000000000000",
+    "7/36": null,
+    "8/41": null
+  },
+  "localized_energy_saving_over_lambda": "2/3",
+  "scope": "Exact rational schedules, dyadic box types and inequalities. Analytic estimates are proved in THEOREMS.md.",
+  "short_scale": "33/41",
+  "short_window_boundary": "8/33",
+  "smallest_tested_slack": "1/1000000000000000000000000000000000000",
+  "total_witness_checks": 188383
+}
