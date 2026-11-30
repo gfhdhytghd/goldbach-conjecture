@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：8 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**75 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 26,229 条源码声明**
+**当前归档规模**：**76 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 26,721 条源码声明**
 
 ---
 
@@ -77,13 +77,14 @@
 
 ### 战线 IV：全阶奇偶分裂 Rough–Chowla 亚黄金比例弥散突破与对偶刚性障碍
 
-1. **全阶奇偶分裂 Rough–Chowla 恒等式与移动余数弥散突破 $3/8$ 与 $10/27$ 至 $\gamma > 0.370313$（纯已发表输入推进至 $0.375755 < 7/18$）**：
+1. **全阶奇偶分裂 Rough–Chowla 恒等式与移动余数弥散突破 $3/8$（纯已发表 $0.374124$）与 $37/100$（$0.369548$）**：
    - 从立方根两步 Buchstab 换筛恒等式（`AA4` · [`BuchstabSwitching1Plus1`](../lean/BuchstabSwitching1Plus1/)）与粗数 Liouville 恒等式 $\gamma > \frac{1}{1+e^{2-\sqrt{3}}} = 0.43341\dots$（`AB4` · [`RoughChowlaGoldbach1Plus1`](../lean/RoughChowlaGoldbach1Plus1/)）出发，在 [Track AD3](../tracks/wave10_1plus1_golden_rough_chowla/THEOREMS.md)（[`GoldenRoughChowla1Plus1`](../lean/GoldenRoughChowla1Plus1/)，115 条声明）中建立**对任意截断 $z \ge 2$ 成立的全阶奇偶分裂恒等式**：
      $$4(a*a) = 3(r*r) + (s*s) - 4(r*B_{\mathrm{even}}) - 8(r*B_{\mathrm{odd}}) + 8(B_{\mathrm{even}}*B_{\mathrm{odd}}) + 4(B_{\mathrm{odd}}*B_{\mathrm{odd}}),$$
      证明三类对称锥线性规划极值可达性，将无条件 $\vartheta=1/2$ 分布水平下的阈值推进至**黄金比例根 $I_2(\gamma) < \frac{3-\sqrt{5}}{2} = \phi^{-2}$（即 $\gamma > \gamma_\phi = \frac{1}{1+e^{(3-\sqrt{5})/2}} = 0.4056528067\dots$）**，同时证明 $r*b_3 \le (4I_3+o(1))W_N$、Rosser–Iwaniec 微分差分同构及全模型下限 $\gamma_0 = 0.2115592060\dots$；
    - 在 [Track AG2](../tracks/wave13_1plus1_subgolden_rough_chowla/THEOREMS.md)（[`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/)，**163 条声明 / 495 条内核审计声明**）中突破 $\vartheta=1/2$ 壁垒，针对移动余数 $a=N$ 引入无条件双线性弥散估计：仅凭 Maynard (2025) 已发表命题 5.3 压破 $0.4$ 至 $(0.3995915010887,\,0.3995915010888)$，对特定上筛权支撑证明一致有效水平 $5/9$ 后推进至 $(0.3784387898592,\,0.3784387898593) < 11/29$；
    - 在 [Track AJ4](../tracks/wave16_1plus1_sub47_rough_chowla/THEOREMS.md)（[`Sub47RoughChowlaGoldbach1Plus1`](../lean/Sub47RoughChowlaGoldbach1Plus1/)，**225 条声明 / 832 条内核审计声明**）中建立稠密可整除模数已发表剖面 $T_P(\alpha)=\min((12+5\alpha)/27,1-\alpha,9/17)$（仅凭已发表输入推进至 $(0.3965963733398,\,0.3965963733399)$），并在 Lichtman 三槽框架中将 Buchstab 最小素因子固定入第二模数槽、余下双槽承载下筛权，压破 $4/7$ 基准与 $3/8 = 0.3750$ 至 $(0.3712663518709,\,0.3712663518710)$；
-   - 在 [Track AM3](../tracks/wave19_1plus1_sub370_rough_chowla/THEOREMS.md)（[`Sub370RoughChowla1Plus1`](../lean/Sub370RoughChowla1Plus1/)，**253 条声明 / 1,015 条内核审计声明**）中将 Assing–Blomer–Li (2021) 五重线性 Kloosterman 界嵌入偶移位 $a_0=N$ 弥散框架（**仅用同行评审已发表定理即将零点大幅推进至 $(0.3757550591979,\,0.3757550591980)$，一举击穿 $7/18$、$5/13$ 与 $8/21$，$\gamma=7/18$ 正余量 $>0.084434$**），并结合小截断单针抬升、106 阶梯与二步 Buchstab 扣除**突破 $10/27 = 0.370370\dots$ 至 $(0.3703129627031,\,0.3703129627032)$**！
+   - 在 [Track AM3](../tracks/wave19_1plus1_sub370_rough_chowla/THEOREMS.md)（[`Sub370RoughChowla1Plus1`](../lean/Sub370RoughChowla1Plus1/)，**253 条声明 / 1,015 条内核审计声明**）中将 Assing–Blomer–Li (2021) 五重线性 Kloosterman 界嵌入偶移位 $a_0=N$ 弥散框架（仅用同行评审已发表定理即将零点推进至 $(0.3757550591979,\,0.3757550591980)$，击穿 $7/18$、$5/13$ 与 $8/21$），并结合 106 阶梯与二步 Buchstab 扣除突破 $10/27 = 0.370370\dots$ 至 $(0.3703129627031,\,0.3703129627032)$；
+   - 在 [Track AO3](../tracks/wave21_1plus1_sub38pub_sub370_rough_chowla/THEOREMS.md)（[`Sub38PubSub370RoughChowla1Plus1`](../lean/Sub38PubSub370RoughChowla1Plus1/)，**492 条声明 / 1,457 条内核审计声明**）中将已发表基底提升至 $t_P=27/49$、建立直接双槽偶移位水平 $B_P(\alpha)$（峰值 $167/284$）与小素因子二维双针 Buchstab 扣除（含双针并入中槽与高针互换），**仅凭 100% 同行评审已发表定理即将 Rough–Chowla 零点压破 $3/8 = 0.37500$ 至 $(0.3741244892013,\,0.3741244892014)$（$\gamma=3/8$ 正余量 $>0.00539046$；统一行单独亦达 $0.374942 < 3/8$），计入 Lichtman v1 后击穿 $37/100 = 0.37000$ 整数关口至 $(0.3695484720516,\,0.3695484720517)$（$\gamma=37/100$ 正余量 $>0.00261367$），同时证出 $q\ge 51/256$ 上普通二步法的零增益上包络障碍**！
 2. **真素数对偶湮灭反例、1-有界刚性、乘法对径模型与双线性破奇偶二维分离**：
    - 真素数支撑 Rademacher 对偶反例与 1-有界刚性定理 G1c（[`UnitBoundedRigidity`](../lean/UnitBoundedRigidity/)）、奇 Kronecker–Jacobi 乘法对径模型（[`KroneckerAntipodal1Plus1`](../lean/KroneckerAntipodal1Plus1/)）、半密度反射对径障碍与超半转移判据（[`TransferenceThreshold1Plus1`](../lean/TransferenceThreshold1Plus1/)）、以及推翻一维与二维破奇偶阈值等价猜想的十格相图严格分离证书（[`BilinearParityBreak1Plus1`](../lean/BilinearParityBreak1Plus1/)）。
 
@@ -103,7 +104,7 @@
 
 ---
 
-## 二、 已归档 75 个零 `sorry` Lean 4.36.0 形式化包总表（26,229 Source Declarations）
+## 二、 已归档 76 个零 `sorry` Lean 4.36.0 形式化包总表（26,721 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -112,6 +113,7 @@
 | 0b | [`GuthMaynardCentered1Plus1`](../lean/GuthMaynardCentered1Plus1/) | **2,964** | Wave 14 `AH3` | Guth–Maynard 窄弧升级 34,780 叶 Buchstab 下筛权核重放（根损失 `999050651742/10^12 < 1`）与无条件 $\theta\ge 2773/5000 = 0.5546$（破 $0.56$ 与 $5/9$）中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 1 | [`UnconditionalSub916Centered1Plus1`](../lean/UnconditionalSub916Centered1Plus1/) | **1,432** | Wave 13 `AG1` | 83,146 叶深层 Buchstab 下筛权核校验（$\theta\ge 8419/15000 < 9/16$）、$W$-trick 偶阶矩集中界与无条件亚 $9/16$ 中心真素数 `1+1` 定理 | `0 / 0 / 0` |
 | 2 | [`DeepBuchstabMinorant1Plus1`](../lean/DeepBuchstabMinorant1Plus1/) | **1,248** | Wave 11 `AE4` | 突破 $9/16$ 统一共弧 Buchstab 下筛权（$s_0=337/600$，28,567 叶）、4,096 分组失效核证明与不等宽窗口投影二分 | `0 / 0 / 0` |
+| 2a00 | [`Sub38PubSub370RoughChowla1Plus1`](../lean/Sub38PubSub370RoughChowla1Plus1/) | **492** | Wave 21 `AO3` | 直接双槽偶移位水平 $B_P(\alpha)$ 与二维双针 Buchstab 扣除（纯已发表破 $3/8$ 至 $0.374124$、计入 Lichtman v1 破 $37/100$ 至 $0.369548$）、$q\ge 51/256$ 二步零增益障碍与真素数 `1+1` 提取 | `0 / 0 / 0` |
 | 2a0 | [`LogLevelGamma0Moment1Plus1`](../lean/LogLevelGamma0Moment1Plus1/) | **479** | Wave 20 `AN5` | 奇素数 Ramanujan 列精确 Gram 公式、双零点留数超三次下界 $\mathcal{E}_Y(D_\ge)\gg Y^{217/64}$、六维账本上确界 $\min(\beta/2,1/24)$ 及 $\ell<N^{1/16},N^{1/32}$ 纯低层 `1+1` 归约 | `0 / 0 / 0` |
 | 2a | [`SubQuarterLowLevelGamma01Plus1`](../lean/SubQuarterLowLevelGamma01Plus1/) | **448** | Wave 19 `AM5` | 真实 $\Gamma_0(\ell)$ 切点推至 $N^{3/16}$（余项 $N^{29/32+\varepsilon}$、$\beta_{\inf}=0$）、高低层小分母精确反号抵消、调和原函数合数模消去与纯低层 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
 | 2b | [`DoublePrincipalLowLevel1Plus1`](../lean/DoublePrincipalLowLevel1Plus1/) | **435** | Wave 15 `AI2` | 精确带符号 Poisson–Möbius 晶格支撑恒等式、$N=572/836$ 双主项非零反例、高层逐点 $N^{13/16+\varepsilon}$ / $N^{357/512+\varepsilon}$ 压缩与低分母 `1+1` 强哥德巴赫归约 | `0 / 0 / 0` |
@@ -182,4 +184,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **75 个独立 Lake 包** | **26,229** | **Waves 1–20** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **76 个独立 Lake 包** | **26,721** | **Waves 1–21** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
