@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：8 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**65 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 19,842 条源码声明**
+**当前归档规模**：**66 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 19,887 条源码声明**
 
 ---
 
@@ -92,12 +92,12 @@
 - **Li–Liu (2026) Hardy 算子物理空间精确核、$R(32768)/R(33646)$ 原尺度反例与 Alpöge–GRH 归约（[Track AJ1](../tracks/wave16_1plus1_liliu_hardy_operator/THEOREMS.md) · [`LiLiuHardyOperator1Plus1`](../lean/LiLiuHardyOperator1Plus1/)）**：在各自模数的 Dirichlet GRH 下严格证否 Li & Liu (2026.11.13) 的原尺度临界线条件 $R(32768)$（瑞利商 $/\delta_N \in [1.093483788, 1.109708702]$）与 $R(33646)$（$[1.160485957, 1.162463520]$，Lean 内核复核混合下界 $2\times 3.14 > 28.5\times 0.212$，分别迫使 $X_N$ 在 $(0,0.3)\cup(0.7,1)$ 与 $(0,1/4)\cup(3/4,1)$ 出现实零点）；同时给出物理核精确消失区域（$x+y<N$ 开三角归零、$Q\widetilde{T}_NQ=0$、$(1/2,3/4)\times(N-1/3,N-1/4)$ 严格正反例）、无条件锐分量范数 $\|\mathbf{D}_N\|_{\mathrm{op}}\asymp\log N,\;\|\mathbf{K}_N\|_{\mathrm{op}}\ll\log N$（负谱全受控于 $O(\log N)$）与全局 GRH 下二进均方 $O_\phi(Y^{1/2}\log^3(2Y))$；
 - **RH 全区间 `1+1` 素数和短间隙精确最优常数**：$C_* = \frac{2}{(\ln 2)^2} \in [4.162737962011,\,4.162737962012]$（在 $x=2$ 处取到下界 $4=2+2$，[`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/)）；
 - **GRH + $\mathrm{DPC}_4(1)$ 显式对数十次幂 `1+1` 例外集**：$E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$（保留跨特征零点交叉项，[`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/)）；
-- **纯 GRH 全区间与中心短区间显式例外集**：$E_{\mathbb{P}}(X) \le 4.859\sqrt{X}(\log X)^3$（[`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/)）与 $E(X; H) \le \frac{243}{10}\frac{X^{3/2}(\log X)^3}{H}$（[`ShortIntervalGoldbach`](../lean/ShortIntervalGoldbach/)）；
+- **纯 GRH 全区间、短总和与中心短区间显式例外集及 Laplace 第三对数障碍**：$E_{\mathbb{P}}(X) \le 4.859\sqrt{X}(\log X)^3$（[`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/)）、$E(X; H) \le \frac{243}{10}\frac{X^{3/2}(\log X)^3}{H}$（[`ShortIntervalGoldbach`](../lean/ShortIntervalGoldbach/)），以及 $0<H\le X/\log X$ 短总和 $E_{\mathrm{tot}}(X,H)\le\frac{431}{500}\frac{X^{3/2}\log^2 X}{H}$、Laplace 显式移线余项/$3X^{3/4}\log X$ Farey 界与 Languasco–Perelli (1996) 第三对数障碍剖析（[Track AM7](../tracks/wave19_1plus1_explicit_log2_grh/THEOREMS.md) · [`ExplicitLogSquaredGRH1Plus1`](../lean/ExplicitLogSquaredGRH1Plus1/)）；
 - **显式 GRH 陈氏定理与 Linnik–Goldbach 基线**：$\log N \ge 10{,}777$（$\log\log N \ge 9.28517 < 10$，[`ChenSubTenGRH`](../lean/ChenSubTenGRH/)）与六幂归约 + Platt–Trudgian 常数修正（[`LinnikGoldbach`](../lean/LinnikGoldbach/)）。
 
 ---
 
-## 二、 已归档 65 个零 `sorry` Lean 4.36.0 形式化包总表（19,842 Source Declarations）
+## 二、 已归档 66 个零 `sorry` Lean 4.36.0 形式化包总表（19,887 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -158,6 +158,7 @@
 | 39 | [`GuthMaynardShort1Plus1`](../lean/GuthMaynardShort1Plus1/) | **63** | Wave 8 `AB3` | Ingham–Guth–Maynard $30/13$ 上确界证书、$17/30$ 主弧与无条件 $68/495$ 短区间 `1+1` 定理 | `0 / 0 / 0` |
 | 40 | [`RoughChowlaGoldbach1Plus1`](../lean/RoughChowlaGoldbach1Plus1/) | **59** | Wave 8 `AB4` | 粗数 Liouville 主恒等式 $4aa=2(ar-rb)+rr+ss$ 与无条件 $2-\sqrt{3}$ 阈值证书 | `0 / 0 / 0` |
 | 41 | [`BuchstabSwitching1Plus1`](../lean/BuchstabSwitching1Plus1/) | **57** | Wave 7 `AA4` | 立方根粗数/半素数精确二分、双换筛恒等式与 GEH 奇偶守恒 `1+1` 桥 | `0 / 0 / 0` |
+| 41b | [`ExplicitLogSquaredGRH1Plus1`](../lean/ExplicitLogSquaredGRH1Plus1/) | **45** | Wave 19 `AM7` | Laplace 卷积与有限 Bessel 归约、标量四阶矩锐利反例、16 段视界预算（$207.182$）与短总和 $\frac{431}{500}X^{3/2}\log^2 X/H$ 传递定理 | `0 / 0 / 0` |
 | 42 | [`ZeroCorrelation1Plus1`](../lean/ZeroCorrelation1Plus1/) | **38** | Wave 5 `Y4` | 跨特征零点对相关预算组合与显式 $(\log Y)^{10}$ 真素数 `1+1` 例外集 | `0 / 0 / 0` |
 | 43 | [`TruncatedGoldston1Plus1`](../lean/TruncatedGoldston1Plus1/) | **36** | Wave 6 `Z1` | 截断除数残差恒等式、真素数 `1+1` 逐点充要判据与 $\kappa(2-\kappa)$ 临界不等式 | `0 / 0 / 0` |
 | 44 | [`ChenSubTenGRH`](../lean/ChenSubTenGRH/) | **35** | Wave 4 `S` | 二倍区间归纳余量与显式 GRH 陈氏定理 $\log N \ge 10{,}777$（$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
@@ -166,4 +167,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **65 个独立 Lake 包** | **19,842** | **Waves 1–19** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **66 个独立 Lake 包** | **19,887** | **Waves 1–19** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |

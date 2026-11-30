@@ -36,6 +36,7 @@
 | **零点对相关显式对数幂 1+1 例外集** $E_{\mathbb{P}}(Y)$（GRH + $\mathrm{DPC}_4(1)$） | Languasco–Perelli 定性 $O_\varepsilon(X^\varepsilon)$ 及无显式常数的对数幂陈述 | **$E_{\mathbb{P}}(2X)-E_{\mathbb{P}}(X) \le \frac{7143424}{9}(\log X)^9,\quad E_{\mathbb{P}}(Y) \le \frac{14286848}{9}(\log Y)^{10}$**（保留跨特征零点交叉项，修正文献天真对角近似） | [THEOREMS.md](tracks/wave5_1plus1_zero_correlations/THEOREMS.md) · [zero_correlation_lab.py](tracks/wave5_1plus1_zero_correlations/zero_correlation_lab.py) | [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/)（38 条声明） |
 | **全区间例外集上界** $E_{\mathbb{P}}(X)$（$\forall X \ge 4$，仅用 GRH） | 渐近 $O(\sqrt{X}\log^3 X)$；本项目的初版显式常数 $2{,}183{,}995$ | **$E_{\mathbb{P}}(X) \le 4.859\,\sqrt{X}(\log X)^3$**（缩小 **449,474 倍**，结合 $4\times 10^{18}$ 有限验证覆盖全体实数 $X\ge 4$） | [SHARPENED_H1.md](lean/ExceptionalSetGRH/SHARPENED_H1.md) · [optimize_h1.py](lean/ExceptionalSetGRH/optimize_h1.py) | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/)（19 条定理） |
 | **中心短区间例外集上界** $E(X; H)$（$|p_i - n| \le H$） | 仅渐近 $O(X^{3/2}(\log X)^3 / H)$，无显式常数 | **$E(X; H) \le \frac{243}{10}\,\frac{X^{3/2}(\log X)^3}{H}$**（$\forall X\ge 4\times 10^{18},\;\sqrt{X}\log^3 X \le H \le X/4$，块内平均约数尾项 $(7+10\log T)\tau(2n)/T$ 零损失吸收） | [SHORT_INTERVAL_GRH.md](lean/ShortIntervalGoldbach/SHORT_INTERVAL_GRH.md) · [optimize_short.py](lean/ShortIntervalGoldbach/optimize_short.py) | [`lean/ShortIntervalGoldbach`](lean/ShortIntervalGoldbach/)（30 条定理） |
+| **Laplace 平滑显式移线余项、受限短总和 $\log^2 X$ 例外集与二阶矩第三对数障碍** | Languasco–Perelli (1996, *Mathematika* 43) 式 (25) 单特征 $\log^2 X$ 常被误引至卷积系数，实则式 (26) 仍为 $\log^3 X$ 且无显式常数 | **完成 Laplace 核全显式移线余项、Farey 素数和统一逼近误差 $3X^{3/4}\log X$，并证明 $\forall X\ge 4,\;0<H\le X/\log X$ 不限加数短总和例外集 $E_{\mathrm{tot}}(X,H)\le\frac{431}{500}\frac{X^{3/2}\log^2 X}{H}$**（以及受限视界 $X\le 4\cdot 10^{18}(40/33)^{32}$ 全局界 $207.182\sqrt{X}\log^2 X$ 与窄居中界 $\frac{3}{5}X^{3/2}\log^2 X/H$）；同时证出本原特征低零点绝对和下界 $\ge\frac{\sqrt{X}}{32}(\log d-40)_+$、全圆周素数能量下界 $\ge X\log X/40$ 及标量四阶矩精确锐利反例 | [THEOREMS.md](tracks/wave19_1plus1_explicit_log2_grh/THEOREMS.md) · [explicit_log2_grh_lab.py](tracks/wave19_1plus1_explicit_log2_grh/explicit_log2_grh_lab.py) | [`lean/ExplicitLogSquaredGRH1Plus1`](lean/ExplicitLogSquaredGRH1Plus1/)（45 条声明） |
 | **显式 GRH 陈氏定理**（$N = p + P_2$）充分阈值 | Bordignon–Starichkova (2024)：$\log\log N \ge 14$（约 $5.22\times 10^5$ 位十进制数） | **$\log N \ge 10{,}777$**（即 **$\log\log N \ge 9.28517 < 10$**，约 $4{,}681$ 位十进制数；纯 Schoenfeld 界亦达 $\log N \ge 15{,}262$） | [THEOREMS.md](tracks/wave4_chen_sub10_push/THEOREMS.md) · [sub10_chen.py](tracks/wave4_chen_sub10_push/sub10_chen.py) | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/)（35 条定理） · [`lean/ChenBonferroniGRH`](lean/ChenBonferroniGRH/)（28 条定理） |
 | **Linnik–Goldbach 定理**（$N = p_1 + p_2 + \sum_{i=1}^r 2^{\nu_i}$） | GRH 下 $r=7$（Pintz–Ruzsa / Platt–Trudgian）；Li–Liu (2026) $r=5$ | **Lean 4 完整证明 $r=6$ 归约定理**；给出带符号联合小弧五幂判据比值 **$< 0.983669 < 1$**；**发现并修正 Platt–Trudgian (2014, p. 55) 常数误差**（原文 $C_2 R_0 = 1.2784421041$ 严格小于正项部分和，真实区间 $[1.27851366,\,1.27884126]$） | [THEOREMS.md](tracks/wave4_linnik_goldbach_push/THEOREMS.md) · [linnik_push.py](tracks/wave4_linnik_goldbach_push/linnik_push.py) | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/)（15 条定理） |
 
@@ -120,7 +121,7 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（65 包 · 19,842 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（66 包 · 19,887 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
@@ -183,6 +184,7 @@
 | [`lean/GuthMaynardShort1Plus1`](lean/GuthMaynardShort1Plus1/) | **63** | Ingham–Guth–Maynard $30/13$ 上确界证书、$17/30$ 中心短加数与 **$68/495$** 受限短区间无条件真素数 `1+1` 定理 | `0 / 0 / 0` |
 | [`lean/RoughChowlaGoldbach1Plus1`](lean/RoughChowlaGoldbach1Plus1/) | **59** | 粗数 Liouville 主恒等式 $4aa = 2(ar-rb) + rr + ss$、无条件 $2-\sqrt{3}$ 二次阈值证书与几乎全部目标均方定理 | `0 / 0 / 0` |
 | [`lean/BuchstabSwitching1Plus1`](lean/BuchstabSwitching1Plus1/) | **57** | 立方根粗数/半素数精确二分、双换筛恒等式、GEH 奇偶守恒与 $\mathcal{Q}_{2,2}$ / $(1-I)^2$ 两条 `1+1` 强哥德巴赫桥 | `0 / 0 / 0` |
+| [`lean/ExplicitLogSquaredGRH1Plus1`](lean/ExplicitLogSquaredGRH1Plus1/) | **45** | Laplace 加权卷积与有限 Bessel 归约、标量四阶矩锐利障碍见证、16 段几何视界有理预算（$207.182$）及短总和 $\frac{431}{500}X^{3/2}\log^2 X/H$ 真素数 `1+1` 传递定理 | `0 / 0 / 0` |
 | [`lean/ZeroCorrelation1Plus1`](lean/ZeroCorrelation1Plus1/) | **38** | 主次弧预算组合、素数幂剥离与显式对数十次幂 1+1 例外集上界（$\frac{14286848}{9}(\log Y)^{10}$） | `0 / 0 / 0` |
 | [`lean/TruncatedGoldston1Plus1`](lean/TruncatedGoldston1Plus1/) | **36** | 残差自卷积恒等式 $R = A_R + E_R$、高次素数幂权重上界、真素数 `1+1` 逐点充要判据与 $\kappa(2-\kappa)$ 临界上筛不等式 | `0 / 0 / 0` |
 | [`lean/ChenSubTenGRH`](lean/ChenSubTenGRH/) | **35** | 二倍区间归纳余量 `uniform_margin`、模数预算精确下限 `previous_level_fails`（$10776$ 失效）、`chen_theorem_sub_ten`（$\log N \ge 10{,}777$，$\log\log N \ge 9.28517$） | `0 / 0 / 0` |
@@ -191,7 +193,7 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 63 包）** | **14,678** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 66 包）** | **19,887** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
@@ -280,4 +282,5 @@ done
   - [`tracks/wave18_1plus1_effective_sub34/`](tracks/wave18_1plus1_effective_sub34/) — BGTZ 实际间隙排斥、七行 $M_0=92/25$ 陪集矩形与 MPR 外弧估计一举击穿 $3/4$ 及 $11/15$ 至无条件有效例外集 $Z^{51/70}$（$0.728571\dots$）与 $\theta>7/12$ 短区间定理
   - [`tracks/wave18_1plus1_sub320_powersaving_short/`](tracks/wave18_1plus1_sub320_powersaving_short/) — 双光滑双曲线格点等差数列剖分与低偏移曲率抵消（$y>3/5$）推进无条件有效短区间 1+1 幂次节省至 $37/265 < \theta \le 1$（突破 $3/20, 1/7, 7/50$）
   - [`tracks/wave19_1plus1_aquila_energy_liliu/`](tracks/wave19_1plus1_aquila_energy_liliu/) — 居中真素数对与偶 Li–Liu 谱收缩联合次平方根 GRH 例外集 $O_\beta(\sqrt{Y}e^{-(\log Y)^\beta})$、全模态精确 Schur 判据与四模数无穷维尾部核证书
+  - [`tracks/wave19_1plus1_explicit_log2_grh/`](tracks/wave19_1plus1_explicit_log2_grh/) — Laplace 核显式移线余项与 $3X^{3/4}\log X$ Farey 逼近、短总和 $\frac{431}{500}X^{3/2}\log^2 X/H$ 显式界及 GRH 二阶矩第三对数障碍审计
   - [`tracks/wave19_1plus1_subeighth_powersaving_short/`](tracks/wave19_1plus1_subeighth_powersaving_short/) — 移动二阶矩带符号非对角方差与占据窗三方差/三反射联合消去（$h>1/5$）推进无条件有效短区间 1+1 幂次节省至 $3/25 < \theta \le 1$（突破 $2/15, 3/23, 1/8 = 0.125$）
