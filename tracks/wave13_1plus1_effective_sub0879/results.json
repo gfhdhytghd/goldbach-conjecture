@@ -1,0 +1,190 @@
+{
+  "finite_checks": {
+    "exact_progression_counts": 8100,
+    "induced_gauss_norms": 604,
+    "maximum_modulus": 44,
+    "unit_character_gram_entries": 12782
+  },
+  "fixed_modulus": {
+    "damping": "31/4",
+    "large_first_margin_at_least": "1/500",
+    "large_first_rows": [
+      {
+        "lower_milli": 350,
+        "upper_milli": 400,
+        "upper_millionths": 842464
+      },
+      {
+        "lower_milli": 400,
+        "upper_milli": 440,
+        "upper_millionths": 996629
+      },
+      {
+        "lower_milli": 440,
+        "upper_milli": 460,
+        "upper_millionths": 978284
+      },
+      {
+        "lower_milli": 460,
+        "upper_milli": 480,
+        "upper_millionths": 968836
+      },
+      {
+        "lower_milli": 480,
+        "upper_milli": 500,
+        "upper_millionths": 960748
+      },
+      {
+        "lower_milli": 500,
+        "upper_milli": 520,
+        "upper_millionths": 988496
+      },
+      {
+        "lower_milli": 520,
+        "upper_milli": 540,
+        "upper_millionths": 856199
+      },
+      {
+        "lower_milli": 540,
+        "upper_milli": 560,
+        "upper_millionths": 895781
+      },
+      {
+        "lower_milli": 560,
+        "upper_milli": 580,
+        "upper_millionths": 891491
+      },
+      {
+        "lower_milli": 580,
+        "upper_milli": 600,
+        "upper_millionths": 887856
+      },
+      {
+        "lower_milli": 600,
+        "upper_milli": 620,
+        "upper_millionths": 827277
+      },
+      {
+        "lower_milli": 620,
+        "upper_milli": 640,
+        "upper_millionths": 824689
+      },
+      {
+        "lower_milli": 640,
+        "upper_milli": 660,
+        "upper_millionths": 887728
+      },
+      {
+        "lower_milli": 660,
+        "upper_milli": 680,
+        "upper_millionths": 812898
+      },
+      {
+        "lower_milli": 680,
+        "upper_milli": 700,
+        "upper_millionths": 811564
+      },
+      {
+        "lower_milli": 700,
+        "upper_milli": 720,
+        "upper_millionths": 874346
+      },
+      {
+        "lower_milli": 720,
+        "upper_milli": 740,
+        "upper_millionths": 873380
+      },
+      {
+        "lower_milli": 740,
+        "upper_milli": 760,
+        "upper_millionths": 872641
+      },
+      {
+        "lower_milli": 760,
+        "upper_milli": 780,
+        "upper_millionths": 849316
+      },
+      {
+        "lower_milli": 780,
+        "upper_milli": 800,
+        "upper_millionths": 820780
+      },
+      {
+        "lower_milli": 800,
+        "upper_milli": 820,
+        "upper_millionths": 795760
+      },
+      {
+        "lower_milli": 820,
+        "upper_milli": 860,
+        "upper_millionths": 773091
+      },
+      {
+        "lower_milli": 860,
+        "upper_milli": null,
+        "upper_millionths": 545119
+      }
+    ],
+    "small_first_margin_at_least": "lambda1/2",
+    "small_first_upper_factors": [
+      1666477,
+      203434
+    ]
+  },
+  "schedule": {
+    "B_large": "387/100",
+    "B_small": "387/100",
+    "analytic_budget": "3867/1000",
+    "budgets": {
+      "large_tiny": "23575/9212",
+      "linear_bulk": "73/20",
+      "linear_deep": "5/2",
+      "linear_page": "37/10",
+      "linear_repulsion": "567/160",
+      "regular_deep": "9/4",
+      "regular_huxley": "961/260",
+      "regular_jutila": "8871/2300",
+      "regular_repulsion": "3465/928",
+      "regular_transition_left": "3465/928",
+      "regular_transition_right": "800/207",
+      "tiny_linear": "8650/2303",
+      "tiny_regular": "112675/36848"
+    },
+    "close_saving": "50/387",
+    "conductor_boxes": 1000000000000,
+    "density_slack": "1/1000000000000",
+    "f": "1/2",
+    "global_exponent": "27/31",
+    "global_split_lower_exclusive": "387/775",
+    "height_slack": "1/1000000000000",
+    "linear_cross": "1/10",
+    "local_example": {
+      "d": "1/250",
+      "exponent": "373/500",
+      "g": "13/3096",
+      "theta": "3/4"
+    },
+    "local_threshold": "287/387",
+    "minimum_slope_clearance": "109/20700",
+    "polygon_b_costs": [
+      "267/400",
+      "24/25"
+    ],
+    "regular_cross": "4/45",
+    "regular_switch": "23/200",
+    "relative_power_increment": "1/1000000",
+    "saving_slack": "2/11997",
+    "smoothing_order": 16000000000001,
+    "tiny_bernstein": [
+      "43/98",
+      "2113/9800",
+      "0"
+    ],
+    "transition_bernstein": [
+      "5149/675000",
+      "164833/18000000",
+      "1407/10000000"
+    ],
+    "width": "100/387"
+  }
+}
