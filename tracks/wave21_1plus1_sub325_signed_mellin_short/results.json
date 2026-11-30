@@ -1,0 +1,850 @@
+{
+  "schema": 1,
+  "arithmetic": "exact fractions and integers",
+  "goldbach_target": "even n>=4 in (X,X+floor(X^theta)] with no pair of primes",
+  "analytic_schedule_infimum": "17/150",
+  "endpoint_included": false,
+  "analytic_inputs": [
+    "uniform 7/8 zero-free half-plane (external preprint, Thm 1.1)",
+    "Chen-Gupta-Li v2, Thm 1.2",
+    "AM4 short-window estimate"
+  ],
+  "absolute_gram_and_mellin_scalar_schedule_infimum": "3/25",
+  "signed_B_process_saving_for_arbitrary_modes": null,
+  "new_threshold_from_the_two_proposed_transforms_alone": null,
+  "locally_kernel_checked_unconditional_analytic_theorem": false,
+  "schedules": [
+    {
+      "theta": "17/150",
+      "a": "0",
+      "long": "17/30",
+      "block": "17/150",
+      "short_relative": "1/5",
+      "omega": "0",
+      "modulus": "0",
+      "saving": "0",
+      "strict": false
+    },
+    {
+      "theta": "23/200",
+      "a": "1/600",
+      "long": "341/600",
+      "block": "23/200",
+      "short_relative": "69/341",
+      "omega": "1/60000000",
+      "modulus": "1/600000000000000",
+      "saving": "1/9600000000000000",
+      "strict": true
+    },
+    {
+      "theta": "11/95",
+      "a": "7/2850",
+      "long": "811/1425",
+      "block": "11/95",
+      "short_relative": "165/811",
+      "omega": "7/285000000",
+      "modulus": "7/2850000000000000",
+      "saving": "7/45600000000000000",
+      "strict": true
+    },
+    {
+      "theta": "7/60",
+      "a": "1/300",
+      "long": "57/100",
+      "block": "7/60",
+      "short_relative": "35/171",
+      "omega": "1/30000000",
+      "modulus": "1/300000000000000",
+      "saving": "1/4800000000000000",
+      "strict": true
+    },
+    {
+      "theta": "2/17",
+      "a": "11/2550",
+      "long": "728/1275",
+      "block": "2/17",
+      "short_relative": "75/364",
+      "omega": "11/255000000",
+      "modulus": "11/2550000000000000",
+      "saving": "11/40800000000000000",
+      "strict": true
+    },
+    {
+      "theta": "59/500",
+      "a": "7/1500",
+      "long": "857/1500",
+      "block": "59/500",
+      "short_relative": "177/857",
+      "omega": "7/150000000",
+      "modulus": "7/1500000000000000",
+      "saving": "7/24000000000000000",
+      "strict": true
+    },
+    {
+      "theta": "29/250",
+      "a": "1/375",
+      "long": "427/750",
+      "block": "29/250",
+      "short_relative": "87/427",
+      "omega": "1/37500000",
+      "modulus": "1/375000000000000",
+      "saving": "1/6000000000000000",
+      "strict": true
+    },
+    {
+      "theta": "3/25",
+      "a": "1/150",
+      "long": "43/75",
+      "block": "3/25",
+      "short_relative": "9/43",
+      "omega": "1/15000000",
+      "modulus": "1/150000000000000",
+      "saving": "1/2400000000000000",
+      "strict": true
+    },
+    {
+      "theta": "1",
+      "a": "1/100",
+      "long": "173/300",
+      "block": "37/300",
+      "short_relative": "37/173",
+      "omega": "1/10000000",
+      "modulus": "1/100000000000000",
+      "saving": "1/1600000000000000",
+      "strict": true
+    }
+  ],
+  "density_vertices": [
+    {
+      "a": "0",
+      "u": "1/8",
+      "central": "0",
+      "central_total": "-1/15",
+      "central_short": "-17/240",
+      "annulus": "-193/19500",
+      "annulus_total": "-337/3000"
+    },
+    {
+      "a": "0",
+      "u": "1/2",
+      "central": "0",
+      "central_total": "-1/15",
+      "central_short": "-17/240",
+      "annulus": "-1661/39000",
+      "annulus_total": "-337/3000"
+    },
+    {
+      "a": "1/100",
+      "u": "1/8",
+      "central": "-1499747/520000000",
+      "central_total": "-574997/7500000",
+      "central_short": "-270311/3750000",
+      "annulus": "-3867999999991/312000000000000",
+      "annulus_total": "-3669999999997/30000000000000"
+    },
+    {
+      "a": "1/100",
+      "u": "1/2",
+      "central": "-1499903/130000000",
+      "central_total": "-574997/7500000",
+      "central_short": "-270311/3750000",
+      "annulus": "-4101999999991/78000000000000",
+      "annulus_total": "-3669999999997/30000000000000"
+    }
+  ],
+  "transform_cells": {
+    "flat_window": {
+      "vertices": [
+        {
+          "y": "7/12",
+          "k": "0",
+          "height": "5/12",
+          "width": "5/12",
+          "curvature": "0",
+          "flat": "-1/12",
+          "fixed_five": "-1/32",
+          "sweep_long_L1": "-1/32",
+          "sweep_long_L4_3": "1/48",
+          "sweep_long_L2": "7/96",
+          "b_one_floor": "1/30",
+          "b_two_floor": "1/20"
+        },
+        {
+          "y": "7/12",
+          "k": "5/12",
+          "height": "5/6",
+          "width": "5/12",
+          "curvature": "0",
+          "flat": "1/8",
+          "fixed_five": "11/48",
+          "sweep_long_L1": "11/48",
+          "sweep_long_L4_3": "1/3",
+          "sweep_long_L2": "7/16",
+          "b_one_floor": "9/20",
+          "b_two_floor": "53/60"
+        },
+        {
+          "y": "3/5",
+          "k": "0",
+          "height": "2/5",
+          "width": "2/5",
+          "curvature": "0",
+          "flat": "-1/10",
+          "fixed_five": "-1/20",
+          "sweep_long_L1": "-1/20",
+          "sweep_long_L4_3": "0",
+          "sweep_long_L2": "1/20",
+          "b_one_floor": "0",
+          "b_two_floor": "0"
+        },
+        {
+          "y": "3/5",
+          "k": "2/5",
+          "height": "4/5",
+          "width": "2/5",
+          "curvature": "0",
+          "flat": "1/10",
+          "fixed_five": "1/5",
+          "sweep_long_L1": "1/5",
+          "sweep_long_L4_3": "3/10",
+          "sweep_long_L2": "2/5",
+          "b_one_floor": "2/5",
+          "b_two_floor": "4/5"
+        }
+      ],
+      "extrema": {
+        "height": {
+          "minimum": "2/5",
+          "maximum": "5/6"
+        },
+        "width": {
+          "minimum": "2/5",
+          "maximum": "5/12"
+        },
+        "curvature": {
+          "minimum": "0",
+          "maximum": "0"
+        },
+        "flat": {
+          "minimum": "-1/10",
+          "maximum": "1/8"
+        },
+        "fixed_five": {
+          "minimum": "-1/20",
+          "maximum": "11/48"
+        },
+        "sweep_long_L1": {
+          "minimum": "-1/20",
+          "maximum": "11/48"
+        },
+        "sweep_long_L4_3": {
+          "minimum": "0",
+          "maximum": "1/3"
+        },
+        "sweep_long_L2": {
+          "minimum": "1/20",
+          "maximum": "7/16"
+        },
+        "b_one_floor": {
+          "minimum": "0",
+          "maximum": "9/20"
+        },
+        "b_two_floor": {
+          "minimum": "0",
+          "maximum": "53/60"
+        }
+      }
+    },
+    "curved_window": {
+      "vertices": [
+        {
+          "y": "7/12",
+          "k": "5/12",
+          "height": "5/6",
+          "width": "5/12",
+          "curvature": "0",
+          "flat": "1/8",
+          "fixed_five": "11/48",
+          "sweep_long_L1": "11/48",
+          "sweep_long_L4_3": "1/3",
+          "sweep_long_L2": "7/16",
+          "b_one_floor": "9/20",
+          "b_two_floor": "53/60"
+        },
+        {
+          "y": "7/12",
+          "k": "34/75",
+          "height": "87/100",
+          "width": "34/75",
+          "curvature": "11/300",
+          "flat": "43/300",
+          "fixed_five": "121/480",
+          "sweep_long_L1": "649/2400",
+          "sweep_long_L4_3": "91/240",
+          "sweep_long_L2": "1171/2400",
+          "b_one_floor": "73/150",
+          "b_two_floor": "287/300"
+        },
+        {
+          "y": "3/5",
+          "k": "2/5",
+          "height": "4/5",
+          "width": "2/5",
+          "curvature": "0",
+          "flat": "1/10",
+          "fixed_five": "1/5",
+          "sweep_long_L1": "1/5",
+          "sweep_long_L4_3": "3/10",
+          "sweep_long_L2": "2/5",
+          "b_one_floor": "2/5",
+          "b_two_floor": "4/5"
+        },
+        {
+          "y": "3/5",
+          "k": "34/75",
+          "height": "64/75",
+          "width": "34/75",
+          "curvature": "4/75",
+          "flat": "19/150",
+          "fixed_five": "7/30",
+          "sweep_long_L1": "13/50",
+          "sweep_long_L4_3": "11/30",
+          "sweep_long_L2": "71/150",
+          "b_one_floor": "34/75",
+          "b_two_floor": "68/75"
+        }
+      ],
+      "extrema": {
+        "height": {
+          "minimum": "4/5",
+          "maximum": "87/100"
+        },
+        "width": {
+          "minimum": "2/5",
+          "maximum": "34/75"
+        },
+        "curvature": {
+          "minimum": "0",
+          "maximum": "4/75"
+        },
+        "flat": {
+          "minimum": "1/10",
+          "maximum": "43/300"
+        },
+        "fixed_five": {
+          "minimum": "1/5",
+          "maximum": "121/480"
+        },
+        "sweep_long_L1": {
+          "minimum": "1/5",
+          "maximum": "649/2400"
+        },
+        "sweep_long_L4_3": {
+          "minimum": "3/10",
+          "maximum": "91/240"
+        },
+        "sweep_long_L2": {
+          "minimum": "2/5",
+          "maximum": "1171/2400"
+        },
+        "b_one_floor": {
+          "minimum": "2/5",
+          "maximum": "73/150"
+        },
+        "b_two_floor": {
+          "minimum": "4/5",
+          "maximum": "287/300"
+        }
+      }
+    },
+    "witness": {
+      "vertices": [
+        {
+          "y": "7/12",
+          "k": "1/4",
+          "height": "2/3",
+          "width": "5/12",
+          "curvature": "0",
+          "flat": "1/24",
+          "fixed_five": "1/8",
+          "sweep_long_L1": "1/8",
+          "sweep_long_L4_3": "5/24",
+          "sweep_long_L2": "7/24",
+          "b_one_floor": "17/60",
+          "b_two_floor": "11/20"
+        },
+        {
+          "y": "3/5",
+          "k": "1/4",
+          "height": "13/20",
+          "width": "2/5",
+          "curvature": "0",
+          "flat": "1/40",
+          "fixed_five": "17/160",
+          "sweep_long_L1": "17/160",
+          "sweep_long_L4_3": "3/16",
+          "sweep_long_L2": "43/160",
+          "b_one_floor": "1/4",
+          "b_two_floor": "1/2"
+        }
+      ],
+      "extrema": {
+        "height": {
+          "minimum": "13/20",
+          "maximum": "2/3"
+        },
+        "width": {
+          "minimum": "2/5",
+          "maximum": "5/12"
+        },
+        "curvature": {
+          "minimum": "0",
+          "maximum": "0"
+        },
+        "flat": {
+          "minimum": "1/40",
+          "maximum": "1/24"
+        },
+        "fixed_five": {
+          "minimum": "17/160",
+          "maximum": "1/8"
+        },
+        "sweep_long_L1": {
+          "minimum": "17/160",
+          "maximum": "1/8"
+        },
+        "sweep_long_L4_3": {
+          "minimum": "3/16",
+          "maximum": "5/24"
+        },
+        "sweep_long_L2": {
+          "minimum": "43/160",
+          "maximum": "7/24"
+        },
+        "b_one_floor": {
+          "minimum": "1/4",
+          "maximum": "17/60"
+        },
+        "b_two_floor": {
+          "minimum": "1/2",
+          "maximum": "11/20"
+        }
+      }
+    }
+  },
+  "mixed_witnesses": [
+    {
+      "y": "7/12",
+      "smooth": [
+        "3/10",
+        "3/10",
+        "3/10"
+      ],
+      "mobius": "1/10",
+      "distinct_subset_sums": [
+        "0",
+        "1/10",
+        "3/10",
+        "2/5",
+        "3/5",
+        "7/10",
+        "9/10",
+        "1"
+      ],
+      "two_smooth_frozen": "2/5",
+      "two_smooth_limit": "3/8"
+    },
+    {
+      "y": "7/12",
+      "smooth": [
+        "59/150",
+        "59/300",
+        "59/300",
+        "59/300"
+      ],
+      "mobius": "1/60",
+      "distinct_subset_sums": [
+        "0",
+        "1/60",
+        "59/300",
+        "16/75",
+        "59/150",
+        "41/100",
+        "59/100",
+        "91/150",
+        "59/75",
+        "241/300",
+        "59/60",
+        "1"
+      ],
+      "two_smooth_frozen": "41/100",
+      "two_smooth_limit": "3/8"
+    },
+    {
+      "y": "7/12",
+      "smooth": [
+        "59/300",
+        "59/300",
+        "59/300",
+        "59/300",
+        "59/300"
+      ],
+      "mobius": "1/60",
+      "distinct_subset_sums": [
+        "0",
+        "1/60",
+        "59/300",
+        "16/75",
+        "59/150",
+        "41/100",
+        "59/100",
+        "91/150",
+        "59/75",
+        "241/300",
+        "59/60",
+        "1"
+      ],
+      "two_smooth_frozen": "91/150",
+      "two_smooth_limit": "3/8"
+    },
+    {
+      "y": "59/100",
+      "smooth": [
+        "3/10",
+        "3/10",
+        "3/10"
+      ],
+      "mobius": "1/10",
+      "distinct_subset_sums": [
+        "0",
+        "1/10",
+        "3/10",
+        "2/5",
+        "3/5",
+        "7/10",
+        "9/10",
+        "1"
+      ],
+      "two_smooth_frozen": "2/5",
+      "two_smooth_limit": "77/200"
+    },
+    {
+      "y": "59/100",
+      "smooth": [
+        "99/250",
+        "99/500",
+        "99/500",
+        "99/500"
+      ],
+      "mobius": "1/100",
+      "distinct_subset_sums": [
+        "0",
+        "1/100",
+        "99/500",
+        "26/125",
+        "99/250",
+        "203/500",
+        "297/500",
+        "151/250",
+        "99/125",
+        "401/500",
+        "99/100",
+        "1"
+      ],
+      "two_smooth_frozen": "203/500",
+      "two_smooth_limit": "77/200"
+    },
+    {
+      "y": "59/100",
+      "smooth": [
+        "99/500",
+        "99/500",
+        "99/500",
+        "99/500",
+        "99/500"
+      ],
+      "mobius": "1/100",
+      "distinct_subset_sums": [
+        "0",
+        "1/100",
+        "99/500",
+        "26/125",
+        "99/250",
+        "203/500",
+        "297/500",
+        "151/250",
+        "99/125",
+        "401/500",
+        "99/100",
+        "1"
+      ],
+      "two_smooth_frozen": "151/250",
+      "two_smooth_limit": "77/200"
+    },
+    {
+      "y": "599/1000",
+      "smooth": [
+        "3/10",
+        "3/10",
+        "3/10"
+      ],
+      "mobius": "1/10",
+      "distinct_subset_sums": [
+        "0",
+        "1/10",
+        "3/10",
+        "2/5",
+        "3/5",
+        "7/10",
+        "9/10",
+        "1"
+      ],
+      "two_smooth_frozen": "2/5",
+      "two_smooth_limit": "797/2000"
+    },
+    {
+      "y": "599/1000",
+      "smooth": [
+        "999/2500",
+        "999/5000",
+        "999/5000",
+        "999/5000"
+      ],
+      "mobius": "1/1000",
+      "distinct_subset_sums": [
+        "0",
+        "1/1000",
+        "999/5000",
+        "251/1250",
+        "999/2500",
+        "2003/5000",
+        "2997/5000",
+        "1501/2500",
+        "999/1250",
+        "4001/5000",
+        "999/1000",
+        "1"
+      ],
+      "two_smooth_frozen": "2003/5000",
+      "two_smooth_limit": "797/2000"
+    },
+    {
+      "y": "599/1000",
+      "smooth": [
+        "999/5000",
+        "999/5000",
+        "999/5000",
+        "999/5000",
+        "999/5000"
+      ],
+      "mobius": "1/1000",
+      "distinct_subset_sums": [
+        "0",
+        "1/1000",
+        "999/5000",
+        "251/1250",
+        "999/2500",
+        "2003/5000",
+        "2997/5000",
+        "1501/2500",
+        "999/1250",
+        "4001/5000",
+        "999/1000",
+        "1"
+      ],
+      "two_smooth_frozen": "1501/2500",
+      "two_smooth_limit": "797/2000"
+    }
+  ],
+  "common_dual_sample": {
+    "X": 1152921504606846976,
+    "Y": 34359738368,
+    "G_cycles": 32768,
+    "factors": [
+      [
+        4096,
+        4096
+      ],
+      [
+        4095,
+        4097
+      ]
+    ],
+    "h": [
+      536870913,
+      536870881
+    ],
+    "slope": [
+      "536870913/16777216",
+      "536870881/16777215"
+    ],
+    "determinant": 1,
+    "common_bin": 281474977234944,
+    "x_station": [
+      "268435456/536870913",
+      "268435440/536870881"
+    ],
+    "dual_frequency": "536870905",
+    "stationary_bracket": [
+      4096,
+      4097
+    ],
+    "derivative_residuals": {
+      "1": [
+        [
+          "0",
+          "-4398583357433/16785409"
+        ],
+        [
+          "1/16777215",
+          "-73795978683058511879/281612415655935"
+        ]
+      ],
+      "2": [
+        [
+          "0",
+          "-27028195286921209/68769820673"
+        ],
+        [
+          "1/16777215",
+          "-453457843390595091976199/1153766066942365695"
+        ]
+      ]
+    },
+    "dual_phase_difference_upper_cycles": "2199023292416/9007198734647295"
+  },
+  "simplex_grids": [
+    {
+      "denominator": 24,
+      "beta": "7/12",
+      "counts": {
+        "bilinear": 1279,
+        "direct": 97,
+        "residual_3": 4
+      },
+      "total": 1380
+    },
+    {
+      "denominator": 24,
+      "beta": "59/100",
+      "counts": {
+        "bilinear": 1279,
+        "direct": 97,
+        "residual_3": 4
+      },
+      "total": 1380
+    },
+    {
+      "denominator": 24,
+      "beta": "599/1000",
+      "counts": {
+        "bilinear": 1279,
+        "direct": 97,
+        "residual_3": 4
+      },
+      "total": 1380
+    },
+    {
+      "denominator": 30,
+      "beta": "7/12",
+      "counts": {
+        "bilinear": 4110,
+        "direct": 271,
+        "residual_3": 18,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 4401
+    },
+    {
+      "denominator": 30,
+      "beta": "59/100",
+      "counts": {
+        "bilinear": 4110,
+        "direct": 271,
+        "residual_3": 18,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 4401
+    },
+    {
+      "denominator": 30,
+      "beta": "599/1000",
+      "counts": {
+        "bilinear": 4110,
+        "direct": 271,
+        "residual_3": 18,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 4401
+    },
+    {
+      "denominator": 36,
+      "beta": "7/12",
+      "counts": {
+        "bilinear": 11865,
+        "direct": 501,
+        "residual_3": 18
+      },
+      "total": 12384
+    },
+    {
+      "denominator": 36,
+      "beta": "59/100",
+      "counts": {
+        "bilinear": 11865,
+        "direct": 501,
+        "residual_3": 18
+      },
+      "total": 12384
+    },
+    {
+      "denominator": 36,
+      "beta": "599/1000",
+      "counts": {
+        "bilinear": 11865,
+        "direct": 501,
+        "residual_3": 18
+      },
+      "total": 12384
+    },
+    {
+      "denominator": 40,
+      "beta": "7/12",
+      "counts": {
+        "bilinear": 22407,
+        "direct": 889,
+        "residual_3": 36,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 23334
+    },
+    {
+      "denominator": 40,
+      "beta": "59/100",
+      "counts": {
+        "bilinear": 22407,
+        "direct": 889,
+        "residual_3": 36,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 23334
+    },
+    {
+      "denominator": 40,
+      "beta": "599/1000",
+      "counts": {
+        "bilinear": 22407,
+        "direct": 889,
+        "residual_3": 36,
+        "residual_4": 1,
+        "residual_5": 1
+      },
+      "total": 23334
+    }
+  ]
+}
