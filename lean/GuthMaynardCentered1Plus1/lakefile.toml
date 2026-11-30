@@ -1,0 +1,7 @@
+name = "GuthMaynardCentered1Plus1"
+version = "0.1.0"
+leanOptions = { warningAsError = true }
+defaultTargets = ["GuthMaynardCentered1Plus1"]
+
+[[lean_lib]]
+name = "GuthMaynardCentered1Plus1"
