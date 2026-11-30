@@ -62,6 +62,7 @@
    - 在 [Track AC3](tracks/wave9_1plus1_character_quotient_exceptional/THEOREMS.md) 与 [`lean/CharacterQuotientExceptional1Plus1`](lean/CharacterQuotientExceptional1Plus1/)（113 条声明 / 378 条内核审计定理）中结合 Pintz 显式公式导子分组、Maynard 单模数有效零点和界与 Jutila 有效零点排斥估计，将**无条件且有效可计算**的真素数 `1+1` 例外集上界一举推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{16/17 + \varepsilon}$（具体固定有效指数 $0.942$）**；同时逐引理审计证明 Li (2000) 的 $0.914$ 证明在内部引理 2 与式 (5.14) 已依赖无效 Siegel 零点间隙而无法仅在末步替换，并给出全周期角色商 Gram 正交恒等式（对角元 $q\varphi(q)$、非对角元 $0$）及模 $3$ 带权窗口 $O(X)$ 交叉项反例；
    - 在 [Track AE1](tracks/wave11_1plus1_effective_sub092/THEOREMS.md) 与 [`lean/ConductorWeightedEffective1Plus1`](lean/ConductorWeightedEffective1Plus1/)（76 条声明 / 277 条内核审计定理）中同时开发奇异级数导子比 $[r,d]/(r,d)$ 的双重增益（以 $d/(r,d)$ 压制大导子零点密度计数、以 $r/(r,d)$ 抵消提升至公模数的 Jutila 排斥损耗，并结合正则交叉项 $W^2$ 平方收益），将**无条件且有效可计算**的真素数 `1+1` 例外集上界进一步推进至 **$E_{\mathbb{P}}(X) \ll_{\varepsilon,\mathrm{eff}} X^{12/13 + \varepsilon}$（具体固定有效指数 $231/250 = 0.924$）**；
    - 在 [Track AE2](tracks/wave11_1plus1_powersaving_short/THEOREMS.md) 与 [`lean/PowerSavingShort1Plus1`](lean/PowerSavingShort1Plus1/)（68 条声明 / 282 条内核审计声明）中**严格证出窄弧原始素数和幂次节省与准黎曼猜想的逆向等价障碍**（利用 Thorner–Zaman 零点探测器证明：在窄多项式模弧 $\|\beta-a/q\|\le P/(qY)$ 外对原始短素数和建立一致幂次节省将直接推出 $\zeta(s)$ 存在固定宽度无零带 $\operatorname{Re}s > 1-\eta'$）；同时由 Chen–Gupta–Li 混合 $30/13$ 零点密度界证明 $\theta=19/100<1/5$ 处紧带多项式导子零点和达 $O(X^{-1/12000})$，并通过显式算术级数局部化覆盖给出**无条件有效短区间幂次节省 $E(X, X^\theta) \ll_{\theta,\mathrm{eff}} X^{\theta - (\theta-5/6)/16}$**（$\theta=9/10$ 时达 $O_{\mathrm{eff}}(X^{43/48})$）及异常导子块上界 $24HX^{-a}+1$；
+   - 在 [Track AF3](tracks/wave12_1plus1_widearc_powersaving_short/THEOREMS.md) 与 [`lean/WideArcPowerSaving1Plus1`](lean/WideArcPowerSaving1Plus1/)（110 条声明 / 471 条内核审计声明）中采用宽频小分母主弧 $\|\alpha-a/q\|\le 1/(qQ_0)$ 彻底绕开 `AE2` 零点探测器障碍，建立三档**显式可计算的无条件有效短区间 `1+1` 幂次节省率**，将 `AE2` 的 $5/6$ 门槛一路压降至 **$\theta > 1/3$**（$\theta>4/5$ 由 `AE1` 精确局部化达 $\min\{2(5\theta-4)/25,(4\theta-3)/13\}$；$\theta>1/2$ 由纯初等 Vaughan 短窗估计达 $\min\{(\theta-1/2)/2,1/48000\}$；$\theta>1/3$ 结合外环带符号傅里叶二阶导数抵消与 Mikawa 局部均方估计达 $\min\{(\theta-1/3)/2,1/96000\}$），并合流 Pintz 定理给出带线性排斥因子 $(1-\beta_1)\log(QT)$ 的有效零点密度指数 **$189/88+\varepsilon$**；
    - 在 [Track AB3](tracks/wave8_1plus1_guth_maynard_short/THEOREMS.md) 与 [`lean/GuthMaynardShort1Plus1`](lean/GuthMaynardShort1Plus1/)（63 条声明 / 350 条内核审计定理）中将 Guth–Maynard (2024) $30/13$ 零点密度界推广至多对数导子特征族 $q \le (\log X)^B$：**无条件**将受限加数短区间 `1+1` 渐近公式门槛从 Perelli–Pintz 的 $7/36$ 先压降至 **$17/90$**，再结合 Matomäki–Radziwiłł–Tao 局部次弧估计一举压降至 **$\theta > 68/495 = 0.13737\dots$**（中心短加数主弧门槛达 $17/30$，配合 2026 次弧界无条件覆盖 $\theta > 3/5$）；
    - 在 [Track AC4](tracks/wave9_1plus1_asymmetric_harman_short/THEOREMS.md) 与 [`lean/AsymmetricHarmanShort1Plus1`](lean/AsymmetricHarmanShort1Plus1/)（82 条声明 / 318 条内核审计定理）中通过单侧负筛权与非负真素数权的非对称 Bessel–Parseval 耦合（严格避免对称 $(\rho^-*\rho^-)$ 在 $N=770,[380,388]$ 处将两合数误计为正的反例），结合 Alweiss–Luo 定理 2.3 与 MRT 命题 3.4 **无条件**将受限二进加数短区间真素数 `1+1` 存在门槛从 $68/495$ 进一步推进至 **$\theta > 7/55 = 0.12727\dots$**（无加数位置限制时 Grimmelt 已达 $7/120$）；同时将中心短加数覆盖至 $\theta \ge 4/7$，并在 Lean 内核中证出 Baker–Harman 原始三因子分解在一切 $1/2 \le t < 4/7$（如 $71/125 > 17/30$）处的六子积越界障碍；
    - 在 [Track AD4](tracks/wave10_1plus1_centered_buchstab_17over30/THEOREMS.md) 与 [`lean/BuchstabCenteredShort1Plus1`](lean/BuchstabCenteredShort1Plus1/)（**380 条声明 / 872 条内核审计定理**）中构造**同时满足远小弧与小分母窄中间弧段估计的单一统一四步 Buchstab 下筛权**（含 8,113 个树节点、9,834 个联合弧见证与有理密度正性下界证书 $\ge \frac{1622969911}{125000000000} > \frac{1}{80}$、门槛低至 $11333/20000 < 17/30$），结合 Guth–Maynard 主弧渐近式**无条件突破 Baker–Harman (1998) 保持 28 年的 $\theta \ge 4/7 = 0.5714\dots$ 中心短加数 `1+1` 纪录，推进至全部 $\theta > 17/30 = 0.5666\dots$**（$|p-N/2|,\,|q-N/2|\le \lfloor X^\theta\rfloor$）；
@@ -80,7 +81,7 @@
 
 ---
 
-## Verified Lean 4.36.0 Packages / 已验证形式化包索引（39 包 · 5,874 Source Declarations）
+## Verified Lean 4.36.0 Packages / 已验证形式化包索引（40 包 · 5,984 Source Declarations）
 
 每个包均为独立 Lake 工程（`leanprover/lean4:v4.36.0`）：
 
@@ -103,6 +104,7 @@
 | [`lean/CharacterQuotientExceptional1Plus1`](lean/CharacterQuotientExceptional1Plus1/) | **113** | 全周期角色商正交定理 `gauss_orthogonality`、本原乘积导子判据、双误差转移与无条件有效例外集证书 $E_{\mathbb{P}}(Y)\ll_{\mathrm{eff}} Y^{0.942}$（渐近 $16/17+\varepsilon$） | `0 / 0 / 0` |
 | [`lean/TwoZoneZeroDensity1Plus1`](lean/TwoZoneZeroDensity1Plus1/) | **113** | 导子相关三区零点密度预算、`joint_box_certificate`（最小整数 $5275$）与无条件有效上界 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{10550/10551}$ | `0 / 0 / 0` |
 | [`lean/VectorSieveShort1Plus1`](lean/VectorSieveShort1Plus1/) | **111** | 四权向量筛恒等式与 $N=770$ 反例核证明、双项局部 Bessel–Parseval 界、高阶矩单素数关联倾斜界及 $\theta>7/120$（及 $13/225$）二进重数真素数 `1+1` 定理 | `0 / 0 / 0` |
+| [`lean/WideArcPowerSaving1Plus1`](lean/WideArcPowerSaving1Plus1/) | **110** | 宽弧 Farey 不交与分母二分、有限滑窗 Parseval 不等式、线性排斥因子比较及 $\theta>1/3,1/2,4/5$ 三档显式有效短区间 `1+1` 幂次节省定理 | `0 / 0 / 0` |
 | [`lean/RigidityAndVariational`](lean/RigidityAndVariational/) | **104** | Selberg 对称唯一性、91 维有理 $LDL^{\mathsf T}$ 变分上界证书、Type-II Schur 补判据、Rademacher 对偶湮灭 | `0 / 0 / 0` |
 | [`lean/MontgomeryVaughan1Plus1`](lean/MontgomeryVaughan1Plus1/) | **86** | 导子 $\mid 24$ 实特征正值证书、奇异级数 $2/3$ 均匀余量、有效三分支二分与无条件幂次节省 $E_{\mathbb{P}}(X)\ll_{\mathrm{eff}} X^{45347/45348}$ | `0 / 0 / 0` |
 | [`lean/UnitBoundedRigidity`](lean/UnitBoundedRigidity/) | **84** | Selberg $\Lambda^2$ 二次型精确极小值 $1/G$ 与 $|\lambda_d^*|\le 1$、双筛条件概率、定理 G1c `optimal_sieve_goldbach_preservation` | `0 / 0 / 0` |
@@ -125,14 +127,14 @@
 | [`lean/ExceptionalSetGRH`](lean/ExceptionalSetGRH/) | **19** | 有限例外集 Bessel 归约、任意实数几何步比求和、`goldbach_exceptional_set_explicit`（$4.859\sqrt{X}\log^3 X$） | `0 / 0 / 0` |
 | [`lean/HarmanSieveLP`](lean/HarmanSieveLP/) | **16** | 有限线性规划弱对偶、任意 $L$ 双向联合奇偶见证 `Parity.bidirectional`、陈氏常数证书 `Chen.chen_lower`（$0.7357783$） | `0 / 0 / 0` |
 | [`lean/LinnikGoldbach`](lean/LinnikGoldbach/) | **15** | 对合 Cauchy 二阶矩正性、`eight`/`seven`/`six_certificate`、`linnik_goldbach_six_powers` | `0 / 0 / 0` |
-| **合计（已归档 39 包）** | **5,874** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
+| **合计（已归档 40 包）** | **5,984** | 全部仅依赖 `[propext, Classical.choice, Quot.sound]` | **`0 / 0 / 0`** |
 
 ### One-Command Verification / 一键编译与独立内核复核
 
 安装 [`elan`](https://github.com/leanprover/elan) 后（自动读取各包 `lean-toolchain` 中的 `leanprover/lean4:v4.36.0`），可在仓库根目录执行：
 
 ```bash
-for pkg in DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
+for pkg in DeepBuchstabMinorant1Plus1 BuchstabCenteredShort1Plus1 CenteredTailCancellation1Plus1 TopEdgeAdditiveDuality1Plus1 GrandKuznetsovGoldbach1Plus1 KuznetsovKloosterman1Plus1 MaassRidgeExtension1Plus1 LowFreqKuznetsovRH1Plus1 GaussKloostermanDuality BilinearParityBreak1Plus1 RamanujanFourier1Plus1 ShortGap1Plus1RH GoldenRoughChowla1Plus1 SpectralDispersion1Plus1 CharacterQuotientExceptional1Plus1 TwoZoneZeroDensity1Plus1 VectorSieveShort1Plus1 WideArcPowerSaving1Plus1 RigidityAndVariational MontgomeryVaughan1Plus1 UnitBoundedRigidity AsymmetricHarmanShort1Plus1 UniversalSiegelWindow1Plus1 SiegelZeroGoldbach1Plus1 MixedTermFordGRH ConductorWeightedEffective1Plus1 KroneckerAntipodal1Plus1 TransferenceThreshold1Plus1 PowerSavingShort1Plus1 GuthMaynardShort1Plus1 RoughChowlaGoldbach1Plus1 BuchstabSwitching1Plus1 ZeroCorrelation1Plus1 TruncatedGoldston1Plus1 ChenSubTenGRH ShortIntervalGoldbach ChenBonferroniGRH ExceptionalSetGRH HarmanSieveLP LinnikGoldbach; do
   echo "=== Verifying $pkg ==="
   (cd "lean/$pkg" && lake build && lake env leanchecker --fresh "$pkg")
 done
@@ -189,3 +191,4 @@ done
   - [`tracks/wave11_1plus1_centered_minorant_frontier/`](tracks/wave11_1plus1_centered_minorant_frontier/) — Jutila 四阶矩驱动突破 $9/16$ 统一共弧 Buchstab 下筛权（$s_0=337/600$，28,567 叶）与不等宽窗口投影二分
   - [`tracks/wave12_1plus1_vector_sieve_short/`](tracks/wave12_1plus1_vector_sieve_short/) — 四权向量筛与 $W$-trick 高阶矩级数传递推进无条件短区间 1+1 至 $\theta > 7/120$（及 $13/225$）并给出 $\gg Y/\log^2 X$ 重数
   - [`tracks/wave12_1plus1_grand_kuznetsov_reduction/`](tracks/wave12_1plus1_grand_kuznetsov_reduction/) — 战线 I 小/临界模数极点拼接闭合、十二项账本联合优化（$29/1280$）与单一高速驻相脊 1+1 强哥德巴赫归约
+  - [`tracks/wave12_1plus1_widearc_powersaving_short/`](tracks/wave12_1plus1_widearc_powersaving_short/) — 宽频主弧与外环带符号抵消推进无条件有效短区间 1+1 幂次节省至 $\theta > 1/3$ 及 $189/88$ 有效线性排斥零点密度界
