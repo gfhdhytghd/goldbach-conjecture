@@ -1,0 +1,6 @@
+name = "SubOneFortiethShort1Plus1"
+version = "1.0.0"
+defaultTargets = ["SubOneFortiethShort1Plus1"]
+
+[[lean_lib]]
+name = "SubOneFortiethShort1Plus1"

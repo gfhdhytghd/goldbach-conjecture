@@ -1,0 +1,23 @@
+import Sub5535TypeI2Centered1Plus1
+#print axioms AN3.hereditary_obstruction
+#print axioms AN3.equal_thirds_boundary
+#print axioms AN3.Levels.deficit
+#print axioms AN3.Levels.asymmetric_rescue
+#print axioms AN3.Levels.mixed_boundary
+#print axioms AN3Sieve.two_role_buchstab
+#print axioms AN3Sieve.Grid.Certificate.cert_ok
+#print axioms AN3Sieve.Grid.Certificate.root_less
+#print axioms AN3Sieve.Grid.Certificate.fullReplay_sound
+#print axioms AN3Sieve.weight_le_prime
+#print axioms AN3Transfer.centered_from_certificate
+#print axioms AN3Transfer.centered_power_windows
+#print axioms AN3.Levels.jutila_boundary
+#print axioms AN3Sieve.Frontier.cert_ok
+#print axioms AN3Sieve.Frontier.root_less
+#print axioms AN3Sieve.FrontierMinorant.weight_le_prime
+#print axioms AN3FrontierTransfer.centered_power_windows
+#print axioms AN3Sieve.Grid.Certificate.repriced_root
+#print axioms AN3Sieve.Grid.Certificate.sample_tile_price
+#print axioms AN3Sieve.Frontier.repriced_root
+#print axioms AN3Sieve.Frontier.sample_tile_price
+#print axioms AN3Sieve.Frontier.cutoff_edge

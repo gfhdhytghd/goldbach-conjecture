@@ -1,0 +1,466 @@
+{
+  "bands": {
+    "long_at_13_over_25": {
+      "lemma16_excess": "1/75",
+      "lemma17_excess": "0",
+      "repaired_strict_upper": "8/25"
+    },
+    "short": [
+      {
+        "cutoff": "20/209",
+        "s": "1/22",
+        "type_I": "23/44",
+        "watt_amplifier": "21/176"
+      },
+      {
+        "cutoff": "178/1843",
+        "s": "9/194",
+        "type_I": "203/388",
+        "watt_amplifier": "185/1552"
+      },
+      {
+        "cutoff": "79/817",
+        "s": "2/43",
+        "type_I": "45/86",
+        "watt_amplifier": "41/344"
+      }
+    ]
+  },
+  "finite_buchstab_cases": 9499,
+  "finite_prime_moment": {
+    "B": 22,
+    "D": 1,
+    "H": 32,
+    "U": 512,
+    "Y": 96,
+    "counts": [
+      0,
+      3,
+      0,
+      9,
+      0,
+      5,
+      0,
+      5,
+      0,
+      8,
+      0,
+      4,
+      0,
+      5,
+      0,
+      10,
+      0,
+      6,
+      0,
+      6,
+      0,
+      7,
+      0,
+      6,
+      0,
+      5,
+      0,
+      12,
+      0,
+      3,
+      0,
+      3
+    ],
+    "first": 97,
+    "rich": 16,
+    "second": 689
+  },
+  "finite_prime_shift": {
+    "H": 4,
+    "T": 32,
+    "U": 16384,
+    "Y": 256,
+    "marked": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "marked_prime_counts": [
+      19,
+      14
+    ],
+    "minima_in_128": [
+      8,
+      3
+    ],
+    "original": [
+      0,
+      11,
+      0,
+      5
+    ]
+  },
+  "finite_signed_tile": {
+    "H": 32,
+    "X": 4096,
+    "Y": 192,
+    "exceptions": [
+      243,
+      245,
+      273
+    ],
+    "full_mass": 130,
+    "long_cutoffs": [
+      6,
+      65
+    ],
+    "long_sum": 6,
+    "retained_hits": 18,
+    "row_floor": 1,
+    "shift_floor": 3,
+    "short_cutoffs": [
+      3,
+      20
+    ],
+    "short_sums": [
+      [
+        3821,
+        2
+      ],
+      [
+        3823,
+        0
+      ],
+      [
+        3833,
+        1
+      ],
+      [
+        3847,
+        2
+      ],
+      [
+        3851,
+        0
+      ],
+      [
+        3853,
+        -2
+      ]
+    ]
+  },
+  "finite_unrestricted_shift": {
+    "H": 4,
+    "M": 256,
+    "T": 32,
+    "U": 16384,
+    "original_unordered_pairs": [
+      0,
+      285,
+      0,
+      148
+    ],
+    "primes": 1900,
+    "retained": 904,
+    "retained_unordered_pairs": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "large_values": {
+    "long": {
+      "balanced_budget": {
+        "first_diagonal_degree": 2,
+        "low_degrees": [
+          {
+            "degree": 1,
+            "time_terms_lower": [
+              "937/3000",
+              "467/1500",
+              "174/625"
+            ]
+          }
+        ],
+        "target": "1/4"
+      },
+      "cap": "199/200",
+      "height": "481/1000",
+      "maximum": "24807/25000",
+      "raw_box": [
+        [
+          "1999/5000",
+          "2001/5000"
+        ],
+        [
+          "1499/5000",
+          "1501/5000"
+        ],
+        [
+          "2249/5000",
+          "2251/5000"
+        ]
+      ]
+    },
+    "short": {
+      "balanced_budget": {
+        "first_diagonal_degree": 3,
+        "low_degrees": [
+          {
+            "degree": 1,
+            "time_terms_lower": [
+              "101371/129000",
+              "50621/64500",
+              "20207/26875"
+            ]
+          },
+          {
+            "degree": 2,
+            "time_terms_lower": [
+              "39871/64500",
+              "19871/32250",
+              "14789/26875"
+            ]
+          }
+        ],
+        "target": "1/2"
+      },
+      "cap": "199/100",
+      "height": "21/22",
+      "maximum": "109051/55000",
+      "raw_box": [
+        [
+          "1499/2000",
+          "1501/2000"
+        ],
+        [
+          "281/500",
+          "563/1000"
+        ],
+        [
+          "349/2000",
+          "351/2000"
+        ]
+      ]
+    }
+  },
+  "leaf_boxes": {
+    "balanced": {
+      "free": [
+        [
+          "16681/50000",
+          "16683/50000"
+        ],
+        [
+          "6657/20000",
+          "3329/10000"
+        ]
+      ],
+      "lower_mass": "100000/1852349141571",
+      "residual": [
+        "1042/3125",
+        "33353/100000"
+      ],
+      "volume": "1/500000000"
+    },
+    "common_inner": {
+      "free": [
+        [
+          "509/2000",
+          "511/2000"
+        ],
+        [
+          "459/2000",
+          "461/2000"
+        ],
+        [
+          "77/400",
+          "387/2000"
+        ],
+        [
+          "321/2000",
+          "323/2000"
+        ],
+        [
+          "59/2000",
+          "61/2000"
+        ]
+      ],
+      "lower_mass": "64000/479596946369877",
+      "residual": [
+        "257/2000",
+        "267/2000"
+      ],
+      "volume": "1/1000000000000000"
+    },
+    "short_outer": {
+      "free": [
+        [
+          "239/500",
+          "479/1000"
+        ],
+        [
+          "201/1000",
+          "101/500"
+        ]
+      ],
+      "lower_mass": "500/15529659",
+      "residual": [
+        "319/1000",
+        "321/1000"
+      ],
+      "volume": "1/1000000"
+    }
+  },
+  "positive_comparison_mean": {
+    "cells": 383,
+    "denominator": 10000000,
+    "exact_envelope": "136539193673766370361657665870660036390282998894588719/148735272447180887938763777420480169772073029502400000",
+    "mesh": 120,
+    "retained_lower": "819777/10000000",
+    "rows": [
+      {
+        "cells": 37,
+        "j": 24,
+        "units": 1223075
+      },
+      {
+        "cells": 36,
+        "j": 25,
+        "units": 1063634
+      },
+      {
+        "cells": 35,
+        "j": 26,
+        "units": 937382
+      },
+      {
+        "cells": 34,
+        "j": 27,
+        "units": 838788
+      },
+      {
+        "cells": 33,
+        "j": 28,
+        "units": 763485
+      },
+      {
+        "cells": 32,
+        "j": 29,
+        "units": 707999
+      },
+      {
+        "cells": 31,
+        "j": 30,
+        "units": 669567
+      },
+      {
+        "cells": 28,
+        "j": 31,
+        "units": 594263
+      },
+      {
+        "cells": 25,
+        "j": 32,
+        "units": 522399
+      },
+      {
+        "cells": 22,
+        "j": 33,
+        "units": 453484
+      },
+      {
+        "cells": 19,
+        "j": 34,
+        "units": 387071
+      },
+      {
+        "cells": 16,
+        "j": 35,
+        "units": 322750
+      },
+      {
+        "cells": 13,
+        "j": 36,
+        "units": 260131
+      },
+      {
+        "cells": 10,
+        "j": 37,
+        "units": 198862
+      },
+      {
+        "cells": 7,
+        "j": 38,
+        "units": 138597
+      },
+      {
+        "cells": 4,
+        "j": 39,
+        "units": 78999
+      },
+      {
+        "cells": 1,
+        "j": 40,
+        "units": 19737
+      }
+    ],
+    "upper": "9180223/10000000"
+  },
+  "products": [
+    {
+      "b": "21/40",
+      "product": "21/800",
+      "s": "1/20",
+      "status": "published prime inputs"
+    },
+    {
+      "b": "13/25",
+      "product": "13/500",
+      "s": "1/20",
+      "status": "requires improved long input"
+    },
+    {
+      "b": "21/40",
+      "product": "21/860",
+      "s": "2/43",
+      "status": "requires improved short input"
+    },
+    {
+      "b": "13/25",
+      "product": "26/1075",
+      "s": "2/43",
+      "status": "requires both improved inputs"
+    },
+    {
+      "b": "13/25",
+      "product": "117/4850",
+      "s": "9/194",
+      "status": "requires both improved inputs"
+    },
+    {
+      "b": "519/1000",
+      "product": "519/22000",
+      "s": "1/22",
+      "status": "requires both improved inputs"
+    }
+  ],
+  "published_unquantified_slack": {
+    "choose_d_positive_below": "1/1000",
+    "explicit_admissible_theta": "21/800",
+    "interior_theta_affine": [
+      "21/800",
+      "-1/40"
+    ],
+    "long_affine": [
+      "21/40",
+      "-1"
+    ],
+    "numerical_d": null,
+    "product_affine": [
+      "21/800",
+      "-1/20"
+    ],
+    "source": "Pintz (2009), section 14, page 389, condition (a)"
+  },
+  "scope": "Published qualitative exponent improvement; signed comparison mean and partial distribution",
+  "windows_verified_below_one_fortieth": false
+}
