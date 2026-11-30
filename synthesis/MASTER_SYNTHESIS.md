@@ -3,7 +3,7 @@
 **研究总指挥**：Gemini 4 Carbon (`thought_level = xhigh`)  
 **核心推演与形式化引擎**：4 路并行 `gpt-6.2-astra` (`reasoningEffort = max`, `serviceTier = priority`)  
 **形式化验证工具链**：Lean 4.36.0 + `VerifyAxioms.lean` + `lake env leanchecker --fresh`  
-**当前归档规模**：**62 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 14,560 条源码声明**
+**当前归档规模**：**63 个零 `sorry`、零自定义 `axiom`、零 `native_decide` Lean 4.36.0 包 · 14,678 条源码声明**
 
 ---
 
@@ -65,7 +65,8 @@
    - 在 [Track AG3](../tracks/wave13_1plus1_twoscale_subquarter_short/THEOREMS.md)（[`TwoScaleSubQuarter1Plus1`](../lean/TwoScaleSubQuarter1Plus1/)，66 条声明 / 240 条内核审计声明）中引入不等尺度双素数和（$Y=X^y,\;y=3/4+3a/2$ 与平移长加数槽），利用空间卷积曲率下界 $|\phi''|\gg\Xi/Y$、参数依赖内缘截断 $u_1\le\omega/100$ 与 Montgomery 条带精确非正平方恒等式，**将显式可计算的无条件有效短区间真素数 `1+1` 幂次节省进一步推进至 $\theta > 1/4$**（$E(X,\lfloor X^\theta\rfloor)\ll_{a,\mathrm{eff}} X^{\theta - a/160000000000}$，正式超越 Languasco 2004 已发表的 $7/24+7d_0$ 有效门槛），并证明临界线 $u_2=1/2$ 处 $1-\theta < y < 3\theta$ 精确刻画出双尺度曲率 + Mikawa 引擎的边界 $\theta = 1/4$；
    - 在 [Track AH2](../tracks/wave14_1plus1_subfifth_powersaving_short/THEOREMS.md)（[`SubFifthPowerSaving1Plus1`](../lean/SubFifthPowerSaving1Plus1/)，**90 条声明 / 335 条内核审计声明**）中建立双阶（$P$ 与 $Q_0$）Dirichlet 逼近与 MRT 调和局部化，在远离宽弧处结合五阶 Heath-Brown 恒等式、Jutila (1991) 混合四阶矩与对数比相位上经 van der Corput $B$-过程处理的 Robert–Sargos (2006) 离散四阶矩，压破 $1/4$ 与 $1/5$ 至 $8/41 < \theta \le 1$；
    - 在 [Track AK4](../tracks/wave17_1plus1_subsixth_powersaving_short/THEOREMS.md)（[`SubSixthPowerSaving1Plus1`](../lean/SubSixthPowerSaving1Plus1/)，**95 条声明**）中在低高度施以单特征平方多项式有效大值估计、在高高度保留雅可比因子 $M/d$ 建立对数比连续四阶矩（推进短和局部能量至 $h>37/159$），并在外围弧物理空间直接施以移位对数相位八阶导数双线性估计（将外围尺度推进至 $y>2/3$），**完全不使用 Siegel 定理地连破 $3/16$、$2/11$、$1/6$、$7/43$ 与 $17/107$ 五道壁垒至一切 $74/477 < \theta \le 1$（$74/477 = 0.155136268\dots$，$E(X,\lfloor X^\theta\rfloor)\le C_a X^{\theta - a/(16\cdot 10^{20})}$）**；
-   - 在 [Track AL4](../tracks/wave18_1plus1_sub320_powersaving_short/THEOREMS.md)（[`Sub320PowerSaving1Plus1`](../lean/Sub320PowerSaving1Plus1/)，**114 条声明**）中证否单变量对偶 Cauchy 在 $M_1=X^{2/3}$ 处的 $YM_1$ 对角障碍，改以六阶 Heath-Brown 恒等式配合双光滑因子双曲线格点等差数列剖分（在驻点邻域保持 $2^j$ 阶导数下界）及低偏移 $k\le 1/16$ 双零点空间卷积曲率抵消，将外围尺度从 $y>2/3$ 进一步压降至 **$y>3/5$**，**完全不使用 Siegel 定理地连破 $3/20$、$1/7$ 与 $7/50$ 三道壁垒至一切 $37/265 < \theta \le 1$（$37/265 = 0.13962264\dots$，$E(X,\lfloor X^\theta\rfloor)\le C_a X^{\theta - d_a}$，$d_a>0$ 可计算）**！
+   - 在 [Track AL4](../tracks/wave18_1plus1_sub320_powersaving_short/THEOREMS.md)（[`Sub320PowerSaving1Plus1`](../lean/Sub320PowerSaving1Plus1/)，**114 条声明**）中证否单变量对偶 Cauchy 在 $M_1=X^{2/3}$ 处的 $YM_1$ 对角障碍，改以六阶 Heath-Brown 恒等式配合双光滑因子双曲线格点等差数列剖分（在驻点邻域保持 $2^j$ 阶导数下界）及低偏移 $k\le 1/16$ 双零点空间卷积曲率抵消，将外围尺度从 $y>2/3$ 进一步压降至 **$y>3/5$**，完全不使用 Siegel 定理地连破 $3/20$、$1/7$ 与 $7/50$ 至一切 $37/265 < \theta \le 1$；
+   - 在 [Track AM4](../tracks/wave19_1plus1_subeighth_powersaving_short/THEOREMS.md)（[`SubEighthPowerSaving1Plus1`](../lean/SubEighthPowerSaving1Plus1/)，**118 条声明**）中建立移动时间窗二阶矩带符号非对角方差界 $\int_I |E_A|^2 \ll U^4(T+M^2)B\log^2(2M)$，在同一批占据时间窗上联合施加三项局部方差界与三项互补对反射大值界（将短侧门槛从 $37/159$ 一举压至 **$h>1/5$**，唯一闭取等点 $m_i=1/3,\tau=14/15,f_i=1/10,R=2/5$），并证明五因子平衡盒直线等差数列在 $y\le 3/5$ 处的曲率有界长度障碍，**完全不使用 Siegel 定理地连破 $2/15$、$3/23$ 与 $1/8 = 0.12500$ 至一切 $3/25 < \theta \le 1$（$3/25 = 0.12000$，$E(X,\lfloor X^\theta\rfloor)\le C_a X^{\theta - d_a}$，$C_a,X_a,d_a>0$ 可计算）**！
 
 ---
 
@@ -94,7 +95,7 @@
 
 ---
 
-## 二、 已归档 62 个零 `sorry` Lean 4.36.0 形式化包总表（14,560 Source Declarations）
+## 二、 已归档 63 个零 `sorry` Lean 4.36.0 形式化包总表（14,678 Source Declarations）
 
 | # | Lean 4 包路径 | 源码声明数 | 所属波次 / 战线 | 核心内核验证定理 | `sorry` / `axiom` / `native_decide` |
 |---:|---|---:|---|---|---|
@@ -126,6 +127,7 @@
 | 15 | [`SubGoldenRoughChowla1Plus1`](../lean/SubGoldenRoughChowla1Plus1/) | **163** | Wave 13 `AG2` | 移动余数 $a=N$ 弥散水平剖面、有理 Darboux 求积隔离（破 $0.40565$ 至 $0.39959$ 与 $0.37844<11/29$）及 `1+1` 提取定理 | `0 / 0 / 0` |
 | 16 | [`DeuringHeilbronnEffective1Plus1`](../lean/DeuringHeilbronnEffective1Plus1/) | **139** | Wave 15 `AI1` | 纵坐标差 Gram 核、衰减进度导子约化 Bernstein 证书、阻尼 $M=21/4$ 矩形证书与无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{50/59}$（$<6/7$）及 $\theta>41/59$ 短区间定理 | `0 / 0 / 0` |
 | 17 | [`ShortGap1Plus1RH`](../lean/ShortGap1Plus1RH/) | **133** | Wave 5 `Y2` | 56 格对称有理网格证书、$x=2$ 最优性下界与全区间短间隙最优常数 $C_*=2/(\ln 2)^2$ | `0 / 0 / 0` |
+| 17b | [`SubEighthPowerSaving1Plus1`](../lean/SubEighthPowerSaving1Plus1/) | **118** | Wave 19 `AM4` | 移动二阶矩带符号非对角方差恒等式、占据窗三方差/三反射联合消去（$h>1/5$ 唯一取等点）与 $3/25<\theta\le 1$（破 $2/15,3/23,1/8$）无条件有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
 | 18 | [`SubLuEffectiveGoldbach1Plus1`](../lean/SubLuEffectiveGoldbach1Plus1/) | **116** | Wave 13 `AG4` | 特征列正交对角不等式、$M=31/4$ 零点和证书、无条件固定有效例外集 $E_{\mathbb{P}}(Z)\le CZ^{27/31}$（超越 Lu $0.879$）与 $\theta>287/387$ 短区间定理 | `0 / 0 / 0` |
 | 19 | [`GoldenRoughChowla1Plus1`](../lean/GoldenRoughChowla1Plus1/) | **115** | Wave 10 `AD3` | 全阶奇偶分裂 Rough–Chowla 恒等式、三类锥极值见证与黄金比例阈值 $\gamma_\phi$ 有理隔离 | `0 / 0 / 0` |
 | 19b | [`Sub320PowerSaving1Plus1`](../lean/Sub320PowerSaving1Plus1/) | **114** | Wave 18 `AL4` | 六阶 Heath-Brown 因子覆盖、双光滑双曲线格点二次导数预算、低高外围分裂（$y>3/5$）与 $37/265<\theta\le 1$（破 $3/20,1/7,7/50$）无条件有效短区间 `1+1` 幂次节省 | `0 / 0 / 0` |
@@ -160,4 +162,4 @@
 | 47 | [`ExceptionalSetGRH`](../lean/ExceptionalSetGRH/) | **19** | Wave 3 `H` | 有限 Bessel 归约与全区间显式上界 $4.859\sqrt{X}(\log X)^3$ | `0 / 0 / 0` |
 | 48 | [`HarmanSieveLP`](../lean/HarmanSieveLP/) | **16** | Wave 3 `I/N` | 有限线性规划弱对偶、双向奇偶见证与陈氏常数下界证书 $0.7357783$ | `0 / 0 / 0` |
 | 49 | [`LinnikGoldbach`](../lean/LinnikGoldbach/) | **15** | Wave 4 `P` | 对合 Cauchy 二阶矩正性与 Linnik–Goldbach 六幂归约定理 | `0 / 0 / 0` |
-| **合计** | **62 个独立 Lake 包** | **14,560** | **Waves 1–18** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
+| **合计** | **63 个独立 Lake 包** | **14,678** | **Waves 1–19** | **全部通过 `VerifyAxioms` 与 `leanchecker --fresh` 独立复核** | **`0 / 0 / 0`** |
