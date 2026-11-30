@@ -1,0 +1,7 @@
+name = "VectorSieveShort1Plus1"
+version = "0.1.0"
+leanOptions = { warningAsError = true }
+defaultTargets = ["VectorSieveShort1Plus1"]
+
+[[lean_lib]]
+name = "VectorSieveShort1Plus1"

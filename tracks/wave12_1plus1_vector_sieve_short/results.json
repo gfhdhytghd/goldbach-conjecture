@@ -1,0 +1,134 @@
+{
+  "coupled_sieve": {
+    "convolution_identities": 439,
+    "finite_short_minorant": "AC4 test truncation",
+    "long_support": [
+      301,
+      600
+    ],
+    "nonzero_square_cost": 280,
+    "rational_center_identities": 140,
+    "selberg_level": 12,
+    "selberg_mean": "30/113",
+    "short_support": [
+      141,
+      280
+    ]
+  },
+  "density_and_exponents": {
+    "bhp_2001_page_562": {
+      "reported_losses": [
+        "3/10",
+        "3/50",
+        "21/100",
+        "17/50"
+      ],
+      "residual": "9/100"
+    },
+    "cardiff_margin": "13/2000",
+    "cells": 8,
+    "edge": "99999/200000",
+    "four_weight_margins": {
+      "grimmelt": "439/4900",
+      "progression": "29/49000"
+    },
+    "fourier_controlled_four_weight_margin": "51/2000000",
+    "grimmelt_lower_product": "9/2000",
+    "independent_short_weights": "rough indicator minus twice the rough semiprime indicator; density only",
+    "input_thresholds": {
+      "arxiv_progression_input": "13/225",
+      "difference": "1/1800",
+      "published_model": "7/120",
+      "raw": "7/55"
+    },
+    "li_v8_table1": {
+      "UC01_to_UC13_per_thousand": [
+        210,
+        0,
+        15,
+        50,
+        1,
+        1,
+        1,
+        220,
+        0,
+        0,
+        0,
+        15,
+        1
+      ],
+      "input": "reported cell bounds, not a recomputation of Li's cubature",
+      "loss_A_per_thousand": 241,
+      "lower_density": "1/250"
+    },
+    "long_upper": 10,
+    "one_cell_upper": "200000/9999999999",
+    "semiprime_integral_lower": "1065480190287755685903272467676936333185270569635760161714927612219323076923/53274009512931073097468392238207467850240141057612489263600907059249230769200000",
+    "semiprime_integral_upper": "29895628232169645601928441845145235254689360361385890572832623972046311517000/1494781411548924583226018095635820107363058200689912322049373123818438273380333247",
+    "simple_upper": "1/49000",
+    "strict_sigma_thresholds": {
+      "13/25": {
+        "to_beat_13_225": "1/9",
+        "to_beat_7_120": "35/312"
+      },
+      "17/30": {
+        "to_beat_13_225": "26/255",
+        "to_beat_7_120": "7/68"
+      },
+      "21/40": {
+        "to_beat_13_225": "104/945",
+        "to_beat_7_120": "1/9"
+      },
+      "53/100": {
+        "to_beat_13_225": "52/477",
+        "to_beat_7_120": "35/318"
+      }
+    }
+  },
+  "sweep": {
+    "distinct_support_pairs": 3201,
+    "even_targets": 104792,
+    "four_weight_violations": 0,
+    "maximum_four_weight_slack": 16,
+    "signed_product_overestimates": 3243,
+    "strict_four_weight_inequalities": 69070,
+    "targets_checked": 208001,
+    "witness": {
+      "N": 770,
+      "composite": 385,
+      "composite_factors": [
+        5,
+        7,
+        11
+      ],
+      "lower_385": -2,
+      "lower_lower": 4,
+      "lower_positive": -2,
+      "prime_lower": 0,
+      "prime_prime": 0,
+      "primes": [
+        383
+      ],
+      "support": [
+        380,
+        388
+      ],
+      "upper_negative": 3,
+      "vector": -5
+    }
+  },
+  "wheel": {
+    "law": "correlated reduced residues, density between 1 and 5",
+    "period": 210,
+    "proof_parameters": {
+      "C": 10,
+      "delta": "1/1000",
+      "eta": "1/68719476736000",
+      "z": 262144
+    },
+    "singleton_moments": 21,
+    "small_wheel": 6,
+    "targets": 105,
+    "truncation": 35
+  }
+}
