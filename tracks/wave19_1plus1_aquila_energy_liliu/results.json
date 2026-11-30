@@ -1,0 +1,631 @@
+{
+  "cells_before_atom_insertion": 8192,
+  "uniform_drop_fraction": "1/17203200",
+  "constant_coefficient_control_256_cells_ticks": [
+    [
+      70735307,
+      70735579
+    ],
+    [
+      7859281,
+      7859552
+    ],
+    [
+      2829199,
+      2829470
+    ]
+  ],
+  "energy_example": {
+    "modulus": 17,
+    "residues": [
+      0,
+      1,
+      3,
+      7,
+      8
+    ],
+    "difference_counts": [
+      5,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "energy": 53,
+    "fourth_moment_unnormalized": 901,
+    "chang": {
+      "normalized_threshold": "1/2",
+      "spectrum": [
+        0,
+        2,
+        15
+      ],
+      "maximal_dissociated_generators": [
+        2
+      ],
+      "signed_span": [
+        0,
+        2,
+        15
+      ]
+    }
+  },
+  "moduli": [
+    {
+      "N": 22028,
+      "eigenvalue_ticks_per_unit_S": 1000000000,
+      "continuum_modes_ticks": [
+        [
+          64076038,
+          64081352
+        ],
+        [
+          7532166,
+          7532823
+        ],
+        [
+          2724112,
+          2724352
+        ],
+        [
+          1391624,
+          1391747
+        ],
+        [
+          842288,
+          842363
+        ]
+      ],
+      "kernel_pencil_replay": {
+        "signed_rows": 8245,
+        "upper_spline_rows": 8192,
+        "upper_spline_integer_form": "-658907200763195953138194594226686"
+      },
+      "trace_A_over_S": [
+        "0.079956890",
+        "0.079986390"
+      ],
+      "trace_B_over_S": [
+        "0.075119439",
+        "0.075127381"
+      ],
+      "ground_rayleigh_over_ground": [
+        "0.065166419",
+        "0.067556550"
+      ],
+      "ground_rayleigh_raw": [
+        "0.005514147",
+        "0.005716872"
+      ],
+      "continuum_tail_after_five_over_S": [
+        "0.003384253",
+        "0.003420162"
+      ],
+      "lambda6_over_S_upper": "0.000647547",
+      "ground_shooting_uniform_errors_modes_1_to_3": [
+        "0.00020921",
+        "0.00161179",
+        "0.00454994"
+      ],
+      "M3_over_S": [
+        [
+          [
+            "0.059752237",
+            "0.059900432"
+          ],
+          [
+            "0.000014209",
+            "0.000201560"
+          ],
+          [
+            "0.000749734",
+            "0.001041029"
+          ]
+        ],
+        [
+          [
+            "0.000014209",
+            "0.000201560"
+          ],
+          [
+            "0.007442306",
+            "0.007570292"
+          ],
+          [
+            "0.000407592",
+            "0.000534754"
+          ]
+        ],
+        [
+          [
+            "0.000749734",
+            "0.001041029"
+          ],
+          [
+            "0.000407592",
+            "0.000534754"
+          ],
+          [
+            "0.002485836",
+            "0.002609457"
+          ]
+        ]
+      ],
+      "tail_norm_schur_tests": [
+        {
+          "K": 1,
+          "tail_arithmetic_norm_over_S_upper": "0.015375143",
+          "top_over_S_upper_ticks": 29158735,
+          "top_over_ground_upper": "0.455064575"
+        },
+        {
+          "K": 2,
+          "tail_arithmetic_norm_over_S_upper": "0.007932837",
+          "top_over_S_upper_ticks": 21935044,
+          "top_over_ground_upper": "0.342328345"
+        },
+        {
+          "K": 3,
+          "tail_arithmetic_norm_over_S_upper": "0.005447000",
+          "top_over_S_upper_ticks": 19248152,
+          "top_over_ground_upper": "0.300395478"
+        }
+      ],
+      "exact_schur_dimension_at_upper": 2,
+      "signed_top_ticks": [
+        5588028,
+        5588566
+      ],
+      "signed_top_over_ground": [
+        "0.087202092",
+        "0.087217721"
+      ],
+      "proper_power_mass": [
+        "0.011745632",
+        "0.011745633"
+      ],
+      "arithmetic_mass_lower_from_drop": "0.060269290",
+      "ordered_genuine_pairs": 100,
+      "ordered_pairs_with_proper_power": 6,
+      "centered_genuine_pair": [
+        10957,
+        11071
+      ]
+    },
+    {
+      "N": 30030,
+      "eigenvalue_ticks_per_unit_S": 1000000000,
+      "continuum_modes_ticks": [
+        [
+          62101277,
+          62106418
+        ],
+        [
+          7298510,
+          7299145
+        ],
+        [
+          2639562,
+          2639793
+        ],
+        [
+          1348424,
+          1348543
+        ],
+        [
+          816139,
+          816212
+        ]
+      ],
+      "kernel_pencil_replay": {
+        "signed_rows": 8474,
+        "upper_spline_rows": 8192,
+        "upper_spline_integer_form": "-777821676692733397797205219234622"
+      },
+      "trace_A_over_S": [
+        "0.077489442",
+        "0.077517743"
+      ],
+      "trace_B_over_S": [
+        "0.077879264",
+        "0.077887406"
+      ],
+      "ground_rayleigh_over_ground": [
+        "-0.003571505",
+        "-0.001027816"
+      ],
+      "ground_rayleigh_raw": [
+        "-0.001135869",
+        "-0.000326909"
+      ],
+      "continuum_tail_after_five_over_S": [
+        "0.003279331",
+        "0.003313831"
+      ],
+      "lambda6_over_S_upper": "0.000647547",
+      "ground_shooting_uniform_errors_modes_1_to_3": [
+        "0.00020740",
+        "0.00159661",
+        "0.00450459"
+      ],
+      "M3_over_S": [
+        [
+          [
+            "0.062170252",
+            "0.062323072"
+          ],
+          [
+            "0.000246909",
+            "0.000438902"
+          ],
+          [
+            "0.000456610",
+            "0.000749255"
+          ]
+        ],
+        [
+          [
+            "0.000246909",
+            "0.000438902"
+          ],
+          [
+            "0.007477357",
+            "0.007606653"
+          ],
+          [
+            "0.000177451",
+            "0.000308267"
+          ]
+        ],
+        [
+          [
+            "0.000456610",
+            "0.000749255"
+          ],
+          [
+            "0.000177451",
+            "0.000308267"
+          ],
+          [
+            "0.002585761",
+            "0.002712310"
+          ]
+        ]
+      ],
+      "tail_norm_schur_tests": [
+        {
+          "K": 1,
+          "tail_arithmetic_norm_over_S_upper": "0.015717154",
+          "top_over_S_upper_ticks": 27296510,
+          "top_over_ground_upper": "0.439548289"
+        },
+        {
+          "K": 2,
+          "tail_arithmetic_norm_over_S_upper": "0.008239797",
+          "top_over_S_upper_ticks": 20138115,
+          "top_over_ground_upper": "0.324278598"
+        },
+        {
+          "K": 3,
+          "tail_arithmetic_norm_over_S_upper": "0.005654035",
+          "top_over_S_upper_ticks": 17175641,
+          "top_over_ground_upper": "0.276574683"
+        }
+      ],
+      "exact_schur_dimension_at_upper": 4,
+      "signed_top_ticks": [
+        1140419,
+        1140566
+      ],
+      "signed_top_over_ground": [
+        "0.018362337",
+        "0.018366225"
+      ],
+      "proper_power_mass": [
+        "0.017340279",
+        "0.017340280"
+      ],
+      "arithmetic_mass_lower_from_drop": "0.251359624",
+      "ordered_genuine_pairs": 552,
+      "ordered_pairs_with_proper_power": 12,
+      "centered_genuine_pair": [
+        15013,
+        15017
+      ]
+    },
+    {
+      "N": 32768,
+      "eigenvalue_ticks_per_unit_S": 1000000000,
+      "continuum_modes_ticks": [
+        [
+          61571950,
+          61577044
+        ],
+        [
+          7235877,
+          7236507
+        ],
+        [
+          2616897,
+          2617127
+        ],
+        [
+          1336844,
+          1336962
+        ],
+        [
+          809130,
+          809202
+        ]
+      ],
+      "kernel_pencil_replay": {
+        "signed_rows": 8275,
+        "upper_spline_rows": 8192,
+        "upper_spline_integer_form": "-1073019264228086728865628993073817"
+      },
+      "trace_A_over_S": [
+        "0.076827922",
+        "0.076856155"
+      ],
+      "trace_B_over_S": [
+        "0.087236966",
+        "0.087246139"
+      ],
+      "ground_rayleigh_over_ground": [
+        "-0.162070602",
+        "-0.159133605"
+      ],
+      "ground_rayleigh_raw": [
+        "-0.013175515",
+        "-0.012937808"
+      ],
+      "continuum_tail_after_five_over_S": [
+        "0.003251080",
+        "0.003285457"
+      ],
+      "lambda6_over_S_upper": "0.000647547",
+      "ground_shooting_uniform_errors_modes_1_to_3": [
+        "0.00020846",
+        "0.00160583",
+        "0.00453144"
+      ],
+      "M3_over_S": [
+        [
+          [
+            "0.071376021",
+            "0.071550953"
+          ],
+          [
+            "0.000705014",
+            "0.000916985"
+          ],
+          [
+            "-0.000773513",
+            "-0.000470108"
+          ]
+        ],
+        [
+          [
+            "0.000705014",
+            "0.000916985"
+          ],
+          [
+            "0.007698750",
+            "0.007833768"
+          ],
+          [
+            "-0.000152214",
+            "-0.000025938"
+          ]
+        ],
+        [
+          [
+            "-0.000773513",
+            "-0.000470108"
+          ],
+          [
+            "-0.000152214",
+            "-0.000025938"
+          ],
+          [
+            "0.002287590",
+            "0.002402664"
+          ]
+        ]
+      ],
+      "tail_norm_schur_tests": [
+        {
+          "K": 1,
+          "tail_arithmetic_norm_over_S_upper": "0.015870117",
+          "top_over_S_upper_ticks": 24445387,
+          "top_over_ground_upper": "0.397021485"
+        },
+        {
+          "K": 2,
+          "tail_arithmetic_norm_over_S_upper": "0.008171367",
+          "top_over_S_upper_ticks": 16834446,
+          "top_over_ground_upper": "0.273410961"
+        },
+        {
+          "K": 3,
+          "tail_arithmetic_norm_over_S_upper": "0.005883776",
+          "top_over_S_upper_ticks": 13999461,
+          "top_over_ground_upper": "0.227367511"
+        }
+      ],
+      "exact_schur_dimension_at_upper": 4,
+      "signed_top_ticks": [
+        980154,
+        980250
+      ],
+      "signed_top_over_ground": [
+        "0.015917522",
+        "0.015920399"
+      ],
+      "proper_power_mass": [
+        "0.012865838",
+        "0.012865839"
+      ],
+      "arithmetic_mass_lower_from_drop": "0.064965117",
+      "ordered_genuine_pairs": 156,
+      "ordered_pairs_with_proper_power": 10,
+      "centered_genuine_pair": [
+        16249,
+        16519
+      ]
+    },
+    {
+      "N": 33646,
+      "eigenvalue_ticks_per_unit_S": 1000000000,
+      "continuum_modes_ticks": [
+        [
+          61413780,
+          61418860
+        ],
+        [
+          7217162,
+          7217790
+        ],
+        [
+          2610125,
+          2610354
+        ],
+        [
+          1333384,
+          1333502
+        ],
+        [
+          807036,
+          807107
+        ]
+      ],
+      "kernel_pencil_replay": {
+        "signed_rows": 8270,
+        "upper_spline_rows": 8192,
+        "upper_spline_integer_form": "-1168487421205970769118698054397751"
+      },
+      "trace_A_over_S": [
+        "0.076630254",
+        "0.076658460"
+      ],
+      "trace_B_over_S": [
+        "0.073150474",
+        "0.073158192"
+      ],
+      "ground_rayleigh_over_ground": [
+        "0.060010603",
+        "0.062427470"
+      ],
+      "ground_rayleigh_raw": [
+        "0.004866308",
+        "0.005062718"
+      ],
+      "continuum_tail_after_five_over_S": [
+        "0.003242641",
+        "0.003276973"
+      ],
+      "lambda6_over_S_upper": "0.000647547",
+      "ground_shooting_uniform_errors_modes_1_to_3": [
+        "0.00020876",
+        "0.00160849",
+        "0.00453891"
+      ],
+      "M3_over_S": [
+        [
+          [
+            "0.057584636",
+            "0.057728302"
+          ],
+          [
+            "-0.000496190",
+            "-0.000311518"
+          ],
+          [
+            "0.000985976",
+            "0.001262026"
+          ]
+        ],
+        [
+          [
+            "-0.000496190",
+            "-0.000311518"
+          ],
+          [
+            "0.007489864",
+            "0.007620013"
+          ],
+          [
+            "-0.000254676",
+            "-0.000123676"
+          ]
+        ],
+        [
+          [
+            "0.000985976",
+            "0.001262026"
+          ],
+          [
+            "-0.000254676",
+            "-0.000123676"
+          ],
+          [
+            "0.002540026",
+            "0.002664545"
+          ]
+        ]
+      ],
+      "tail_norm_schur_tests": [
+        {
+          "K": 1,
+          "tail_arithmetic_norm_over_S_upper": "0.015573555",
+          "top_over_S_upper_ticks": 28300107,
+          "top_over_ground_upper": "0.460810376"
+        },
+        {
+          "K": 2,
+          "tail_arithmetic_norm_over_S_upper": "0.008083691",
+          "top_over_S_upper_ticks": 21463126,
+          "top_over_ground_upper": "0.349483879"
+        },
+        {
+          "K": 3,
+          "tail_arithmetic_norm_over_S_upper": "0.005543665",
+          "top_over_S_upper_ticks": 18953423,
+          "top_over_ground_upper": "0.308618408"
+        }
+      ],
+      "exact_schur_dimension_at_upper": 2,
+      "signed_top_ticks": [
+        4399337,
+        4399778
+      ],
+      "signed_top_over_ground": [
+        "0.071628437",
+        "0.071641544"
+      ],
+      "proper_power_mass": [
+        "0.000623273",
+        "0.000623274"
+      ],
+      "arithmetic_mass_lower_from_drop": "0.061290266",
+      "ordered_genuine_pairs": 154,
+      "ordered_pairs_with_proper_power": 2,
+      "centered_genuine_pair": [
+        16763,
+        16883
+      ]
+    }
+  ]
+}
